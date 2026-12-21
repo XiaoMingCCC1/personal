@@ -1,0 +1,13 @@
+﻿[run] subjects: 38  settings: ['native_equal', 'native_equal_k5', 'native_equal_k10', 'position_early', 'position_middle', 'position_late', 'native_global_equal', 'legacy_same_cohort']
+[run] n_global (min n_i) = 23
+[13:47:40] native_equal: evaluable 38/38, excluded 0, elapsed 361.8s
+[13:53:51] native_equal_k5: evaluable 38/38, excluded 0, elapsed 371.7s
+[14:00:10] native_equal_k10: evaluable 38/38, excluded 0, elapsed 379.0s
+[14:02:54] position_early: evaluable 33/38, excluded 5, elapsed 163.6s
+[14:05:37] position_middle: evaluable 33/38, excluded 5, elapsed 162.9s
+[14:08:22] position_late: evaluable 33/38, excluded 5, elapsed 164.7s
+[14:08:27] native_global_equal: evaluable 38/38, excluded 0, elapsed 5.4s
+[14:08:28] legacy_same_cohort: evaluable 38/38, excluded 0, elapsed 1.4s
+[14:08:28] position windows: 297 rows share an identical INDEX with another position
+[14:08:32] sensitivity rows: 504
+[14:08:34] done: 8 settings, 912 segment rows, 768 test rows, 1368 TTS rows, total 1634.1s

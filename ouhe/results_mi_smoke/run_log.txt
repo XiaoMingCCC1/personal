@@ -1,0 +1,11 @@
+[20:39:49] native_equal: evaluable 2/2, excluded 0, elapsed 23.3s
+[20:40:13] native_equal_k5: evaluable 2/2, excluded 0, elapsed 23.6s
+[20:40:37] native_equal_k10: evaluable 2/2, excluded 0, elapsed 23.9s
+[20:40:44] position_early: evaluable 1/2, excluded 1, elapsed 7.0s
+[20:40:50] position_middle: evaluable 1/2, excluded 1, elapsed 6.9s
+[20:40:57] position_late: evaluable 1/2, excluded 1, elapsed 7.0s
+[20:41:06] native_global_equal: evaluable 2/2, excluded 0, elapsed 8.3s
+[20:41:06] legacy_same_cohort: evaluable 2/2, excluded 0, elapsed 0.2s
+[20:41:06] position windows: 9 rows share an identical INDEX with another position
+[20:41:06] sensitivity rows: 504
+[20:41:07] done: 8 settings, 48 segment rows, 768 test rows, 72 TTS rows, total 128.7s

@@ -1,0 +1,4 @@
+﻿pair,n_points,pearson_r,pearson_p,pearson_sig,spearman_r,spearman_p,spearman_sig
+Pupil Size vs Offset,200,0.861951,2.55e-60,***,0.847869,1.84e-56,***
+Pupil Size vs Exponent,200,0.554037,1.74e-17,***,0.628173,2.36e-23,***
+Offset vs Exponent,200,0.848597,1.19e-56,***,0.807871,2.40e-47,***

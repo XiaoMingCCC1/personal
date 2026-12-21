@@ -1,0 +1,98 @@
+{
+  "analysis_version": "mi_robustness_v1",
+  "protocol_file": "f:\\eye_eeg\\mi_robustness_analysis_protocol.md",
+  "protocol_date": "2026-10-27",
+  "conditions": {
+    "negative": 1,
+    "neutral": 2,
+    "positive": 3
+  },
+  "n_min": 20,
+  "n_min_rule": "max(4 x median pupil ACF 1/e lag, ceil(2 x spectral_support/step)) = max(4x5, 4) = 20; exceeds every k; the shortest n_i in the cohort is 23, so no subject is dropped on length alone. Fixed before any condition MI was computed.",
+  "n_position": 80,
+  "n_position_rule": "protocol 5.1 nominal-80-s candidate expressed in native points (1 s step); >= n_min; evaluable in 33/38 tri-condition subjects (availability table in sensitivity_summary)",
+  "n_global_rule": "n_global = min(n_i) over the native_equal cohort",
+  "estimator_main": "KSG1 kNN (chebyshev metric); raw value kept, no clipping at 0",
+  "estimator_legacy": "10-bin 2D histogram on z-scored signals, log2, replicating pac_coupling_analysis_real_data.py::calculate_coupling_metrics",
+  "k_main": 3,
+  "k_sensitivity": [
+    5,
+    10
+  ],
+  "pairing": {
+    "param_center_offset_s": 1.0,
+    "tol_direct_s": 0.5,
+    "max_gap_s": 2.0
+  },
+  "time_grid": {
+    "step_s": 1.0,
+    "window_s": 2.0,
+    "spectral_support_s": 2.0
+  },
+  "min_shift_rule": "m_c = max(ceil(spectral_support_s/step_s), ceil(ACF lag at which the ACF first falls below 1/e)) on the windowed pupil series; m = max over the three conditions of one subject; S = {s: 1<=s<=n-1 and min(s,n-s)>=m}; every unique shift is enumerated",
+  "acf_fallback_rule": "if the ACF never falls below 1/e within min(60, n-2) lags, m_c = min(n//2-1, max(2, ceil(n/4))) and acf_fallback=True is recorded",
+  "tts_radius_rule": "r_i = floor((n_i - n_min)/2), identical for the three conditions",
+  "tts_stationarity_rule": "supported if |mean(first half) - mean(second half)| <= 1 SD and |OLS slope| * n <= 1 SD of the windowed pupil series",
+  "target_mid_rule": "nominal video midpoint (100/280/120 s -> 50/140/60 s); event records are unavailable and the duration token in pupil filenames is not a reliable video length (82-593 s observed)",
+  "event_records_available": false,
+  "negative_mi_rule": "kept as returned by each estimator; identical rule for real and surrogate",
+  "region_statistic": "per-channel MI first, then arithmetic mean within region",
+  "n_bootstrap": 2000,
+  "seed": 20261027,
+  "alpha": 0.05,
+  "families": {
+    "orig48_overall": {
+      "planned": 48,
+      "computed": 12,
+      "note": "6 regions x 2 parameters x 4 metrics. Only mutual_information was computed; p_raw is saved for the 12 computed tests and p_adjusted is left empty with status=family_pending (protocol L174: unrun metrics are NOT filled with 1)."
+    },
+    "orig144_paired": {
+      "planned": 144,
+      "computed": 36,
+      "note": "48 x 3 contrasts. p_raw saved, p_adjusted left empty (family_pending)."
+    },
+    "mi_only_12_overall": {
+      "planned": 12,
+      "computed": 12,
+      "note": "BH-FDR over the 12 mutual-information overall tests of one setting; this is a separate, explicitly labelled family, not the original 48-test family."
+    },
+    "mi_only_36_paired": {
+      "planned": 36,
+      "computed": 36,
+      "note": "BH-FDR over the 36 mutual-information paired tests of one setting; separate from the original 144-test family."
+    },
+    "mi_excess12_overall": {
+      "planned": 12,
+      "computed": 12,
+      "note": "complete family"
+    },
+    "mi_excess36_paired": {
+      "planned": 36,
+      "computed": 36,
+      "note": "complete family"
+    }
+  },
+  "family_rule": "Original paper families (48 overall / 144 paired) are reported as p_raw only and marked family_pending; BH is additionally applied within the computed MI-only 12/36 subfamilies and labelled as such. Corrections are within one setting; cross-setting selection is not corrected. Rows that cannot be computed stay empty (NaN), never 1, in the delivered tables.",
+  "bh_nan_rule": "for a family that is actually computed, non-computable p values are internally replaced by 1 so that m is preserved; the number of such placeholders is written into the reason field of every row of that family. Families with no computable p at all are labelled <family>_not_computed and their adjusted p stays empty.",
+  "analysis_ids": [
+    "native_equal",
+    "native_equal_k5",
+    "native_equal_k10",
+    "position_early",
+    "position_middle",
+    "position_late",
+    "native_global_equal",
+    "legacy_same_cohort"
+  ],
+  "n_global": 23,
+  "n_subjects_tri_condition": 38,
+  "input_hash_sha1": "0f7d6e4d7dd55df9acf645167bceb809956792ff",
+  "python": "3.12.7",
+  "numpy": "1.26.4",
+  "pandas": "2.2.2",
+  "scipy": "1.13.1",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "code_file": "F:\\eye_eeg\\ouhe\\mi_robustness_analysis.py",
+  "code_sha1": "b29ffb27e7f67d76a575b7fcc4e569d3297962f2",
+  "written_utc": "2026-10-28T05:41:38"
+}

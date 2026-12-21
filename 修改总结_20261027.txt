@@ -1,0 +1,321 @@
+========================================================================
+                审稿意见修改总结（四项补算 ① ② ③ ④）
+                 生成日期：2026-10-27
+========================================================================
+
+规范依据：f:\eye_eeg\required_calculation_steps(1).md（只读，未作任何修改）
+执行顺序：③ 时间对齐 → ④ 缺失模式 → ① 等长分析 → ② 替代检验
+条件映射：negative = Video1，neutral = Video2，positive = Video3
+
+
+========================================================================
+一、总体情况
+========================================================================
+本次按审稿意见补齐四项补算，新增主流水线一个，改写既有统计脚本三个，
+修正数据处理脚本两处缺陷。所有脚本均已用真实数据跑通（exit 0），
+输出统一落在：
+  f:\eye_eeg\ouhe\results_review
+  f:\eye_eeg\ouhe\results_jingxi
+  f:\eye_eeg\eeg_tongjijianyan
+
+改动文件清单：
+  1) f:\eye_eeg\ouhe\pac_review_reanalysis.py           （新增，主实现）
+  2) f:\eye_eeg\eeg_tongjijianyan\fooof_statistical_analysis.py
+  3) f:\eye_eeg\ouhe\pac_coupling_statistical_analysis.py
+  4) f:\eye_eeg\ouhe\pac_coupling_analysis_real_data.py
+  5) f:\eye_eeg\ouhe\pac_region_pairwise_stats_violin.py
+
+
+========================================================================
+二、逐文件修改明细
+========================================================================
+
+------------------------------------------------------------------------
+1. pac_review_reanalysis.py（新增，四项补算主实现，约 990 行）
+------------------------------------------------------------------------
+
+【③ 时间对齐验证】
+  · 真实采样网格核查写入 clock_qc.csv：
+      - EEG 谱参数：397 点，1.0–397.0 s，步长恒为 1.0 s
+        （依据 SPRiNT_py_onlyo1.py：2 s 窗 + 50% 重叠 + WinAverage=0；
+         原始 500 Hz 经 signal.decimate 4 倍 → 120 Hz，
+         Lwin=240、Loverlap=120 → 步长 120 样本 = 1 s）
+      - 瞳孔实测：中位步长 2.0014 s（min 2.0012、max 27.8048，
+         10 处 >4 s 缺口）。与日志头写的 120 Hz / 2.0 s 一致，
+         但与 EEG 的 1 s 网格不同步 —— 这正是原“整数秒插值 + int 截断”
+         出错的地方。
+  · 改为原生时间戳配对，EEG 侧重建 center_time = idx*1.0 + 1.0；
+    半开区间 [start, end)，不插值、不跨缺失段。
+    结果：n_native_estimates = 397，n_valid_pairs = 174。
+  · 硬件同步如实标注 hardware_sync_status = unverified（无共同事件文件），
+    仅软件索引检查通过；证据保存在 alignment_validation.csv 与
+    fig_alignment_timeline.png。
+  · 对齐函数做过 9 项边界验证（半开区间左右端点、单位不一致、空窗、
+    跨缺失段、矩形平均、1.0 s 原点），全部通过。
+
+【① 等长分析】
+  · n_min 由 30 改为 15（见 L73-77），注释明确“只是程序必要条件，
+    跨度另需 ≥2×谱支持、≥2×ACF 去相关滞后”，并把该规则冻结进
+    segments.csv 的 n_min_rule 列。
+  · 取窗规则改为“最早可用窗口”，不读 MI 结果（见 L572-586）：
+    qualifying[0]；无合格区间时写 below_n_min 并附原因。
+  · MI 由 10 箱直方图改为连续变量 k-NN（KSG 估计 1，chebyshev），
+    主 k=3，敏感性 k=5/10；去掉 max(mi,0) 裁剪，
+    负 MI 作为有限样本偏差如实保留。
+  · 常数 / 非有限序列判 failed / constant_series，不填 0（见 L641-658）。
+  · 三条件等长本次 not_evaluable，但在 segments.csv 写完整行：
+    selection_rule = min_longest_run_across_3_conditions
+    status = not_evaluable
+    reason = 本地仅有 Video1 的 EEG 与瞳孔
+
+【② 替代检验】
+  · 循环平移，允许偏移 S = {s: min_shift ≤ s ≤ n − min_shift} 且排除 0；
+    min_shift_points = 7（瞳孔 ACF 3 / 参数 ACF 7 / 谱支持 1 取最大）。
+  · 输出 mi_excess = mi_observed − mean(mi_surrogate)，允许负值，不裁剪；
+    共 12 条（6 脑区 × 2 参数，各 n=5 唯一偏移、60 个替代值）。
+  · TTS 按文档实现：
+      x0 = x[r:n−r]，θδ 用 y[r+δ : n−r+δ]
+      p = min(1, B/(r+1))，不除 2r+1
+      r = (n_win − n_min)//2，不试多个 r（避免挑“最佳设置”）
+
+【④ 缺失模式与纳入比较】
+  · missingness_patterns.csv 按 modality × pattern 记录被试数 / 分母 /
+    百分比 / 未知状态数；缺失一律空值 + 原因，不填 0。
+  · 纳入比较用 Holm，全部 not_evaluable 时保留完整清单行，不删族。
+
+
+------------------------------------------------------------------------
+2. fooof_statistical_analysis.py（改写统计核心）
+------------------------------------------------------------------------
+  原问题 → 改法（位置）
+  · 先 Shapiro/Levene 再挑 t / Welch / Mann-Whitney
+      → 整段删除，统一 Friedman 总体 + 三条件配对 Wilcoxon，
+        效应量 Cohen's dz，附 Kendall's W = chi2/(N*(k−1))   [L485]
+  · 独立样本检验（审稿明确禁止）
+      → 全部改为被试内配对（先按 被试×视频 取通道中位数再配对）
+  · 未做多重比较
+      → 总体 2 项、两两 6 项分别构成 BH-FDR 家族
+        （复用 region_stats_violin.benjamini_hochberg）
+  · remove_outliers 直接删行，破坏配对
+      → 只写 *_outlier / any_outlier 标记列，统计用全量 26682 行  [L232]
+  · 路径 "F:\eye_eeg\..." 中 \f 被转义
+      → 改正斜杠   [L660]
+  · plt.show() 阻塞
+      → 运行前设置 $env:MPLBACKEND='Agg'
+
+  跑出的结果（fooof_paired_tests_20261027_123634.csv，42 被试）：
+  ---------------------------------------------------------------------
+  参数     比较        检验      n    p_raw     dz / W    p_fdr    显著
+  offset   overall     Friedman  41   0.2099   W=0.0381  0.4056   否
+  offset   v1 vs v2    Wilcoxon  41   0.8475   dz=0.0186 0.9489   否
+  offset   v2 vs v3    Wilcoxon  42   0.0164   dz=0.3191 0.0984   否
+  offset   v1 vs v3    Wilcoxon  41   0.2913   dz=0.2242 0.4459   否
+  exponent overall     Friedman  41   0.4056   W=0.0220  0.4056   否
+  exponent v1 vs v2    Wilcoxon  41   0.2973   dz=-0.1420 0.4459  否
+  exponent v2 vs v3    Wilcoxon  42   0.0757   dz=0.3001 0.2270   否
+  exponent v1 vs v3    Wilcoxon  41   0.9489   dz=0.0942 0.9489   否
+  ---------------------------------------------------------------------
+
+  【结论层面变化】
+  原脚本报“显著”的 offset v2_vs_v3（p_raw = 0.0164）在 BH-FDR 后
+  为 0.0984 → 校正后无任何比较显著。这是必须写进回复的实质变化。
+
+  预处理留痕：
+    125 行 × 259 列；42 被试（video1=41 / video2=42 / video3=42）
+    展开 26682 行；异常值标记 1243 条（4.66%，offset 436=3.27%、
+    exponent 807=6.05%），只标记不删除。
+
+
+------------------------------------------------------------------------
+3. pac_coupling_statistical_analysis.py（清理 + 补齐依赖）
+------------------------------------------------------------------------
+  · 删除 from scipy.stats import mannwhitneyu, levene, shapiro
+    （未使用，且正是审稿禁止的“先正态性再挑方法”残留符号），
+    保留 from scipy import stats 与
+    from pac_revision_supplement import bh_fdr, kendall_w   [L22-L24]。
+  · perform_statistical_tests [L482] 内：
+      Friedman 总体给 kendall_w（L522）；
+      总体与两两分别跑 bh_fdr（L571 / L583）；
+      输出 correction_method = bh_fdr（L597）。
+  · 条件不足时不再静默 continue，写 not_evaluable 行。
+  · remove_outliers 改为只打标记不删行，保证配对完整；
+    plot_violin_plots 不再二次按 2.0×IQR 丢点。
+  · 跑出：pac_coupling_paired_tests_20261027_122435.csv 共 8 行，
+    全部 not_evaluable / available_conditions_lt_2 / n_subjects=1。
+
+
+------------------------------------------------------------------------
+4. pac_coupling_analysis_real_data.py（本轮修两处）
+------------------------------------------------------------------------
+  · 瞳孔目录笔误：
+      self.pupil_dir 原为 F:/eye_eeg/jiequ/jingxitai_yandong/shuju（不存在），
+      改为真实路径 F:/eye_eeg_1/jiequ/jingxitai_yandong/shuju   [L26]。
+      此前因走显式文件路径未影响取数，但 find_data_pairs 的目录是错的。
+  · k 敏感性算完就丢：
+      calculate_coupling_metrics 产出 mi_k5 / mi_k10 [L311-L334]，
+      但结果字典未接收。已补 4 个敏感性列 + 估计器溯源列 [L371-L396]：
+        offset_mi_k5、offset_mi_k10、exponent_mi_k5、exponent_mi_k10、
+        mi_estimator、mi_k、mi_unit
+  · 关键配置：stft_window_s=2.0、param_step_s=1.0、max_pupil_gap_s=3.0、
+    eeg_time_origin_s=1.0、mi_k=3、mi_k_sensitivity=[5,10]。
+  · 跑出 pac_coupling_detailed_20261027_131520.csv：
+      126 行 × 22 列；127 通道中 2 条常数通道跳过（不填 0）；
+      瞳孔 103 样本，max gap = 8.0076 s，n_samples 恒为 151。
+      示例首行：offset MI = 0.0431、k5 = 0.0297、k10 = 0.0497、
+      mi_estimator = ksg_knn_chebyshev。
+
+
+------------------------------------------------------------------------
+5. pac_region_pairwise_stats_violin.py（本轮补齐 BH-FDR）
+   —— 原本是全项目唯一没有多重比较校正的统计脚本
+------------------------------------------------------------------------
+  · 删除未使用的 mannwhitneyu，改
+    from pac_revision_supplement import bh_fdr   [L39]
+    （该脚本只做配对检验，独立样本符号属残留且与审稿禁止项同名）。
+  · 固定结果列结构 stat_columns，避免“零检验时 CSV 无列 → 后续
+    KeyError”，见 [L374] 与 [L409]。
+  · 新增命名家族 region_pairwise_all 与 family_id / family_size /
+    p_fdr / significant_fdr 四列；NaN 行仍留在家族分母里，
+    不让家族被“只剩显著项”人为缩小，见 [L420-L425]。
+  · 日志同时输出 raw 与 FDR 两行 p；出图判据由 raw 改为 FDR [L464]。
+  · 默认路径改为最新产物：
+      --data   .../pac_coupling_detailed_20261027_131520.csv
+      --outdir .../results_review/region_pairwise
+    （原默认 results_3 是旧产物目录）
+  · 验证：
+      真实数据（单视频）→ 警告“当前数据只含 1 个视频 → not_evaluable”，
+        写出空表但保留列结构；家族 region_pairwise_all，
+        家族大小 0，BH-FDR 校正后显著 0 项。
+      合成数据（8 被试 × 3 视频 × 12 通道）验证校正生效：
+        central exponent_cross_corr  v1_vs_v3
+          p_raw = 0.007812 → p_fdr = 0.168750
+        frontal exponent_mutual_info v1_vs_v3
+          p_raw = 0.015625 → p_fdr = 0.168750
+      即“raw 显著、FDR 不显著”，正是审稿担心的假阳性。
+      验证后临时文件已清理。
+
+
+========================================================================
+三、必须主动披露的两条新增规则
+========================================================================
+1) n_min = 15（k_max + 5）
+   文档只要求“> 最大 k=10”，未给具体值。本实现取 15（保证 k=10 的
+   KSG 仍留 ≥5 邻域余量），并在注释、日志、segments.csv 的 n_min_rule
+   三处标注为“新增规则，结果产出前冻结”。
+   理由：n=11–14 时 k=10 的 MI 方差过大，且不满足跨度约束。
+
+2) TTS 的 r = 1 与 p 值分辨率
+   本数据主窗口 n=18、n_min=15 → r=(18−15)//2 = 1，保留 16 点，
+   最小可能 p = 1/(r+1) = 0.5；
+   Holm 家族 12 项的首个阈值约 0.00417
+   → 该检验在数学上不可能达到显著。
+   已在 tts_results.csv 的 reason 列逐行写明“分辨率不足”，
+   不把 p=0.5 当作“无效应”解读。建议在回复审稿时明确写出。
+
+
+========================================================================
+四、三处会改变结论的口径变更
+========================================================================
+  项目        原做法                              现做法
+  ----------------------------------------------------------------------
+  MI 估计     10 箱直方图                         连续变量 KSG k-NN
+                                                   （k=3，敏感性 5/10）
+  检验选择    先检验正态性再挑 t / Welch /        统一 Friedman + 配对
+              Mann-Whitney                        Wilcoxon + BH-FDR
+  异常值      跨条件按全局 IQR 删行               只写标记列，统计用全量
+
+  影响：
+    · 数值不可与旧表直接比较；负 MI 保留为有限样本偏差。
+    · FOOOF 侧“显著”结论被推翻。
+    · 不再因删行破坏三条件配对、不再人为改变样本。
+
+
+========================================================================
+五、这次跑出的结果
+========================================================================
+
+【PAC 侧】f:\eye_eeg\ouhe\results_review（20 个文件）
+  · clock_qc.csv（2 行）
+  · alignment_qc.csv（1 行；n_native_estimates=397，
+      n_valid_pairs=174，hardware_sync_status=unverified）
+  · alignment_validation.csv
+  · aligned_native.csv（约 6.5 MB 逐点配对记录）
+  · segments.csv（35 行，含主窗口 2.0–37.6 s / n=18，
+      与三条件等长 not_evaluable 行）
+  · coupling_values.csv、coupling_channel_values.csv
+  · condition_summary.csv
+  · condition_tests.csv（192 行 = 48 总体 + 144 两两，
+      预定检验清单完整保留）
+  · surrogate_values.csv、surrogate_qc.csv
+  · surrogate_summary.csv（12 行，每组 n_unique_shifts=5，60 个替代值）
+      mi_excess 有正有负：
+        prefrontal offset  +0.0693
+        occipital  offset  +0.0439
+        frontal    offset  −0.0468
+        parietal   exponent −0.0544
+      percentile 100 与 0 并存，说明替代分布本身有偏移，
+      不能只看 observed MI。
+  · tts_results.csv（12 行；r=1、n_points_used=16、
+      min_possible_p=0.5、p_adjusted 全为 1.0，附分辨率不足说明）
+  · sensitivity_summary.csv（8 行：k / 窗口 / 插值 / 时间支持敏感性；
+      单条件时明确写“无法做配对差值”，并给出区域 MI 中位数：
+        k=3 → −0.0214，k=5 → −0.0119，k=10 → −0.0025）
+  · missingness_patterns.csv、exclusion_reasons.csv
+  · cohort_manifest.csv、run_config.json、run_log.txt
+  · fig_alignment_timeline.png
+  · region_pairwise/pac_region_video_stats.csv + 对应日志
+      （输入 126 行 23 列；6 脑区各 1 条聚合记录；
+        家族大小 0，显著 0 项）
+
+【FOOOF 侧】f:\eye_eeg\eeg_tongjijianyan
+  · fooof_paired_tests_20261027_123634.csv（8 行，见上表）
+  · fooof_violin_scatter_plots_20261027_123626.png
+  · fooof_statistical_analysis.log
+
+
+========================================================================
+六、本地数据缺口与 not_evaluable 清单（不伪造）
+========================================================================
+PAC 明细本地只有 1 被试 × Video1，以下项目按规范写 not_evaluable，
+而非硬凑数字：
+
+  项目                          状态              原因
+  ----------------------------------------------------------------------
+  三条件等长分析                not_evaluable     Video2 / Video3
+                                                  缺 EEG 与瞳孔
+  PAC 侧 Friedman / 配对检验    not_evaluable     available_conditions_lt_2
+  区域 × 视频两两检验            not_evaluable     仅 1 个视频，无视频对
+  ④ 的 97 → 23 母表比较          not_evaluable     缺少可对照的原始纳入名单
+  TTS 显著性                    已算但分辨率不足  r=1，最小 p=0.5
+
+后续只需把 Video2 / Video3 的 PAC 明细（以及 97→23 的纳入名单）
+补进 results_jingxi，上述脚本无需再改代码即可直接出三条件结论：
+等长窗口、Friedman/Wilcoxon、两两检验与 FDR 家族、替代检验、TTS
+全部走同一条流水线。
+
+
+========================================================================
+七、复现命令
+========================================================================
+  $env:MPLBACKEND='Agg'
+  python f:/eye_eeg/ouhe/pac_review_reanalysis.py
+  python f:/eye_eeg/ouhe/pac_coupling_analysis_real_data.py
+  python f:/eye_eeg/ouhe/pac_coupling_statistical_analysis.py
+  python f:/eye_eeg/ouhe/pac_region_pairwise_stats_violin.py
+  python f:/eye_eeg/eeg_tongjijianyan/fooof_statistical_analysis.py
+
+
+========================================================================
+八、需要确认的后续事项
+========================================================================
+1) 是否把 Video2 / Video3 的 PAC 明细一并放进来重跑
+   （四项目前只有 ③ 的部分与 ② 的替代分布可评估）。
+2) ④ 的 97 → 23 纳入母表在哪个文件里，或是否按现有
+   cohort_manifest.csv 口径重建。
+3) 论文正文中引用旧 PAC MI 数值（10 箱直方图）与旧 FOOOF“显著”结论
+   的段落都需按新口径改写；这部分属文字层面连带修改，
+   可按目标期刊模板给出逐句替换建议。
+
+========================================================================
+                              （完）
+========================================================================

@@ -1,0 +1,367 @@
+
+
+
+    
+      
+        
+      
+      Aperiodic EEG–Pupil Coupling Reveals Emotion-Specific Neural Integration Patterns During Naturalistic Video Viewing in Adolescents
+    
+    
+      
+        
+      
+      Min Li​1,*, GuoMing Tao​1, Xufeng Tian​1, Hongtao Liu​1, Ying Wang​3,Lin An​1, Juan Ye​2, Gangyong Jia​1,*
+    
+    
+      
+        
+      
+      Abstract
+    
+    Multimodal physiological approaches to emotion recognition have gained traction because single-modal signals are susceptible to noise and offer limited mechanistic insight. EEG and pupil dynamics both reflect arousal-related processes, yet whether their coupling is modulated by emotional content and spatially organized across cortical regions remains unknown. Here we analyzed simultaneously recorded 128-channel EEG and eye-tracking data from a publicly available dataset (MIPDB) comprising 97 adolescents (aged 6–18 years) who viewed three naturalistic videos of different emotional valences. We applied the SPRiNT algorithm to extract time-resolved aperiodic parameters—Exponent and Offset—from each EEG channel, and quantified their nonlinear dependence with pupil diameter using cross-modal mutual information (MI) on a region-by-region basis. The aperiodic Exponent showed stronger sensitivity to emotional state differences than the Offset, with emotion-related changes concentrated in prefrontal and parietal association cortices. At the cross-modal level, emotional valence selectively reshaped the spatial topography of EEG–pupil coupling: negative content increased MI in prefrontal regions, consistent with top-down cognitive regulation, whereas positive content strengthened coupling in posterior sensory cortices, consistent with bottom-up perceptual integration. This anterior–posterior dissociation was most clearly captured by MI, which detected nonlinear dependencies that linear measures missed. These findings demonstrate that emotional valence determines which cortical pathways couple with pupil-indexed arousal, and that region-resolved MI between aperiodic EEG and pupil dynamics provides a physiologically interpretable framework for bimodal emotion assessment.
+    Keywords: EEG, pupil diameter, eye tracking, emotion recognition, aperiodic neural activity, mutual information, cross-modal coupling
+    
+    Introduction
+    Emotion regulates cognition, social functioning, and mental health, and its objective measurement is important for affective computing, clinical screening, and adaptive human–computer interaction. Because single-modal physiological signals are vulnerable to noise and often lack mechanistic interpretability in ecologically valid settings, multimodal approaches combining neural and behavioral signals have been increasingly adopted for emotion assessment . Among the available modalities, electroencephalography (EEG) and eye tracking are particularly complementary: EEG probes millisecond-level cortical dynamics, whereas eye tracking provides a direct readout of attentional allocation and autonomic arousal through gaze behavior and pupil dynamics.
+    Prior EEG research on emotion has focused predominantly on canonical oscillatory bands. Alpha suppression is a well-documented signature of elevated arousal, and increased beta and gamma power accompany heightened emotional and cognitive engagement . Source-level and connectivity analyses further show that emotion engages distributed networks involving prefrontal, parietal, and occipital cortices . However, canonical band power conflates two distinct physiological components: rhythmic oscillations (true peaks) and a background 1/f aperiodic component that pervades the spectrum . Failing to separate these sources can confound interpretation, because apparent “alpha suppression” may in fact reflect changes in aperiodic background activity .
+    Recent advances have repositioned the aperiodic component from a nuisance to an informative physiological marker. The slope of the 1/f spectrum—the aperiodic exponent—indexes the balance of cortical excitation and inhibition (E/I)  and tracks shifts in vigilance, arousal, and consciousness . Age-related flattening of the aperiodic slope has been replicated across species , and recent clinical work shows that the aperiodic exponent tracks symptom severity in treatment-resistant depression . Recent work links aperiodic dynamics specifically to emotion: arousal—rather than valence—is strongly encoded in aperiodic EEG activity arising from thalamocortical interactions . The Spectral Parameterization Resolved in Time (SPRiNT) algorithm  extends static spectral parameterization  with time resolution, enabling dynamic tracking of aperiodic fluctuations that parallel behavioral state changes.
+    Eye tracking metrics—fixation duration, saccade amplitude, blink rate, and pupil diameter—characterize attention allocation and autonomic arousal during emotional processing . Of these, pupil diameter is the most reliably tied to the ascending arousal system: non-luminance-driven pupil changes reflect activity of the locus coeruleus–norepinephrine (LC–NE) system  and covary with catecholaminergic modulation of cortical excitability .  established that pupil dilation scales with emotional arousal rather than valence, and subsequent work has demonstrated that pupil–cortex coupling shapes sensory performance and brain state transitions .
+    Most EEG–eye tracking fusion studies aim to improve emotion classification through feature-level or decision-level combination . While such approaches yield performance gains, they treat the two modalities as parallel inputs and reveal little about the underlying integrative mechanisms. More recent work has begun to characterize the temporal dynamics linking the two streams . At rest, alpha-band EEG couples with pupil size , and intracranial recordings show that pupil-linked arousal reflects aperiodic activity in auditory cortex . Aperiodic pupil fluctuations themselves predict E/I balance and visual attention . Together, these findings suggest that pupil dynamics and the aperiodic EEG component are two independent windows into a shared arousal system, and that their joint analysis may offer mechanistic insight unavailable from either modality alone .
+    Despite this convergence, how aperiodic EEG and pupil dynamics dynamically couple under different emotional conditions—and whether such coupling is spatially structured across cortical regions—remains largely uncharacterized. Existing fusion approaches treat coupling implicitly through black-box models, and the few studies explicitly examining EEG–pupil relations rely on linear correlation, which misses nonlinear dependencies common in physiological signals.
+    Here, we analyzed synchronized 128-channel EEG and high-resolution eye tracking data from a publicly available dataset of 97 adolescents who viewed naturalistic videos of three emotional valences. We applied SPRiNT  to obtain time-resolved aperiodic parameters (Exponent and Offset) and computed cross-modal mutual information (MI) between these parameters and pupil diameter at each electrode. Mutual information captures nonlinear statistical dependencies without assuming linearity or monotonicity, making it well suited to signals governed by distinct physiological processes . We specifically asked: (i) do emotional conditions modulate the magnitude of pupil–aperiodic-EEG coupling? (ii) does such modulation show region-specific topography? (iii) does mutual information offer interpretive advantages over linear measures? By answering these questions, we aim to move beyond correlational feature fusion toward a mechanistically grounded, region-aware characterization of cross-modal emotional processing in adolescents.
+    
+    
+    Materials and Methods
+    
+    Participants and Dataset
+    The data used in this study were sourced from the Child Mind Institute – Multimodal Resource for Studying Information Processing in the Developing Brain (MIPDB), available at https://fcon_1000.projects.nitrc.org/indi/cmi_eeg/ . To ensure sample consistency and research focus, this study was strictly limited to participants under 18 years of age and only utilized the first three videos from the naturalistic stimuli. Other paradigms or videos were not included in the current analysis.
+    The dataset includes high-density EEG, eye tracking, and cognitive and behavioral data from 126 individuals (ages: 6–44 years). We restricted the analysis to participants under 18 years of age, yielding 97 adolescents (ages: 6–18 years). Data inclusion and exclusion criteria were as follows: (1) Inclusion criteria: age &lt; 18 years; completion of the naturalistic stimuli experiment; corresponding EEG and/or eye tracking data available and of acceptable quality; (2) Exclusion criteria: missing corresponding paradigm data; severely missing or unqualified data (e.g., large-scale data dropout, unalignable timestamps, etc.).
+    After quality control screening, the final sample sizes included in the analysis were: Task 1: 62; Task 2: 59; Task 3: 44, with a male-to-female ratio of approximately 4.5:5.5.
+    
+    
+    Recording Setup
+    
+    EEG Recording
+    The electrode system consisted of a 128-channel EEG Geodesic Hydrocel System (size-matched to head circumference). Impedance of each electrode was checked prior to recording and maintained below 40 kΩ to ensure good contact. The EEG sampling rate was 500 Hz with a bandpass filter of 0.1–100 Hz. The online recording reference was at Cz (vertex); data were re-referenced to the average reference offline during preprocessing.
+    Sessions included two interruptions to recheck impedance and reduce it when necessary. During recording, participants were asked to remain as still as possible, with the head stabilized by a chin rest. Snacks and beverages were provided during breaks to alleviate fatigue.
+    
+    
+    Eye Tracking Recording
+    Eye movement data were acquired using the iView-X Red-m system (SMI GmbH) with a spatial resolution of 0.1​∘, gaze position accuracy of 0.5​∘, and sampling rate of 120 Hz. Calibration employed a 5-point grid, validated when any single point showed measurement error &lt;2​∘ across two measurements, or when the mean error across all points was &lt;1​∘.
+    The EEG and eye tracking paradigm order was identical for all participants. Task instructions were displayed on screen, and research assistants answered questions via intercom; for participants approximately ≤12 years old, an additional research assistant was present for supervision.
+    
+    
+    
+    Stimuli and Experimental Procedure
+    The naturalistic stimuli consisted of multiple video segments. This study included only the first three videos as unified contextual stimulus sources. The specific stimulus materials are shown in Table 1, and the presentation settings are detailed in Table 2.
+    
+    Stimulus Material Description
+    VideoName/SourceDuration (s)AudioDescription1E-How: How to Improve at Simple Arithmetic100YesA female instructor teaches tips for addition and multiplication; used to probe attention-related difficulties.2MIT K-12: Fun with Fractals280YesDemonstrates fractal geometry in everyday objects and their generation; used to probe attention-related difficulties.3Diary of a Wimpy Kid Trailer120YesExaggerated depiction of children’s middle school experiences with multiple character segments; used to probe social anxiety.
+    
+    
+    Stimulus Presentation Settings
+    ParameterSettingNotesDisplay device17-inch CRT (SONY Trinitron Multiscan G220)Display size 330×240 mm; resolution 800×600; refresh rate 100 HzViewing distance70 cmUsed for visual angle conversionAmbient lightingSoundproof and dark laboratoryMaintained stable illuminationAudioEnabledAll videos contained audio, played at original volumePresentation softwareMATLAB 6.1 + PsychToolboxParadigm order was identical for all participants
+    
+    To verify that the coupling changes in physiological signals (such as EEG and pupil responses) during the experiment were indeed attributable to emotional valence differences, we performed objective feature analysis and emotion classification validation of the video stimuli. By extracting colorimetric features (e.g., luminance, contrast, saturation, color temperature) and dynamic features (e.g., optical flow motion intensity, scene complexity), we found that videos of different emotional categories exhibited significant differences in physical properties: negative videos were generally characterized by low motion intensity, low contrast, and cool color tones; positive videos were dominated by high motion intensity, high saturation, and warm color tones; while neutral videos exhibited features at intermediate levels. These quantitative feature differences support the video emotion classification, indicating that emotional induction, rather than physical artifacts, was the likely driver of physiological response changes.
+    The task procedure is illustrated in Figure 1a. Participants passively watched naturalistic video stimuli without performing explicit behavioral responses. EEG and/or eye tracking data were simultaneously acquired during the experiment for subsequent analysis of emotion- and cognition-related metrics.
+    As shown in Figure 1, at the outset of the experiment, participants first completed a baseline resting-state recording, which alternated between eyes-open (20 seconds) and eyes-closed (40 seconds) cycles. Subsequently, participants sequentially viewed three videos of different emotional valences (negative, neutral, positive), with 2-second rest screens inserted between videos. Throughout the entire process, high-density EEG and high-resolution eye tracking data were simultaneously acquired.
+    For the multimodal data, we performed systematic preprocessing and feature extraction (Figure 1b): Eye tracking data first underwent denoising and correction, where missing pupil data segments caused by physiological activities such as blinks were repaired via linear interpolation, and then converted into fixation heatmaps, scan paths, and pupil diameter change series representing visual attention and autonomic nervous responses. EEG data were re-referenced and downsampled after acquisition to match the eye tracking sampling rate, and Independent Component Analysis (ICA) was employed to separate and remove artifacts such as electrooculographic (EOG) components, improving signal quality. Subsequently, the SPRiNT algorithm was used to decompose the power spectrum into periodic and aperiodic components (key parameters: Offset and Exponent). Analytically, we first performed statistical tests on the single-modality features (such as pupil size, EEG aperiodic parameters) to examine their differences across video conditions. Then, to directly detect cross-modal eye-EEG interactions, we computed cross-modal dynamic dependence strength between the time series of pupil dynamics and EEG Offset/Exponent parameters. Finally, by statistically comparing these dependence metrics, we aimed to reveal how different emotional videos specifically modulate eye-EEG functional connectivity in specific brain regions, thereby characterizing the neural basis of multimodal information integration during emotional processing.
+    
+    
+    Eye Movement Feature Extraction
+    
+    
+    Experimental paradigm and multimodal data processing pipeline. (a) Task procedure: participants completed a baseline resting-state recording followed by sequential viewing of three emotional videos. (b) Preprocessing and feature extraction workflow for EEG and eye tracking data.
+    
+    Eye tracking technology records eye movement trajectories in real-time, reflecting visual attention allocation and cognitive load. This section details the mathematical theoretical foundations and computational methods for eye movement feature extraction.
+    
+    Fixation Features
+    A fixation is the basic unit of eye movement behavior, defined as a relatively stable dwell state of the eye within a specific region. Fixation features can reflect the allocation patterns of visual attention and the depth of information processing. In emotion recognition research, fixation features are important indicators for assessing cognitive load and emotional states.
+    
+    Mean Fixation Duration.
+    Mean fixation duration reflects the depth of information processing and cognitive load. Longer fixation durations typically indicate more complex information processing or higher task difficulty. In emotion research, negative emotional states often accompany longer fixation durations. Let N fixation events be detected within the time interval [0,T], where the i-th fixation event has onset time tistart and offset time tiend. The duration of the i-th fixation event is:
+    di=tiend−tistart
+    The Mean Fixation Duration (MFD) is defined as the arithmetic mean of all fixation event durations:
+    MFD=1Ni=1Ndi
+    where MFD denotes the mean fixation duration (in milliseconds), N is the total number of fixation events, di is the duration of the i-th fixation event, and tistart, tiend are the onset and offset times of the i-th fixation event.
+    
+    
+    
+    Saccade Features
+    A saccade is the rapid movement of the eye between fixation points, and its characteristic parameters can reflect visual search strategies and attention shift patterns. Saccade features are useful for cognitive load assessment and emotion recognition.
+    
+    Spatial Geometric Computation of Saccade Amplitude.
+    Let the starting fixation point coordinates of the j-th saccade event be (xjstart,yjstart) and the ending fixation point coordinates be (xjend,yjend). The saccade amplitude is computed based on Euclidean distance:
+    Aj=k⋅(xjend−xjstart)2+(yjend−yjstart)2
+    where k is the pixel-to-visual-angle conversion coefficient, typically determined by screen parameters and viewing distance:
+    k=1D⋅tan(θ)
+    where D denotes the viewing distance (mm) and θ denotes the screen visual angle (radians).
+    The Mean Saccade Amplitude (MSA) is:
+    MSA=1Mj=1MAj
+    where M is the total number of saccade events.
+    
+    
+    
+    Blink Features
+    Blink behavior is closely related to autonomic nervous system activity and serves as an important indicator of emotional state and cognitive load. The Blink Rate (BR) is defined as the blink frequency per unit time:
+    BR=KTtotal×60 (blinks/minute)
+    where K is the total number of blink events and Ttotal is the total recording time (seconds).
+    The distribution of Inter-Blink Interval (IBI) typically follows a Gamma distribution:
+    f(t;α,β)=βαΓ(α)tα−1e−βt
+    where α is the shape parameter, β is the scale parameter, Γ(α) is the Gamma function, and t is the inter-blink interval.
+    
+    
+    Pupil Features
+    Pupil diameter changes reflect autonomic nervous system activity and are closely related to cognitive load and emotional arousal level. For binocular recording systems, pupil diameter is computed using a weighted averaging method:
+    P(t)=wL⋅PL(t)+wR⋅PR(t)
+    where the weight coefficients are determined by data quality:
+    wL=QLQL+QR, wR=QRQL+QR
+    where PL(t) and PR(t) denote the left and right eye pupil diameters at time t, QL and QR are the data quality scores for the left and right eyes, and wL and wR are the weight coefficients for the left and right eyes.
+    The Mean Pupil Diameter (MPD) is:
+    MPD=1Lt=1LP(t)
+    where L is the number of valid sampling points.
+    The Pupil Change Rate (PCR) is computed via first-order differencing:
+    PCR(t)=P(t+1)−P(t)Δt
+    where Δt is the sampling interval.
+    The power spectral density analysis of pupil diameter can reveal its frequency-domain characteristics:
+    SP(f)=|FFT[P(t)]|2fs
+    where FFT denotes the Fast Fourier Transform and fs is the sampling frequency.
+    
+    
+    Gaze Dispersion
+    Gaze Dispersion (GD) is based on the average distance between all pairs of fixation points:
+    GD=1N2i&lt;j​dij
+    where N2 is the binomial coefficient and dij is the Euclidean distance between the i-th and j-th fixation points.
+    The fixation range can be quantified by computing the convex hull area of the fixation point set:
+    Shull=12i=1n(xiyi+1−xi+1yi)
+    where (xi,yi) are the convex hull vertex coordinates arranged in counterclockwise order.
+    
+    
+    
+    EEG Spectral Parameterization
+    The SPRiNT (Spectral Parameterization Resolved in Time) algorithm  decomposes the power spectral density of EEG signals into periodic and aperiodic components. Building on the specparam framework , SPRiNT performs short-time Fourier transforms (STFT) over sliding time windows, averages consecutive windows to produce smoothed power spectral density estimates at each time bin, and then parameterizes each spectrum. The mathematical model is:
+    S(f)=L(f)+k=1KGk(f)+ϵ(f)
+    where L(f) is the aperiodic component (1/f noise), Gk(f) is the k-th Gaussian peak (oscillatory component), and ϵ(f) is the residual term.
+    In logarithmic coordinates, the aperiodic component exhibits a linear relationship:
+    log10L(f)=b−χ⋅log10(f)
+    Through iterative fitting :
+    b=Offset, χ=Exponent
+    Each oscillatory peak is modeled by a Gaussian function:
+    Gk(f)=ak⋅exp​−(f−ck)22σk2
+    where ak denotes the amplitude parameter of the k-th peak, ck denotes the center frequency (Hz), and σk denotes the standard deviation parameter.
+    The power of a peak is computed as:
+    PWk=ak⋅σk⋅2π
+    The bandwidth is defined as the full width at half maximum (FWHM):
+    BWk=2σk2ln2
+    To effectively remove outlier interference, a modified Z-score method is employed for outlier detection:
+    Zi=xi−median(X)1.4826⋅MAD(X)
+    When |Zi|&gt;3.5, xi is considered an outlier, where X denotes the periodic and aperiodic component parameters. The physiological significance and clinical relevance of the extracted spectral parameters are summarized in Table 3.
+    
+    Physiological Significance of Spectral Parameters
+    ParameterMathematical DefinitionPhysiological SignificanceSpectral Exponent (χ)Slope of 1/f noiseNeuronal synchronyAperiodic Offset (b)Power at 1 HzOverall neural activityCenter Frequency (CF)Oscillatory peak frequencyNeural oscillation frequencyPower (PW)Oscillatory component energyNeural oscillation strengthBandwidth (BW)Frequency distribution widthOscillatory stability
+    
+    
+    
+    Cross-Modal Coupling Metrics
+    In cognitive neuroscience research, understanding the dynamic coupling between different physiological signals (such as eye movement and EEG) is important. Given that pupil diameter in this study represents a low-frequency, non-stationary autonomic nervous signal, and that aperiodic EEG parameters (Offset/Exponent) serve as slowly-varying state variables fitted from power spectral density, this study employs a more generalized cross-modal dynamic dependence analysis framework aimed at quantifying the statistical dependencies and synergistic patterns between eye movement behavior and EEG activity, rather than phase modulation between periodic oscillations.
+    This study evaluates the dynamic dependence relationships between pupil diameter parameters and the Offset and Exponent of EEG signals through the following multidimensional statistical metrics:
+    
+    1. Mutual Information (MI).
+    Mutual information is a nonlinear metric that measures the statistical dependence between two random variables, quantifying the amount of information one variable contains about the other. Unlike correlation coefficients that capture only linear relationships, mutual information can reveal broader nonlinear dependence patterns. In this study, by computing the mutual information between eye movement signal and EEG aperiodic parameter time series, we capture their nonlinear coupling. It is defined as:
+    I(X;Y)=x∈X​y∈Y​p(x,y)logp(x,y)p(x)⋅p(y)
+    where I(X;Y) represents the mutual information between eye movement signal X and EEG signal Y (larger values indicate stronger dependence), p(x,y) is the joint probability distribution, and p(x) and p(y) are the marginal distributions.
+    
+    
+    2. Pearson Correlation Coefficient.
+    The Pearson correlation coefficient measures the strength and direction of the linear relationship between two continuous variables. Its range is [−1,+1], where +1 indicates perfect positive linear correlation, −1 indicates perfect negative linear correlation, and 0 indicates no linear correlation:
+    r=i=1n(xi−x)(yi−y)i=1n(xi−x)2⋅i=1n(yi−y)2
+    
+    
+    3. Spearman Rank Correlation Coefficient.
+    The Spearman rank correlation coefficient is a nonparametric metric that assesses the strength and direction of the monotonic relationship between two variables. It does not require data to follow a normal distribution, nor does it require the relationship to be linear—only monotonic:
+    ρs=1−6i=1ndi2n(n2−1)
+    where ρs denotes the Spearman rank correlation coefficient, and di is the difference between the ranks of variable X and variable Y at the i-th data point.
+    
+    
+    4. Cross-Correlation Coefficient.
+    The cross-correlation function measures the similarity between two time series at different time lags, thereby detecting their lag-dependent relationships. By analyzing the time lag at which the cross-correlation function peak occurs, one can infer the leading or lagging influence of one signal on another.
+    In the data analysis pipeline, we first performed preprocessing and outlier detection on the raw eye movement and EEG signals, employing an interquartile range (IQR)-based method to maintain data quality:
+    Outlier range: [Q1−k⋅IQR, Q3+k⋅IQR]
+    where Q1 is the first quartile, Q3 is the third quartile, IQR is the interquartile range, and k is the threshold coefficient.
+    Subsequently, we visualized the distribution of coupling metric strengths under different video conditions using violin plots and employed the Mann-Whitney U test for between-group comparisons, which effectively addresses the non-normal distribution characteristics commonly observed in physiological data. Additionally, we calculated Cohen’s d effect size to assess the biological significance of differences:
+    d=x1−x2sp
+    where x1 and x2 are the sample means of the two groups (e.g., coupling strength for different emotional videos), and sp denotes the pooled standard deviation.
+    This multi-metric approach allows us to examine how different video content modulates the functional connectivity between eye movements and EEG activity, contributing to our understanding of visual attention and emotional processing. The use of multiple metrics and statistical controls supports the reliability of the findings.
+    
+    
+    
+    
+    Results
+    This study examined the neurophysiological mechanisms of emotional processing at both the single-modality feature level and the cross-modal coupling level through the analysis of eye tracking and EEG data during viewing of different emotional videos. Results reveal that different emotional videos not only elicit modality-specific eye movement and EEG responses, but also significantly modulate the patterns of functional connectivity between eye movement and EEG activity.
+    
+    Single-Modality Feature Analysis
+    We first conducted detailed statistical analyses on the single-modality features of eye tracking and EEG separately.
+    
+    Pupil Diameter as an Emotional Arousal Indicator
+    
+    
+    Pupil diameter distributions across three emotional video conditions.
+    
+    Regarding eye movement features, we performed statistical tests on multiple metrics including fixation point distribution, scan path complexity, and pupil diameter. Results showed that among all these metrics, only pupil size exhibited stable and statistically significant differences across video conditions. As shown in Figure 2, the pupil diameter distributions elicited by the three emotional videos exhibited good separation patterns: the pupil diameter distribution under the negative video condition had the widest range and was overall shifted toward larger values; the neutral video produced a relatively concentrated pupil diameter distribution; while the positive video showed moderate distribution characteristics. This finding indicates that pupil size, as a physiological indicator regulated by the autonomic nervous system, is sensitive to the emotional stimulus materials used and can discriminate arousal differences across emotional states.
+    
+    
+    Aperiodic EEG Parameter Extraction and Topography
+    We employed the SPRiNT algorithm to perform parameterized decomposition of the preprocessed EEG signals. The core of this method is to precisely deconstruct the power spectrum of raw EEG signals into two components: the periodic component (fitted by a series of Gaussian peaks, reflecting rhythmic neural oscillations) and the aperiodic component (fitted by a power-law function, reflecting background activity). Through this pipeline, we extracted parameters characterizing periodic activity (center frequency CF, bandwidth BW, peak power PW) and aperiodic activity (Offset and Exponent) for each participant at each time point.
+    Figure 3 illustrates the extraction pipeline from raw EEG to parameterized features with representative results. First, the SPRiNT algorithm achieves high-precision fitting of single-trial power spectra (Figure 3A), clearly separating periodic peaks (black curve) from the aperiodic background (blue line). Based on this, we further generated topographic maps of the average parameter distributions across all participants across the whole brain. As shown in Figure 3B, the parameters Exponent and Offset exhibit systematic spatial distribution patterns across the cerebral cortex. Exponent values are generally higher in prefrontal regions, while sensorimotor and visual cortices show relatively larger Offset values. This gradient distribution pattern is consistent with the hierarchical functional organization of the cerebral cortex, indicating that the extracted parameters have clear neurophysiological meaning.
+    
+    
+    Temporal Covariation of Pupil and EEG Aperiodic Parameters
+    
+    
+    SPRiNT algorithm extraction pipeline. (A) Power spectrum fitting showing separation of periodic peaks from aperiodic background. (B) Topographic distribution of aperiodic parameters (Exponent and Offset).
+    
+    Before examining statistical differences, we first observed the temporal covariation between behavioral and EEG activities. Figure 4 displays the time courses of pupil diameter and EEG Offset/Exponent parameters during a representative time segment. Clear covariation trends among the three measures can be intuitively observed: fluctuations in pupil diameter are frequently accompanied by synchronous variations in Offset and Exponent parameters. This phenomenon provides preliminary, intuitive evidence for subsequently investigating the coupling relationship between pupil dynamics (as an indicator of autonomic nervous and attentional processes) and background brain electrical activity.
+    
+    
+    Emotion-Related Differences in Aperiodic Parameters
+    
+    
+    Temporal covariation of pupil diameter and EEG aperiodic parameters (Offset and Exponent) during a representative time segment.
+    
+    Although the time series showed covariation trends, whether different emotional videos elicited significant parameter-level changes still requires statistical confirmation. Statistical analysis of aperiodic parameters revealed the following.
+    The Offset parameter showed significant overall differences across the three video groups (p&lt;0.05). However, post-hoc pairwise comparisons revealed generally low effect sizes. This indicates that although emotional stimuli induced statistically significant changes in overall background brain activity levels, the actual magnitude of these changes was limited, suggesting it may not be the most sensitive indicator for discriminating different emotional states.
+    In contrast, the Exponent parameter demonstrated stronger discriminative validity. Statistical tests confirmed not only its overall significance across the three video groups, but more importantly, post-hoc analyses revealed that Exponent showed medium effect size significant differences between Video 1 (negative) and Video 2 (neutral), as well as between Video 2 (neutral) and Video 3 (positive). This result indicates that the “scale-free” property of background brain activity can stably discriminate emotional state transitions from negative to neutral and from neutral to positive, carrying physiological relevance.
+    
+    
+    Regional Specificity of Aperiodic Parameter Differences
+    To more precisely localize the brain region sources of the above differences, we conducted region-specific statistical comparisons. Figure 5 visualizes the significance of Offset and Exponent differences across brain regions and video pairs. Results showed that the significant Exponent differences (Video 1 vs. 2, Video 2 vs. 3) were not uniformly distributed across the whole brain, but were concentrated in higher-order association cortices such as the prefrontal and parietal regions. These brain regions are closely associated with emotion regulation, interoception, and cognitive evaluation, and their Exponent changes may reflect shifts in brain information processing modes under different emotional loads. Offset showed different differential regions but also exhibited specific distribution patterns. This finding highlights the importance of fine-grained spatial analysis, helping us identify the core brain networks most sensitive to emotional content.
+    
+    
+    
+    Cross-Modal Coupling Analysis
+    
+    
+    Regional distribution of statistical significance for Offset and Exponent differences across brain regions and video pairs.
+    
+    To examine the dynamic functional connectivity between eye movements and EEG activity, we computed the cross-modal mutual information and statistical dependence strength between pupil size and EEG Exponent/Offset parameters.
+    
+    Global Coupling Strength Across Emotional Conditions
+    To examine the modulatory effects of different emotional videos on eye-EEG functional connectivity, we first performed an overall analysis of the coupling strength between pupil diameter and EEG aperiodic parameters (Offset, Exponent). The Kruskal-Wallis test indicated that all coupling metrics showed significant between-group differences across the three video conditions (e.g., Exponent-pupil coupling, H=6974.59, p&lt;0.000001), confirming at the overall level that emotional states modulate cross-modal neural coupling.
+    Further between-group comparisons revealed specific differential patterns of coupling strength across emotional video conditions. Analysis showed that multiple coupling metrics exhibited highly consistent patterns of change in pairwise video comparisons. Specifically, Offset-pupil coupling was significantly weaker in the negative vs. neutral video comparison (Spearman r=−0.232, p&lt;0.001), while it was significantly stronger in the neutral vs. positive video comparison (Spearman r=0.319, p&lt;0.001). This contrasting pattern was validated across multiple metrics: the Offset cross-correlation coefficient similarly showed significantly reduced coupling strength for negative vs. neutral videos (r=−0.232) and significantly increased coupling strength for neutral vs. positive videos (r=0.319).
+    Notably, Exponent-pupil coupling exhibited a more complex but consistent between-group difference pattern. Its Pearson correlation coefficient showed significant negative differences in both the negative-neutral and neutral-positive comparisons (−0.195 and −0.127, respectively), but displayed significant positive differences in the direct negative-positive comparison (0.075).
+    Particularly informative were the mutual information-based coupling metrics provided additional evidence. Offset-MI maintained extremely high coupling strength in both the negative-neutral and neutral-positive comparisons (3.975 and 3.850, respectively), while Exponent-MI similarly showed stable high values in these two key comparisons (3.957 and 3.786). These findings collectively demonstrate that: first, eye-EEG coupling strength is highly specific to different emotional video content, clearly distinguishing neural integration patterns under negative, neutral, and positive emotional states; second, the brain employs different information processing strategies under negative vs. neutral and neutral vs. positive video conditions; third, this cross-modal coupling contains significant nonlinear characteristics, reflecting the emotion-specific modulation of dynamic interactions between the autonomic and central nervous systems.
+    
+    
+    Regional Specificity of Coupling Patterns
+    When examining the spatial distribution patterns of coupling strength, we found that eye-EEG coupling exhibited significant regional specificity under different emotional video conditions. As shown in Figure 6, the Offset/Exponent-pupil coupling topographic maps indicate that different brain regions responded distinctly to emotional content.
+    
+    
+    Topographic maps of Offset/Exponent-pupil coupling strength (mutual information and Spearman correlation) under different emotional video conditions.
+    
+    The prefrontal cortex maintained high mutual information coupling strength across all video conditions, with particularly notable coupling enhancement under the negative video condition. Meanwhile, the parietal and occipital regions showed distinct coupling patterns under the positive video condition, with both mutual information values and Spearman correlation coefficients showing significant enhancement. This spatial distribution suggests that anterior brain regions may be more involved in the evaluation and regulation of emotional content, while posterior sensory cortices may be responsible for perceptual processing of positive emotional stimuli.
+    Further regional mutual information statistical test results (Figure 7) provided quantitative evidence for the above spatial distribution patterns.
+    
+    
+    Regional mutual information statistical test results for cross-modal coupling across emotional video conditions.
+    
+    Offset-pupil mutual information in central regions (including the central area and anterior cingulate) exhibited the most stable between-group differences, achieving statistical significance in all pairwise video comparisons. Notably, the prefrontal cortex showed significant differences between negative and positive videos for both Offset and Exponent mutual information metrics, which is highly consistent with prefrontal mechanisms of emotion regulation. Additionally, the temporal region also showed significant between-group differences in Offset-pupil mutual information. The regional distribution of Offset-based coupling differences is further illustrated in Figure 7. These results demonstrate that different emotional content specifically modulates eye-EEG functional connectivity across distributed brain networks, where the prefrontal-limbic system pathway may primarily handle negative emotional content, while sensory-motor integration regions are more involved in processing positive emotional content.
+    Similar regional specificity patterns were also observed for other coupling metrics (including cross-correlation and Spearman correlation coefficients; see Supplementary Figure S1), further supporting the main mutual information findings.
+    In summary, our study provides evidence from both single-modality feature and cross-modal coupling dimensions, demonstrating that different emotional video stimuli not only elicit independent changes in pupil size and EEG background activity parameters, but also significantly modulate their dynamic interactions, with this modulatory effect exhibiting specific spatial distribution patterns in mutual information metrics. These findings inform our understanding of multimodal information integration during emotional processing and offer a methodological basis for future multimodal signal-based emotion recognition research.
+    
+    
+    
+    
+    Discussion
+    This study investigated how emotional content modulates the coupling between aperiodic EEG activity and pupil dynamics in adolescents viewing naturalistic videos. Below we interpret our findings and consider their implications.
+    At the eye movement level, pupil diameter exhibited significant dilation under the high-arousal negative emotional video, consistent with the classical findings of , reaffirming the robustness of pupil metrics in emotion assessment. At the EEG level, the aperiodic parameter (particularly the Exponent) demonstrated superior discriminative ability for emotional states compared to traditional frequency band features. This finding suggests that the scale-free property of background brain activity may reflect the regulation of excitation/inhibition (E/I) balance under different emotional states, consistent with the theoretical model proposed by  and the hypothesis on scale-free brain activity proposed by . The manifestation of this effect in the child and adolescent population further extends the developmental neuroscience findings of . Topographically, the emotion-related Exponent differences concentrated over prefrontal and parietal cortices, consistent with the role of higher-order association areas in emotional evaluation and cognitive control.
+    The core contribution of this study is the demonstration that emotional content modulates the statistical dependence between pupil diameter and aperiodic EEG parameters. This finding builds on evidence that pupil dynamics and aperiodic EEG are two convergent windows on the arousal system.  reported stable alpha–pupil coupling during inactive wakefulness, while intracranial recordings by  showed that pupil-linked arousal reflects aperiodic neural activity.  further demonstrated that aperiodic fluctuations within pupil size itself predict cortical E/I balance and visual attention. Our results extend these observations to active emotional processing: emotion reshapes the joint dynamics between the two modalities, as recently reviewed by . The physiological substrate plausibly involves the LC–NE system , which jointly modulates pupil size and cortical desynchronization .
+    Regional analyses revealed a striking anterior–posterior dissociation: prefrontal coupling was strongest under negative videos, whereas parietal and occipital coupling peaked under positive videos. The prefrontal enhancement under negative content is consistent with the prefrontal cortex’s role in top-down cognitive control during negative affect . The posterior enhancement under positive content may reflect sensory–perceptual integration of positively valenced stimuli . This dissociation provides region-level evidence that emotion differentially recruits prefrontal–limbic versus sensory–parietal pathways .
+    Methodologically, separating aperiodic from periodic EEG components is essential for accurate emotion decoding; mutual information captures nonlinear cross-modal dependencies that linear measures miss ; and region-aware analysis is necessary to avoid diluting emotion-specific spatial patterns. Clinically, given that the aperiodic exponent tracks symptom severity in depression , region-aware pupil–EEG coupling metrics may offer objective indicators for early screening in adolescent populations with emotion regulation deficits.
+    Several limitations should be acknowledged. The wide age range (6–18 years) spans substantial developmental variability that may introduce heterogeneity in the coupling patterns, and the absence of subjective emotion ratings prevents direct confirmation of participants’ affective states during viewing. In addition, our analyses are correlational, so the causal direction of the observed EEG–pupil dependencies remains to be established through methods such as Granger causality or dynamic causal modeling. As a single-center study relying on one dataset, generalizability to other populations and paradigms requires external validation. Finally, the present work focused exclusively on aperiodic parameters; how interactions with periodic (oscillatory) components shape cross-modal coupling is an open question for future investigation.
+    
+    
+    Conclusion
+    This study investigated the coupling relationship between neural activity and overt behavior under different emotional states during naturalistic video stimulation by constructing a temporally synchronized eye-EEG bimodal acquisition and analysis framework. Based on data analysis from 97 participants under 18 years of age, we obtained the following core findings: aperiodic EEG activity (particularly the Exponent parameter) is a sensitive neural marker of emotional state transitions, with its emotional modulation effects concentrated in higher-order association cortices such as the prefrontal and parietal regions; the cross-modal coupling between pupil dynamics and EEG is specifically modulated by emotional content, and the coupling patterns exhibit spatial functional dissociation characterized by prefrontal dominance of cognitive regulation and posterior cortical involvement in perceptual integration. This study demonstrates the dynamic regulatory effects of emotion on eye-EEG coupling under naturalistic viewing conditions, offering a theoretical perspective for understanding the interplay between neural and behavioral processes during emotional processing. The analysis pipeline based on “physiology-behavior coupling” constructed herein provides a practical approach for interpretable emotion assessment in dynamic real-world scenarios, with potential applications in human-computer interaction, adaptive feedback in online education, and adolescent mental health screening. Future research should further expand sample sizes, incorporate subjective ratings, and integrate causal modeling methods to advance the translation of this framework toward clinical applications.
+    99
+    Al-Nafjan, A., Hosny, M., Al-Ohali, Y., and Al-Wabil, A. (2017). Review and classification of emotion recognition based on EEG brain-computer interface system research: a systematic review. Applied Sciences, 7(12):1239.
+    Bijanki, K., et al. (2024). Aperiodic (1/f) neural activity robustly tracks symptom severity changes in treatment-resistant depression. Biol. Psychiatry Cogn. Neurosci. Neuroimaging, 10(2):186–194.
+    Borah, R. M., Pathak, A., and Banerjee, A. (2024). Emotion arousal but not valence is strongly represented in aperiodic EEG activity stemming from thalamocortical interactions. Preprint. bioRxiv. doi:10.1101/2024.03.11.584477.
+    Bradley, M. M., Miccoli, L., Escrig, M. A., and Lang, P. J. (2008). The pupil as a measure of emotional arousal and autonomic activation. Psychophysiology, 45(4):602–607.
+    Dimigen, O., Sommer, W., Hohlfeld, A., Jacobs, A. M., and Kliegl, R. (2011). Coregistration of eye movements and EEG in natural reading: analyses and review. J. Exp. Psychol. Gen., 140(4):552–572.
+    Donoghue, T., Haller, M., Peterson, E. J., Varma, P., Sebastian, P., Gao, R., et al. (2020). Parameterizing neural power spectra into periodic and aperiodic components. Nat. Neurosci., 23(12):1655–1665.
+    Etkin, A., Egner, T., and Kalisch, R. (2011). Emotional processing in anterior cingulate and medial prefrontal cortex. Trends Cogn. Sci., 15(2):85–93.
+    Gao, R., Peterson, E. J., and Voytek, B. (2017). Inferring synaptic excitation/inhibition balance from field potentials. NeuroImage, 158:70–78.
+    He, B. J. (2014). Scale-free brain activity: past, present, and future. Trends Cogn. Sci., 18(9):480–487.
+    Ibáñez-Molina, A. J., Soriano, M. F., and Iglesias-Parro, S. (2020). Mutual information of multiple rhythms for EEG signals. Front. Neurosci., 14:574796.
+    Joshi, S., Li, Y., Kalwani, R. M., and Gold, J. I. (2016). Relationships between pupil diameter and neuronal activity in the locus coeruleus, colliculi, and cingulate cortex. Neuron, 89(1):221–234.
+    Keil, A., Müller, M. M., Gruber, T., Wienbruch, C., Stolarova, M., and Elbert, T. (2012). Effects of emotional arousal in the cerebral hemispheres: a study of oscillatory brain activity and event-related potentials. Clin. Neurophysiol., 123(6):1092–1103.
+    Lakatos, P., Karmos, G., Mehta, A. D., Ulbert, I., and Schroeder, C. E. (2008). Entrainment of neuronal oscillations as a mechanism of attentional selection. Science, 320(5872):110–113.
+    Langer, N., Ho, E. J., Alexander, L. M., Xu, H. Y., Jozanovic, R. K., Henin, S., et al. (2017). A resource for assessing information processing in the developing brain using EEG and eye tracking. Sci. Data, 4:170040.
+    Lendner, J. D., Helfrich, R. F., Mander, B. A., Romundstad, L., Lin, J. J., Walker, M. P., et al. (2020). An electrophysiological marker of arousal level in humans. eLife, 9:e55092.
+    Lu, Y., Zheng, W.-L., Li, B., and Lu, B.-L. (2015). Combining eye movements and EEG to enhance emotion recognition. In Proc. 24th Int. Joint Conf. Artif. Intell. (IJCAI), pp. 1170–1176.
+    Maldonado, P. E., Egaña, J. I., Devia, C., Rosales Jubal, E., Schwalm, M., and Montefusco-Siegmund, R. (2022). Alpha EEG activity and pupil diameter coupling during inactive wakefulness in humans. eNeuro, 9(2):ENEURO.0060-21.2022.
+    Mocchi, M., Bartoli, E., Magnotti, J. F., et al. (2024). Pupil-linked arousal reflects intracranial aperiodic neural activity in the human auditory cortex. Preprint. Research Square. doi:10.21203/rs.3.rs-4290405/v1.
+    Nie, D., Wang, X.-W., Shi, L.-C., and Lu, B.-L. (2011). EEG-based emotion recognition during watching movies. In Proc. 5th Int. IEEE/EMBS Conf. Neural Eng., pp. 667–670.
+    Nikolaev, A. R., Pannasch, S., Ito, J., and Belopolsky, A. V. (2016). Eye movement-related brain activity during perceptual and cognitive processing. Front. Syst. Neurosci., 10:42.
+    Nobukawa, S., Shirama, A., Takahashi, T., and Toda, S. (2024). Recent trends in multiple metrics and multimodal analysis for neural activity and pupillometry. Front. Neurol., 15:1489822.
+    Ochsner, K. N. and Gross, J. J. (2005). The cognitive control of emotion. Trends Cogn. Sci., 9(5):242–249.
+    Østergaard, F. G., Penninx, B. W. J. H., Das, N., et al. (2024). The aperiodic exponent of neural activity varies with vigilance state in mice and men. PLOS ONE, 19(8):e0301406.
+    Ostlund, B. D., Donoghue, T., Anaya, B., et al. (2021). Spectral parameterization for studying neurodevelopment: how and why. Dev. Cogn. Neurosci., 51:101073.
+    Pfeffer, T., Avramiea, A.-E., Nolte, G., Engel, A. K., Linkenkaer-Hansen, K., and Donner, T. H. (2018). Catecholamines alter the intrinsic variability of cortical population activity and perception. PLoS Biol., 16(2):e2003453.
+    Plöchl, M., Ossandón, J. P., and König, P. (2012). Combining EEG and eye tracking: identification, characterization, and correction of eye movement artifacts in electroencephalographic data. Front. Hum. Neurosci., 6:278.
+    Rajkai, C., Lakatos, P., Chen, C.-M., Pincze, Z., Karmos, G., and Schroeder, C. E. (2008). Transient cortical excitation at the onset of visual fixation. Cereb. Cortex, 18(1):200–209.
+    Ray, R. D. and Zald, D. H. (2012). Anatomical insights into the interaction of emotion and cognition in the prefrontal cortex. Neurosci. Biobehav. Rev., 36(1):479–501.
+    Soleymani, M., Pantic, M., and Pun, T. (2012). Multimodal emotion recognition in response to videos. IEEE Trans. Affect. Comput., 3(2):211–223.
+    Stein, B. E. and Stanford, T. R. (2008). Multisensory integration: current issues from the perspective of the single neuron. Nat. Rev. Neurosci., 9(4):255–266.
+    Su, Y., Li, W., Bi, N., and Lv, Z. (2019). Adolescents environmental emotion perception by integrating EEG and eye movements. Front. Neurorobot., 13:46.
+    Tan, G., Xu, K., Liu, J., and Liu, H. (2021). A trend on autism spectrum disorder research: eye tracking–EEG correlative analytics. IEEE Trans. Cogn. Dev. Syst., 14(3):678–691.
+    Temereanca, S., Hurné, D. E., Bhatt, R., and Bhatt, D. L. (2012). Rapid changes in thalamic firing synchrony during repetitive whisker stimulation. J. Neurosci., 32(44):15218–15226.
+    Voytek, B., Kramer, M. A., Case, J., Lepage, K. Q., Tempesta, Z. R., Knight, R. T., et al. (2015). Age-related changes in 1/f neural electrophysiological noise. J. Neurosci., 35(38):13257–13265.
+    Wang, R. and Jia, J. (2024). Aperiodic pupil fluctuations at rest predict orienting of visual attention. Preprint. bioRxiv. doi:10.1101/2024.04.26.591420.
+    Waschke, L., Tune, S., and Obleser, J. (2019). Local cortical desynchronization and pupil-linked arousal differentially shape brain states for optimal sensory performance. eLife, 8:e51501.
+    Wilson, L. E., da Silva Castanheira, J., and Baillet, S. (2022). Time-resolved parameterization of aperiodic and periodic brain activity. eLife, 11:e77348.
+    Wu, X., Zheng, W.-L., Li, Z., and Lu, B.-L. (2022). Investigating EEG-based functional connectivity patterns for multimodal emotion recognition. J. Neural Eng., 19(1):016012.
+    Zhang, J., Park, S., Cho, A., and Whang, M. (2022). Recognition of emotion by brain connectivity and eye movement. Sensors, 22(18):6736.
+    Zhao, S., Li, G., Tao, R., et al. (2021). Emotion recognition from multiple modalities: fundamentals and methodologies. IEEE Signal Process. Mag., 38(6):59–68.
+    Zheng, W.-L., Liu, W., Lu, Y., Lu, B.-L., and Cichocki, A. (2019). EmotionMeter: a multimodal framework for recognizing human emotions. IEEE Trans. Cybern., 49(3):1110–1122.
+    
+    
+    Data Availability Statement
+    The EEG and eye tracking data used in this study are publicly available through the Child Mind Institute Multimodal Resource for Studying Information Processing in the Developing Brain (MIPDB), accessible via the 1,000 Functional Connectomes Project and its International Neuroimaging Data-sharing Initiative (FCP/INDI) at http://fcon_1000.projects.nitrc.org/indi/cmi_eeg/. Analysis code is available from the corresponding author upon reasonable request.
+    
+    
+    Ethics Statement
+    The data used in this study were obtained from the publicly available MIPDB dataset . The original data collection was approved by the Chesapeake Institutional Review Board. Written informed consent was obtained from all participants or their legal guardians, and written assent was obtained from participants under the age of 18. The current secondary analysis was conducted in accordance with the ethical principles of the Declaration of Helsinki.
+    
+    
+    Author Contributions
+    ML conceived and designed the study. ML and GT curated the data, performed the data analyses, and wrote the manuscript. XT contributed to figure generation. YW contributed to the analysis strategy and method development. YW, HL, LA, and JY contributed to the development and critical revision of the manuscript. ML and GJ supervised the project, guided the analytical strategy, and revised the final manuscript. All authors contributed to the article and approved the submitted version.
+    
+    
+    Funding
+    ML was supported by Hangzhou Dianzi University Seed Fund Project (KYS055623037) and Zhejiang Provincial Higher Education Institutions’ Basic Operations Project (GK239909299001-025). GJ was supported by the Zhejiang Key Research and Development Program under Grant No. 2026C01028 and No. 2023C03194.
+    
+    
+    Conflict of Interest
+    The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.
+    
+    
+    Acknowledgments
+    The authors thank the Child Mind Institute for making the MIPDB dataset publicly available.
+    
+    
+    Abbreviations
+    APCT, Alternate Prism Cover Test; BW, Bandwidth; CF, Center Frequency; E/I, Excitation/Inhibition; EEG, Electroencephalography; EOG, Electrooculography; FFT, Fast Fourier Transform; FWHM, Full Width at Half Maximum; IBI, Inter-Blink Interval; ICA, Independent Component Analysis; IQR, Interquartile Range; LC–NE, Locus Coeruleus–Norepinephrine; MAD, Median Absolute Deviation; MFD, Mean Fixation Duration; MI, Mutual Information; MIPDB, Multimodal Resource for Studying Information Processing in the Developing Brain; MPD, Mean Pupil Diameter; MSA, Mean Saccade Amplitude; PCR, Pupil Change Rate; PW, Peak Power; SPRiNT, Spectral Parameterization Resolved in Time; STFT, Short-Time Fourier Transform.
+    
+    
+      
+        
+                
+        
+        
+              
+      
+    
+  
+

@@ -1,0 +1,74 @@
+review 1
+The manuscript examines emotion-specific coupling between EEG-derived aperiodic activity and pupil diameter during naturalistic video viewing in adolescents. In broad terms, it asks whether emotional valence modulates the strength and topography of EEG-pupil mutual information, and whether these effects are better captured by time-resolved aperiodic EEG features such as exponent and offset. The study uses a multimodal dataset from adolescents, combines 128-channel EEG with eye-tracking, and applies SPRiNT to estimate time-varying aperiodic parameters across three emotionally distinct video conditions. Overall, the manuscript addresses an interesting and relevant topic by examining emotional processing using EEG and eye-tracking-derived features. The study has potential value; however, several aspects of the manuscript especially statistical analysis require clarification and improvement to enhance transparency, methodological rigor, and overall readability. My comments are listed as follows.
+该稿件研究了青少年在观看自然视频时，脑电图（EEG）导出的非周期性活动与瞳孔直径之间的情绪特异性耦合关系。从广义上讲，它探讨了情绪效价是否调节了 EEG-瞳孔互信息的强度和拓扑结构，以及这些效应是否能更好地通过时间分辨的非周期性 EEG 特征（如指数和偏移）来捕捉。该研究使用来自青少年的多模态数据集，结合 128 通道脑电图与眼动追踪，并应用 SPRiNT 方法来估计三种情绪差异视频条件下的时变非周期性参数。总体而言，该稿件通过使用脑电图和眼动追踪导出的特征来研究情绪处理，探讨了有趣且相关的话题。该研究具有潜在价值；然而，稿件中的一些方面，尤其是统计分析，需要澄清和改进，以提高透明度、方法严谨性和整体可读性。我的评论如下。
+1- The manuscript would benefit from a clearer and more explicit articulation of the theoretical rationale linking aperiodic EEG parameters (especially exponent and offset) to emotional processing and autonomic arousal. While the study assumes that these parameters reflect meaningful neurophysiological states, the introduction should more thoroughly explain why these specific measures are expected to be sensitive to emotional valence and how they relate mechanistically to pupil-linked arousal systems.
+1- 这篇手稿需要更清晰和明确地阐述将非周期性脑电图参数（尤其是指数和偏移）与情绪处理和自主神经唤醒联系起来的理论依据。尽管研究假设这些参数反映了有意义的神经生理状态，但引言部分应更全面地解释为什么这些特定指标预计对情绪效价敏感，以及它们如何从机制上与瞳孔相关的唤醒系统相关联。
+2- The preprocessing pipeline for both EEG and pupil signals should be described in greater methodological detail. In particular, the manuscript should clarify artifact rejection procedures, filtering parameters, bad-channel handling, interpolation methods, and the strategy used to correct eye-blink or movement artifacts in the pupil signal.
+2- 应该更详细地描述用于脑电图和瞳孔信号的预处理流程。特别是，手稿应阐明伪影剔除程序、滤波参数、坏通道处理、插值方法，以及用于校正瞳孔信号中眨眼或运动伪影的策略。
+3- The temporal alignment between EEG-derived aperiodic parameters and pupil diameter should be described more explicitly. Because pupil responses often have slower temporal dynamics compared with EEG activity, the manuscript should clarify whether temporal lag, smoothing, or resampling procedures were applied prior to computing cross-modal coupling, and whether potential lagged relationships were examined.
+3- 应更明确地描述脑电图（EEG）衍生非周期参数与瞳孔直径之间的时间对齐关系。由于瞳孔反应的时间动态通常比脑电活动慢，稿件应阐明在计算跨模态耦合之前是否应用了时间滞后、平滑或重采样程序，以及是否检查了潜在的滞后关系。
+4- The mutual information (MI) analysis is a central component of the study, yet the estimation procedure requires additional clarification. The manuscript should report the specific MI estimator used, parameter settings (e.g., binning strategy or kernel-based estimation), and whether normalization procedures were applied. It would also strengthen the study to include robustness checks demonstrating that the reported results remain stable under alternative estimation parameters.
+4- 互信息（MI）分析是研究的核心组成部分，但其估计程序需要进一步阐明。稿件应报告所使用的具体 MI 估计器、参数设置（例如，分箱策略或基于核的估计），以及是否应用了归一化程序。此外，包括稳健性检验以证明在替代估计参数下报告的结果保持稳定，将有助于加强研究。
+5- Given the large number of EEG channels and regional comparisons, the statistical analysis should clearly explain how multiple comparisons were controlled. The manuscript would benefit from a more explicit description of the correction method applied (e.g., FDR or cluster-based approaches) and whether reported regional effects remain significant after appropriate correction.
+5- 考虑到脑电图（EEG）通道数量众多以及区域比较的情况，统计分析应明确说明如何控制多重比较。文稿在描述所应用的校正方法（例如，FDR 或基于簇的方法）方面可以更加明确，并说明报告的区域效应在适当校正后是否仍然显著。
+6- The statistical analysis strategy for comparing emotional video conditions requires careful reconsideration. The authors state that they used non-parametric tests (Mann-Whitney U for pairwise comparisons between videos and Kruskal-Wallis for comparisons across multiple videos), which is, in principle, appropriate when distributional assumptions of normality are violated. However, these specific choices appear misaligned with the repeated-measures nature of the design. In this dataset, the same participants view multiple videos of different emotional valence, so observations across conditions are not independent but within-subject. Both Mann-Whitney U and Kruskal-Wallis tests are designed for independent groups, and therefore they do not appropriately account for the dependency structure inherent in repeated-measures data. A more suitable approach would be to use within-subject non-parametric tests, such as the Wilcoxon signed-rank test for pairwise comparisons between emotional conditions, and a Friedman test (or, preferably, mixed-effects models) for comparisons involving more than two conditions, while explicitly modeling the subject as a repeated factor. In addition, given the number of regional and condition-wise comparisons, it is essential to clearly describe and apply an appropriate multiple-comparisons correction procedure (e.g., FDR or cluster-based methods). I recommend that the authors revise the statistical framework to use tests that respect the paired structure of the data and report whether the main findings remain robust under these corrected, within-subject appropriate analyses.
+6- 比较情绪视频条件的统计分析策略需要重新仔细考虑。作者声称他们使用了非参数检验（Mann-Whitney U 检验用于视频间的两两比较，Kruskal-Wallis 检验用于多个视频间的比较），这在原则上适用于违反正态分布假设的情况。然而，这些具体选择似乎与设计的重复测量性质不一致。在这个数据集中，相同的参与者观看不同效价的多部视频，因此不同条件下的观察值并非独立而是属于同一被试。Mann-Whitney U 检验和 Kruskal-Wallis 检验都是为独立组设计的，因此它们不能适当地考虑重复测量数据中固有的依赖结构。更合适的方法是使用重复测量的非参数检验，例如使用 Wilcoxon 符号秩检验进行情绪条件间的两两比较，以及使用 Friedman 检验（或者更优选的混合效应模型）进行涉及两个以上条件的比较，同时明确将被试建模为重复因素。 此外，鉴于存在大量区域和条件比较，必须明确描述并应用适当的多次比较校正程序（例如 FDR 或基于聚类的方法）。我建议作者修订统计框架，使用尊重数据配对结构的检验方法，并报告在经过校正、适用于个体内分析的这些方法下，主要发现是否仍然稳健。
+7- The reporting of statistical results should also be improved. At present, the manuscript reports result mainly in terms of p-values, which provides limited information about the magnitude and practical significance of the effects. It is recommended that the authors also report appropriate effect size measures and include a comprehensive statistical results table presenting the test statistics, exact p-values, and effect sizes for all comparisons. Providing these details would improve transparency and allow readers to better evaluate the strength and relevance of the reported findings.
+7- 统计结果的报告也应得到改进。目前，稿件主要用 p 值报告结果，这提供了关于效应大小和实际意义的有限信息。建议作者也报告适当效应量指标，并包含一个全面的统计结果表，列出所有比较的检验统计量、精确 p 值和效应量。提供这些详细信息将提高透明度，并使读者能够更好地评估报告发现的强度和相关性。
+8- Reviewing the references https://doi.org/10.1016/j.jtbi.2022.111381 and https://doi.org/10.1016/j.compbiomed.2022.106461 could help enrich the theoretical background of the present study, particularly regarding the brain regions involved in emotional processing based on EEG signals.
+8- 查阅参考文献 https://doi.org/10.1016/j.jtbi.2022.111381 和 https://doi.org/10.1016/j.compbiomed.2022.106461 有助于丰富本研究的理论背景，特别是在基于脑电图信号的情绪处理相关脑区方面。
+9- The manuscript reports an outlier detection range (p. 11), but it is not clearly stated whether data points falling within or outside this range are considered outliers. Based on the description, it appears that values outside the specified range are treated as outliers; however, this should be stated explicitly to avoid ambiguity.
+9- 论文报告了一个异常值检测范围（第 11 页），但并未明确说明落在该范围之内或之外的数据点是否被视为异常值。根据描述，似乎超出指定范围的数据被视为异常值；然而，这应当明确说明以避免歧义。
+10- Figures 5 and 7 require clearer explanation in the main text. It should be explicitly stated what each figure demonstrates and how it relates to the study hypotheses. Additionally, the captions should describe the components of the graphs (e.g., axes, color coding, conditions, and...) and clarify what each element represents to ensure that the figures are interpretable independently of the main text.
+10- 图 5 和图 7 需要在正文中进行更清晰的解释。应当明确说明每张图展示了什么内容以及它与研究假设的关系。此外，图注应描述图表的组成部分（例如，坐标轴、颜色编码、条件等），并阐明每个元素代表的意义，以确保读者能够独立于正文理解这些图表。
+11- The caption of Figure 2 should be revised. Currently, it may suggest that all subplots relate to pupil diameter, whereas only one subplot represents pupil diameter.
+11- 图 2 的图注应进行修改。目前，它可能暗示所有子图都与瞳孔直径相关，而实际上只有其中一个子图表示瞳孔直径。
+12- The discussion could be strengthened by more clearly situating the findings within the broader literature on multimodal measures of emotional processing. In particular, comparing the present EEG-pupil coupling results with prior studies examining EEG-autonomic relationships, pupil-linked arousal, or aperiodic EEG dynamics would help highlight the specific contribution and novelty of the current work.
+12- 讨论可以通过更清晰地将在更广泛的关于多模态情绪处理措施文献中的研究结果定位来加强。特别是，将当前的脑电图-瞳孔耦合结果与先前研究脑电图-自主神经系统关系、瞳孔相关的唤醒或非周期性脑电图动力学进行比较，将有助于突出当前工作的具体贡献和新颖性。
+
+
+reviewer3
+This study investigates the relationship between aperiodic EEG activity and eye-tracker pupil dynamics in response to emotional stimulation in adolescents. While the topic is very interesting, I have both general and more specific comments.
+这项研究探讨了青少年在情绪刺激下，非周期性脑电图活动与眼动追踪瞳孔动力之间的关系。虽然这个主题非常有趣，但我既有普遍性的意见，也有一些更具体的意见。
+
+Introduction  引言
+
+I would suggest giving more space to the theoretical framing: for example, motivating why the authors chose to focus on emotion specifically, and what the combination of the two techniques and modalities can contribute to this topic that neither could offer alone. As it stands, the introduction moves between psychological, physiological, and technical content in ways that are difficult to follow, and would benefit from being reorganized into clearer subsections.
+我建议为理论框架分配更多空间：例如，说明作者为何特别关注情感，以及两种技术和方法的结合能对这个主题做出哪些单独方法无法提供的贡献。目前，引言在心理、生理和技术内容之间切换，难以理解，需要重新组织成更清晰的子章节。
+
+Since this study uses a publicly available, previously recorded dataset, the novelty and contribution of the paper relative to the existing literature should be stated more explicitly. The aims of the study should also be articulated more clearly.
+由于本研究使用的是公开可用的已录制数据集，相对于现有文献，论文的新颖性和贡献应该更明确地陈述。研究的目标也应该更清晰地表达。
+
+More theoretical background should be provided on the functional significance of aperiodic activity, what it is thought to index, and why it is relevant here.
+应该提供更多关于非周期性活动的功能意义的理论背景，它被认为是什么，以及为什么在这里相关。
+
+Lines 90-94: This is a strong claim and one of the foundational assumptions of the paper, so the rationale behind it needs to be better supported and explained. Additionally, as far as I am aware, aperiodic activity and pupil dynamics have not previously been linked in the literature thus the wording here should therefore be more tentative, framed around their possible joint significance rather than presented as an established relationship.
+第 90-94 行：这是一个强烈的断言，也是论文的基础假设之一，因此其背后的理由需要得到更好的支持和解释。此外，据我所知，非周期性活动和瞳孔动力学在文献中尚未被联系起来，因此这里的措辞应该更加谨慎，围绕它们可能的共同意义来表述，而不是将其呈现为一种既定关系。
+
+Methods  方法
+
+The stimuli should be described in more detail.
+刺激物应该更详细地描述。
+
+The stimuli/experimental procedures section currently includes elements of preprocessing; these should be separated into their own section.
+当前的刺激物/实验程序部分包含了预处理元素；这些应该分离到自己的部分。
+
+Several methodological details are missing: What type of interpolation was used for the eye-tracking data? Were other ocular artifacts corrected, and if so, how? Was the EEG data filtered, and was ICA the only preprocessing step applied?
+方法学细节缺失：眼动数据使用了哪种插值方法？是否校正了其他眼部伪影，如果是，如何校正？脑电图数据是否进行了滤波，ICA 是否是唯一的前处理步骤？
+
+Line 188: The statistical tests referred to here should be explicitly specified.
+第 188 行：此处提到的统计检验应明确具体说明。
+
+More broadly, the methods section should be better structured and made more uniform across subsections to improve readability.
+更广泛地说，方法部分应更好地结构化，并在子部分之间保持一致性以提高可读性。
+
+Results  结果
+
+The results section is difficult to follow given the lack of detail on the statistical analyses performed. Effect sizes are described as low but are not actually reported. Additionally, some content that belongs in the discussion appears within the results, paragraph boundaries should be more clearly defined throughout all sections.
+由于缺乏对所进行统计分析的详细说明，结果部分难以理解。效应量被描述为低，但并未实际报告。此外，一些本应属于讨论部分的内容出现在结果中，各部分段落界限应更清晰地界定。
+
+Discussion  讨论
+
+The discussion is difficult to evaluate given the missing information noted above in the methods and results.
+鉴于方法和结果中上述缺失信息，讨论难以评估。
+

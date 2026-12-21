@@ -1,0 +1,40 @@
+﻿analysis_id,subject_id,condition,n_points,acf_lag_pupil,min_shift_points_condition,min_shift_points_subject,acf_fallback,n_unique_shifts,shift_min,shift_max,stationarity_supported,half_mean_diff_sd,drift_sd,status,reason
+native_equal,A00053375,negative,58,3.0,3,3,False,53,3.0,55.0,True,0.03825939172383491,0.0844523228596666,ok,
+native_equal,A00053375,neutral,58,2.0,2,3,False,53,3.0,55.0,True,0.2477639037966092,0.7491640309720943,ok,
+native_equal,A00053375,positive,58,3.0,3,3,False,53,3.0,55.0,True,0.038420666924197176,0.2748743927226234,ok,
+native_equal,A00053398,negative,99,7.0,7,7,False,86,7.0,92.0,False,1.131298543600265,1.938621810743373,ok,
+native_equal,A00053398,neutral,99,4.0,4,7,False,86,7.0,92.0,True,0.4067467353347084,0.5393528483418115,ok,
+native_equal,A00053398,positive,99,2.0,2,7,False,86,7.0,92.0,True,0.3203136999462493,0.6859340856554657,ok,
+native_equal_k5,A00053375,negative,58,3.0,3,3,False,53,3.0,55.0,True,0.03825939172383491,0.0844523228596666,ok,
+native_equal_k5,A00053375,neutral,58,2.0,2,3,False,53,3.0,55.0,True,0.2477639037966092,0.7491640309720943,ok,
+native_equal_k5,A00053375,positive,58,3.0,3,3,False,53,3.0,55.0,True,0.038420666924197176,0.2748743927226234,ok,
+native_equal_k5,A00053398,negative,99,7.0,7,7,False,86,7.0,92.0,False,1.131298543600265,1.938621810743373,ok,
+native_equal_k5,A00053398,neutral,99,4.0,4,7,False,86,7.0,92.0,True,0.4067467353347084,0.5393528483418115,ok,
+native_equal_k5,A00053398,positive,99,2.0,2,7,False,86,7.0,92.0,True,0.3203136999462493,0.6859340856554657,ok,
+native_equal_k10,A00053375,negative,58,3.0,3,3,False,53,3.0,55.0,True,0.03825939172383491,0.0844523228596666,ok,
+native_equal_k10,A00053375,neutral,58,2.0,2,3,False,53,3.0,55.0,True,0.2477639037966092,0.7491640309720943,ok,
+native_equal_k10,A00053375,positive,58,3.0,3,3,False,53,3.0,55.0,True,0.038420666924197176,0.2748743927226234,ok,
+native_equal_k10,A00053398,negative,99,7.0,7,7,False,86,7.0,92.0,False,1.131298543600265,1.938621810743373,ok,
+native_equal_k10,A00053398,neutral,99,4.0,4,7,False,86,7.0,92.0,True,0.4067467353347084,0.5393528483418115,ok,
+native_equal_k10,A00053398,positive,99,2.0,2,7,False,86,7.0,92.0,True,0.3203136999462493,0.6859340856554657,ok,
+position_early,A00053398,negative,80,7.0,7,15,False,51,15.0,65.0,False,1.074150849976654,1.775045110018483,ok,
+position_early,A00053398,neutral,80,15.0,15,15,False,51,15.0,65.0,False,1.5406059231502356,2.718703473480956,ok,
+position_early,A00053398,positive,80,2.0,2,15,False,51,15.0,65.0,True,0.4178270837316058,0.8741431351797561,ok,
+position_middle,A00053398,negative,80,7.0,7,15,False,51,15.0,65.0,False,1.074150849976654,1.775045110018483,ok,
+position_middle,A00053398,neutral,80,15.0,15,15,False,51,15.0,65.0,False,1.5406059231502356,2.718703473480956,ok,
+position_middle,A00053398,positive,80,2.0,2,15,False,51,15.0,65.0,True,0.4178270837316058,0.8741431351797561,ok,
+position_late,A00053398,negative,80,7.0,7,15,False,51,15.0,65.0,False,1.074150849976654,1.775045110018483,ok,
+position_late,A00053398,neutral,80,15.0,15,15,False,51,15.0,65.0,False,1.5406059231502356,2.718703473480956,ok,
+position_late,A00053398,positive,80,2.0,2,15,False,51,15.0,65.0,True,0.4178270837316058,0.8741431351797561,ok,
+native_global_equal,A00053375,negative,58,3.0,3,3,False,53,3.0,55.0,True,0.03825939172383491,0.0844523228596666,ok,
+native_global_equal,A00053375,neutral,58,2.0,2,3,False,53,3.0,55.0,True,0.2477639037966092,0.7491640309720943,ok,
+native_global_equal,A00053375,positive,58,3.0,3,3,False,53,3.0,55.0,True,0.038420666924197176,0.2748743927226234,ok,
+native_global_equal,A00053398,negative,58,6.0,6,6,False,47,6.0,52.0,False,1.107172895236246,2.545846391419713,ok,
+native_global_equal,A00053398,neutral,58,4.0,4,6,False,47,6.0,52.0,True,0.5824924291708531,0.8902022934028966,ok,
+native_global_equal,A00053398,positive,58,3.0,3,6,False,47,6.0,52.0,True,0.3519387513496858,0.06875392655965355,ok,
+legacy_same_cohort,A00053375,negative,58,3.0,3,3,False,0,,,True,0.03825939172383491,0.0844523228596666,no_surrogate_requested,surrogate not requested for this setting
+legacy_same_cohort,A00053375,neutral,58,2.0,2,3,False,0,,,True,0.2477639037966092,0.7491640309720943,no_surrogate_requested,surrogate not requested for this setting
+legacy_same_cohort,A00053375,positive,58,3.0,3,3,False,0,,,True,0.038420666924197176,0.2748743927226234,no_surrogate_requested,surrogate not requested for this setting
+legacy_same_cohort,A00053398,negative,99,7.0,7,7,False,0,,,False,1.131298543600265,1.938621810743373,no_surrogate_requested,surrogate not requested for this setting
+legacy_same_cohort,A00053398,neutral,99,4.0,4,7,False,0,,,True,0.4067467353347084,0.5393528483418115,no_surrogate_requested,surrogate not requested for this setting
+legacy_same_cohort,A00053398,positive,99,2.0,2,7,False,0,,,True,0.3203136999462493,0.6859340856554657,no_surrogate_requested,surrogate not requested for this setting

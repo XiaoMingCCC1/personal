@@ -1,0 +1,191 @@
+[
+  {
+    "video_path": "C:\\Users\\123\\Videos\\video1.mp4",
+    "duration": 97.7,
+    "frame_count": 2931,
+    "emotions": {
+      "positive": 11.597451182303747,
+      "negative": 55.94204667603856,
+      "neutral": 32.460502141657685
+    },
+    "dominant_emotion": "negative",
+    "analysis_details": {
+      "avg_motion": 7.9125956245798195,
+      "avg_brightness": 111.07152464313275,
+      "avg_contrast": 29.624392726149413,
+      "avg_faces": 2.2941176470588234,
+      "avg_texture_complexity": 9.763646242416403,
+      "avg_edge_density": 0.002455330125877512,
+      "avg_color_temperature": 0.9585360417743629,
+      "avg_saturation": 56.15083074240499,
+      "color_distribution": {
+        "positive": 17.320188272550528,
+        "negative": 44.91773310790365,
+        "neutral": 37.76207861954581
+      },
+      "emotion_boosts": {
+        "motion": {
+          "positive": 0,
+          "negative": 15,
+          "neutral": 5
+        },
+        "brightness": {
+          "positive": 0,
+          "negative": 12,
+          "neutral": 8
+        },
+        "faces": {
+          "positive": 0,
+          "negative": 10,
+          "neutral": 5
+        },
+        "texture": {
+          "positive": 0,
+          "negative": 12,
+          "neutral": 5
+        },
+        "edges": {
+          "positive": 0,
+          "negative": 6,
+          "neutral": 8
+        },
+        "color_temp": {
+          "positive": 0,
+          "negative": 15,
+          "neutral": 3
+        },
+        "saturation": {
+          "positive": 0,
+          "negative": 12,
+          "neutral": 5
+        }
+      }
+    }
+  },
+  {
+    "video_path": "C:\\Users\\123\\Videos\\video2.mp4",
+    "duration": 281.6666666666667,
+    "frame_count": 8450,
+    "emotions": {
+      "positive": 22.687782396603577,
+      "negative": 20.12168608938869,
+      "neutral": 57.19053151400774
+    },
+    "dominant_emotion": "neutral",
+    "analysis_details": {
+      "avg_motion": 31.433775028935184,
+      "avg_brightness": 167.29160365862978,
+      "avg_contrast": 56.33942460478395,
+      "avg_faces": 1.0891089108910892,
+      "avg_texture_complexity": 173.93452950969794,
+      "avg_edge_density": 0.02352298294065518,
+      "avg_color_temperature": 1.4133926380722421,
+      "avg_saturation": 44.88791663324318,
+      "color_distribution": {
+        "positive": 29.29448195036518,
+        "negative": 20.27171518801186,
+        "neutral": 50.43380286162296
+      },
+      "emotion_boosts": {
+        "motion": {
+          "positive": 3,
+          "negative": 2,
+          "neutral": 15
+        },
+        "brightness": {
+          "positive": 3,
+          "negative": 2,
+          "neutral": 15
+        },
+        "faces": {
+          "positive": 2,
+          "negative": 3,
+          "neutral": 15
+        },
+        "texture": {
+          "positive": 2,
+          "negative": 3,
+          "neutral": 15
+        },
+        "edges": {
+          "positive": 6,
+          "negative": 0,
+          "neutral": 4
+        },
+        "color_temp": {
+          "positive": 3,
+          "negative": 2,
+          "neutral": 15
+        },
+        "saturation": {
+          "positive": 2,
+          "negative": 3,
+          "neutral": 15
+        }
+      }
+    }
+  },
+  {
+    "video_path": "C:\\Users\\123\\Videos\\video3.mp4",
+    "duration": 116.4,
+    "frame_count": 3492,
+    "emotions": {
+      "positive": 56.06915584687714,
+      "negative": 20.3037687545538,
+      "neutral": 23.627075398569048
+    },
+    "dominant_emotion": "positive",
+    "analysis_details": {
+      "avg_motion": 52.06053505034344,
+      "avg_brightness": 89.423540191815,
+      "avg_contrast": 48.49052980757869,
+      "avg_faces": 2.0097087378640777,
+      "avg_texture_complexity": 81.96592181190952,
+      "avg_edge_density": 0.021527904193635376,
+      "avg_color_temperature": 1.600821717214326,
+      "avg_saturation": 106.63936495696241,
+      "color_distribution": {
+        "positive": 45.32734232196902,
+        "negative": 29.748647397144328,
+        "neutral": 24.92401028088666
+      },
+      "emotion_boosts": {
+        "motion": {
+          "positive": 12,
+          "negative": 0,
+          "neutral": 3
+        },
+        "brightness": {
+          "positive": 10,
+          "negative": 2,
+          "neutral": 3
+        },
+        "faces": {
+          "positive": 12,
+          "negative": 0,
+          "neutral": 3
+        },
+        "texture": {
+          "positive": 10,
+          "negative": 0,
+          "neutral": 3
+        },
+        "edges": {
+          "positive": 6,
+          "negative": 0,
+          "neutral": 4
+        },
+        "color_temp": {
+          "positive": 18,
+          "negative": 0,
+          "neutral": 2
+        },
+        "saturation": {
+          "positive": 15,
+          "negative": 0,
+          "neutral": 2
+        }
+      }
+    }
+  }
+]

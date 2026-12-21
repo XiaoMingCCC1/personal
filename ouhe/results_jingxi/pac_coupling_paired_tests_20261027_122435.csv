@@ -1,0 +1,9 @@
+﻿analysis_id,metric,comparison,test,n_subjects,statistic,p_raw,kendall_w,status,reason,correction_method
+legacy_pac_20261027_122435,offset_pearson_r,overall,friedman,1,,,,not_evaluable,available_conditions_lt_2,bh_fdr
+legacy_pac_20261027_122435,offset_spearman_r,overall,friedman,1,,,,not_evaluable,available_conditions_lt_2,bh_fdr
+legacy_pac_20261027_122435,offset_cross_corr,overall,friedman,1,,,,not_evaluable,available_conditions_lt_2,bh_fdr
+legacy_pac_20261027_122435,offset_mutual_info,overall,friedman,1,,,,not_evaluable,available_conditions_lt_2,bh_fdr
+legacy_pac_20261027_122435,exponent_pearson_r,overall,friedman,1,,,,not_evaluable,available_conditions_lt_2,bh_fdr
+legacy_pac_20261027_122435,exponent_spearman_r,overall,friedman,1,,,,not_evaluable,available_conditions_lt_2,bh_fdr
+legacy_pac_20261027_122435,exponent_cross_corr,overall,friedman,1,,,,not_evaluable,available_conditions_lt_2,bh_fdr
+legacy_pac_20261027_122435,exponent_mutual_info,overall,friedman,1,,,,not_evaluable,available_conditions_lt_2,bh_fdr

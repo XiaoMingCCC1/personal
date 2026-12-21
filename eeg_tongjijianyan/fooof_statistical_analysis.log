@@ -1,0 +1,658 @@
+2025-11-06 09:28:41,428 - INFO - === OFFSET参数统计检验 ===
+2025-11-06 09:28:41,431 - INFO - prefrontal vs frontal:
+2025-11-06 09:28:41,432 - INFO - prefrontal: Mean=0.9969, SD=0.6698, n=125
+2025-11-06 09:28:41,432 - INFO - frontal: Mean=0.8503, SD=0.7965, n=125
+2025-11-06 09:28:41,432 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,432 - INFO - Test statistic: 1719.0000
+2025-11-06 09:28:41,432 - INFO - p-value: 0.000001 ***
+2025-11-06 09:28:41,432 - INFO - Effect size (Cohen's d): 0.4795
+2025-11-06 09:28:41,432 - INFO - prefrontal vs central:
+2025-11-06 09:28:41,432 - INFO - prefrontal: Mean=0.9030, SD=0.3808, n=121
+2025-11-06 09:28:41,432 - INFO - central: Mean=0.8215, SD=0.4479, n=121
+2025-11-06 09:28:41,432 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,432 - INFO - Test statistic: 2277.0000
+2025-11-06 09:28:41,433 - INFO - p-value: 0.001067 ***
+2025-11-06 09:28:41,433 - INFO - Effect size (Cohen's d): 0.2979
+2025-11-06 09:28:41,433 - INFO - prefrontal vs parietal:
+2025-11-06 09:28:41,433 - INFO - prefrontal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,433 - INFO - parietal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,433 - INFO - Insufficient pairs for test:
+2025-11-06 09:28:41,433 - INFO - Test statistic: NA
+2025-11-06 09:28:41,433 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,433 - INFO - Effect size (Cohen's d): NA
+2025-11-06 09:28:41,433 - INFO - prefrontal vs temporal:
+2025-11-06 09:28:41,434 - INFO - prefrontal: Mean=0.9030, SD=0.3808, n=121
+2025-11-06 09:28:41,434 - INFO - temporal: Mean=0.8215, SD=0.4479, n=121
+2025-11-06 09:28:41,434 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,434 - INFO - Test statistic: 2277.0000
+2025-11-06 09:28:41,434 - INFO - p-value: 0.001067 ***
+2025-11-06 09:28:41,434 - INFO - Effect size (Cohen's d): 0.2979
+2025-11-06 09:28:41,434 - INFO - prefrontal vs occipital:
+2025-11-06 09:28:41,435 - INFO - prefrontal: Mean=0.9118, SD=0.3916, n=122
+2025-11-06 09:28:41,435 - INFO - occipital: Mean=0.9167, SD=0.3824, n=122
+2025-11-06 09:28:41,435 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,435 - INFO - Test statistic: 3410.0000
+2025-11-06 09:28:41,436 - INFO - p-value: 0.816487 
+2025-11-06 09:28:41,436 - INFO - Effect size (Cohen's d): -0.0295
+2025-11-06 09:28:41,436 - INFO - frontal vs central:
+2025-11-06 09:28:41,436 - INFO - frontal: Mean=0.7418, SD=0.4613, n=121
+2025-11-06 09:28:41,436 - INFO - central: Mean=0.8215, SD=0.4479, n=121
+2025-11-06 09:28:41,436 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,436 - INFO - Test statistic: 2590.0000
+2025-11-06 09:28:41,436 - INFO - p-value: 0.015784 ***
+2025-11-06 09:28:41,436 - INFO - Effect size (Cohen's d): -0.2392
+2025-11-06 09:28:41,436 - INFO - frontal vs parietal:
+2025-11-06 09:28:41,437 - INFO - frontal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,437 - INFO - parietal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,437 - INFO - Insufficient pairs for test:
+2025-11-06 09:28:41,437 - INFO - Test statistic: NA
+2025-11-06 09:28:41,437 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,437 - INFO - Effect size (Cohen's d): NA
+2025-11-06 09:28:41,437 - INFO - frontal vs temporal:
+2025-11-06 09:28:41,437 - INFO - frontal: Mean=0.7418, SD=0.4613, n=121
+2025-11-06 09:28:41,437 - INFO - temporal: Mean=0.8215, SD=0.4479, n=121
+2025-11-06 09:28:41,437 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,437 - INFO - Test statistic: 2590.0000
+2025-11-06 09:28:41,437 - INFO - p-value: 0.015784 ***
+2025-11-06 09:28:41,438 - INFO - Effect size (Cohen's d): -0.2392
+2025-11-06 09:28:41,438 - INFO - frontal vs occipital:
+2025-11-06 09:28:41,438 - INFO - frontal: Mean=0.7490, SD=0.4662, n=122
+2025-11-06 09:28:41,438 - INFO - occipital: Mean=0.9167, SD=0.3824, n=122
+2025-11-06 09:28:41,438 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,438 - INFO - Test statistic: 1245.0000
+2025-11-06 09:28:41,438 - INFO - p-value: 0.000000 ***
+2025-11-06 09:28:41,438 - INFO - Effect size (Cohen's d): -0.6675
+2025-11-06 09:28:41,439 - INFO - central vs parietal:
+2025-11-06 09:28:41,439 - INFO - central: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,439 - INFO - parietal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,439 - INFO - Insufficient pairs for test:
+2025-11-06 09:28:41,439 - INFO - Test statistic: NA
+2025-11-06 09:28:41,439 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,439 - INFO - Effect size (Cohen's d): NA
+2025-11-06 09:28:41,440 - INFO - central vs temporal:
+2025-11-06 09:28:41,440 - INFO - central: Mean=0.8215, SD=0.4479, n=121
+2025-11-06 09:28:41,440 - INFO - temporal: Mean=0.8215, SD=0.4479, n=121
+2025-11-06 09:28:41,440 - INFO - All-zero differences; test not applicable:
+2025-11-06 09:28:41,440 - INFO - Test statistic: 0.0000
+2025-11-06 09:28:41,440 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,441 - INFO - Effect size (Cohen's d): 0.0000
+2025-11-06 09:28:41,441 - INFO - central vs occipital:
+2025-11-06 09:28:41,441 - INFO - central: Mean=0.8215, SD=0.4479, n=121
+2025-11-06 09:28:41,441 - INFO - occipital: Mean=0.9085, SD=0.3729, n=121
+2025-11-06 09:28:41,441 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,441 - INFO - Test statistic: 2096.0000
+2025-11-06 09:28:41,441 - INFO - p-value: 0.000232 ***
+2025-11-06 09:28:41,441 - INFO - Effect size (Cohen's d): -0.3553
+2025-11-06 09:28:41,441 - INFO - parietal vs temporal:
+2025-11-06 09:28:41,441 - INFO - parietal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,441 - INFO - temporal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,442 - INFO - Insufficient pairs for test:
+2025-11-06 09:28:41,442 - INFO - Test statistic: NA
+2025-11-06 09:28:41,442 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,442 - INFO - Effect size (Cohen's d): NA
+2025-11-06 09:28:41,442 - INFO - parietal vs occipital:
+2025-11-06 09:28:41,442 - INFO - parietal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,442 - INFO - occipital: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,442 - INFO - Insufficient pairs for test:
+2025-11-06 09:28:41,442 - INFO - Test statistic: NA
+2025-11-06 09:28:41,442 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,442 - INFO - Effect size (Cohen's d): NA
+2025-11-06 09:28:41,443 - INFO - temporal vs occipital:
+2025-11-06 09:28:41,443 - INFO - temporal: Mean=0.8215, SD=0.4479, n=121
+2025-11-06 09:28:41,443 - INFO - occipital: Mean=0.9085, SD=0.3729, n=121
+2025-11-06 09:28:41,443 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,443 - INFO - Test statistic: 2096.0000
+2025-11-06 09:28:41,443 - INFO - p-value: 0.000232 ***
+2025-11-06 09:28:41,443 - INFO - Effect size (Cohen's d): -0.3553
+2025-11-06 09:28:41,443 - INFO - === EXPONENT参数统计检验 ===
+2025-11-06 09:28:41,444 - INFO - prefrontal vs frontal:
+2025-11-06 09:28:41,445 - INFO - prefrontal: Mean=1.2656, SD=0.2871, n=121
+2025-11-06 09:28:41,445 - INFO - frontal: Mean=1.1814, SD=0.3237, n=121
+2025-11-06 09:28:41,445 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,445 - INFO - Test statistic: 1322.0000
+2025-11-06 09:28:41,445 - INFO - p-value: 0.000000 ***
+2025-11-06 09:28:41,445 - INFO - Effect size (Cohen's d): 0.6064
+2025-11-06 09:28:41,445 - INFO - prefrontal vs central:
+2025-11-06 09:28:41,445 - INFO - prefrontal: Mean=1.2354, SD=0.2123, n=116
+2025-11-06 09:28:41,445 - INFO - central: Mean=1.1331, SD=0.2420, n=116
+2025-11-06 09:28:41,446 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,446 - INFO - Test statistic: 737.0000
+2025-11-06 09:28:41,446 - INFO - p-value: 0.000000 ***
+2025-11-06 09:28:41,446 - INFO - Effect size (Cohen's d): 0.7646
+2025-11-06 09:28:41,446 - INFO - prefrontal vs parietal:
+2025-11-06 09:28:41,446 - INFO - prefrontal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,446 - INFO - parietal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,446 - INFO - Insufficient pairs for test:
+2025-11-06 09:28:41,446 - INFO - Test statistic: NA
+2025-11-06 09:28:41,446 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,446 - INFO - Effect size (Cohen's d): NA
+2025-11-06 09:28:41,447 - INFO - prefrontal vs temporal:
+2025-11-06 09:28:41,447 - INFO - prefrontal: Mean=1.2354, SD=0.2123, n=116
+2025-11-06 09:28:41,447 - INFO - temporal: Mean=1.1331, SD=0.2420, n=116
+2025-11-06 09:28:41,447 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,447 - INFO - Test statistic: 737.0000
+2025-11-06 09:28:41,447 - INFO - p-value: 0.000000 ***
+2025-11-06 09:28:41,447 - INFO - Effect size (Cohen's d): 0.7646
+2025-11-06 09:28:41,448 - INFO - prefrontal vs occipital:
+2025-11-06 09:28:41,448 - INFO - prefrontal: Mean=1.2504, SD=0.3005, n=124
+2025-11-06 09:28:41,448 - INFO - occipital: Mean=1.1895, SD=0.2532, n=124
+2025-11-06 09:28:41,448 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,448 - INFO - Test statistic: 1591.0000
+2025-11-06 09:28:41,448 - INFO - p-value: 0.000000 ***
+2025-11-06 09:28:41,448 - INFO - Effect size (Cohen's d): 0.4080
+2025-11-06 09:28:41,448 - INFO - frontal vs central:
+2025-11-06 09:28:41,449 - INFO - frontal: Mean=1.1491, SD=0.2381, n=116
+2025-11-06 09:28:41,449 - INFO - central: Mean=1.1331, SD=0.2420, n=116
+2025-11-06 09:28:41,449 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,449 - INFO - Test statistic: 3012.0000
+2025-11-06 09:28:41,449 - INFO - p-value: 0.565182 
+2025-11-06 09:28:41,449 - INFO - Effect size (Cohen's d): 0.1188
+2025-11-06 09:28:41,449 - INFO - frontal vs parietal:
+2025-11-06 09:28:41,449 - INFO - frontal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,449 - INFO - parietal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,449 - INFO - Insufficient pairs for test:
+2025-11-06 09:28:41,449 - INFO - Test statistic: NA
+2025-11-06 09:28:41,450 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,450 - INFO - Effect size (Cohen's d): NA
+2025-11-06 09:28:41,450 - INFO - frontal vs temporal:
+2025-11-06 09:28:41,450 - INFO - frontal: Mean=1.1491, SD=0.2381, n=116
+2025-11-06 09:28:41,450 - INFO - temporal: Mean=1.1331, SD=0.2420, n=116
+2025-11-06 09:28:41,450 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,450 - INFO - Test statistic: 3012.0000
+2025-11-06 09:28:41,450 - INFO - p-value: 0.565182 
+2025-11-06 09:28:41,450 - INFO - Effect size (Cohen's d): 0.1188
+2025-11-06 09:28:41,451 - INFO - frontal vs occipital:
+2025-11-06 09:28:41,451 - INFO - frontal: Mean=1.1814, SD=0.3237, n=121
+2025-11-06 09:28:41,451 - INFO - occipital: Mean=1.2061, SD=0.2325, n=121
+2025-11-06 09:28:41,451 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,451 - INFO - Test statistic: 2262.0000
+2025-11-06 09:28:41,451 - INFO - p-value: 0.001031 ***
+2025-11-06 09:28:41,451 - INFO - Effect size (Cohen's d): -0.1234
+2025-11-06 09:28:41,452 - INFO - central vs parietal:
+2025-11-06 09:28:41,452 - INFO - central: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,452 - INFO - parietal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,452 - INFO - Insufficient pairs for test:
+2025-11-06 09:28:41,452 - INFO - Test statistic: NA
+2025-11-06 09:28:41,452 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,452 - INFO - Effect size (Cohen's d): NA
+2025-11-06 09:28:41,452 - INFO - central vs temporal:
+2025-11-06 09:28:41,452 - INFO - central: Mean=1.1331, SD=0.2420, n=116
+2025-11-06 09:28:41,452 - INFO - temporal: Mean=1.1331, SD=0.2420, n=116
+2025-11-06 09:28:41,452 - INFO - All-zero differences; test not applicable:
+2025-11-06 09:28:41,453 - INFO - Test statistic: 0.0000
+2025-11-06 09:28:41,453 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,453 - INFO - Effect size (Cohen's d): 0.0000
+2025-11-06 09:28:41,453 - INFO - central vs occipital:
+2025-11-06 09:28:41,453 - INFO - central: Mean=1.1331, SD=0.2420, n=116
+2025-11-06 09:28:41,453 - INFO - occipital: Mean=1.1968, SD=0.2152, n=116
+2025-11-06 09:28:41,453 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,453 - INFO - Test statistic: 1685.0000
+2025-11-06 09:28:41,453 - INFO - p-value: 0.000019 ***
+2025-11-06 09:28:41,454 - INFO - Effect size (Cohen's d): -0.4962
+2025-11-06 09:28:41,454 - INFO - parietal vs temporal:
+2025-11-06 09:28:41,454 - INFO - parietal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,454 - INFO - temporal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,454 - INFO - Insufficient pairs for test:
+2025-11-06 09:28:41,454 - INFO - Test statistic: NA
+2025-11-06 09:28:41,454 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,454 - INFO - Effect size (Cohen's d): NA
+2025-11-06 09:28:41,454 - INFO - parietal vs occipital:
+2025-11-06 09:28:41,454 - INFO - parietal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,455 - INFO - occipital: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,455 - INFO - Insufficient pairs for test:
+2025-11-06 09:28:41,455 - INFO - Test statistic: NA
+2025-11-06 09:28:41,455 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,455 - INFO - Effect size (Cohen's d): NA
+2025-11-06 09:28:41,455 - INFO - temporal vs occipital:
+2025-11-06 09:28:41,455 - INFO - temporal: Mean=1.1331, SD=0.2420, n=116
+2025-11-06 09:28:41,456 - INFO - occipital: Mean=1.1968, SD=0.2152, n=116
+2025-11-06 09:28:41,456 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,456 - INFO - Test statistic: 1685.0000
+2025-11-06 09:28:41,456 - INFO - p-value: 0.000019 ***
+2025-11-06 09:28:41,456 - INFO - Effect size (Cohen's d): -0.4962
+2025-11-06 09:28:41,456 - INFO - === BW参数统计检验 ===
+2025-11-06 09:28:41,457 - INFO - prefrontal vs frontal:
+2025-11-06 09:28:41,457 - INFO - prefrontal: Mean=1.4234, SD=0.3910, n=123
+2025-11-06 09:28:41,457 - INFO - frontal: Mean=1.6731, SD=0.8337, n=123
+2025-11-06 09:28:41,457 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,457 - INFO - Test statistic: 2623.0000
+2025-11-06 09:28:41,457 - INFO - p-value: 0.058488 
+2025-11-06 09:28:41,457 - INFO - Effect size (Cohen's d): -0.2932
+2025-11-06 09:28:41,457 - INFO - prefrontal vs central:
+2025-11-06 09:28:41,457 - INFO - prefrontal: Mean=1.4220, SD=0.3929, n=123
+2025-11-06 09:28:41,457 - INFO - central: Mean=1.8341, SD=0.9442, n=123
+2025-11-06 09:28:41,458 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,458 - INFO - Test statistic: 2158.0000
+2025-11-06 09:28:41,458 - INFO - p-value: 0.000620 ***
+2025-11-06 09:28:41,458 - INFO - Effect size (Cohen's d): -0.4084
+2025-11-06 09:28:41,458 - INFO - prefrontal vs parietal:
+2025-11-06 09:28:41,458 - INFO - prefrontal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,458 - INFO - parietal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,458 - INFO - Insufficient pairs for test:
+2025-11-06 09:28:41,458 - INFO - Test statistic: NA
+2025-11-06 09:28:41,458 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,458 - INFO - Effect size (Cohen's d): NA
+2025-11-06 09:28:41,458 - INFO - prefrontal vs temporal:
+2025-11-06 09:28:41,459 - INFO - prefrontal: Mean=1.4220, SD=0.3929, n=123
+2025-11-06 09:28:41,459 - INFO - temporal: Mean=1.8341, SD=0.9442, n=123
+2025-11-06 09:28:41,459 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,459 - INFO - Test statistic: 2158.0000
+2025-11-06 09:28:41,459 - INFO - p-value: 0.000620 ***
+2025-11-06 09:28:41,459 - INFO - Effect size (Cohen's d): -0.4084
+2025-11-06 09:28:41,459 - INFO - prefrontal vs occipital:
+2025-11-06 09:28:41,459 - INFO - prefrontal: Mean=1.4208, SD=0.3898, n=125
+2025-11-06 09:28:41,459 - INFO - occipital: Mean=1.3534, SD=0.3599, n=125
+2025-11-06 09:28:41,459 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,459 - INFO - Test statistic: 2833.0000
+2025-11-06 09:28:41,459 - INFO - p-value: 0.135685 
+2025-11-06 09:28:41,459 - INFO - Effect size (Cohen's d): 0.2225
+2025-11-06 09:28:41,460 - INFO - frontal vs central:
+2025-11-06 09:28:41,460 - INFO - frontal: Mean=1.6494, SD=0.7836, n=121
+2025-11-06 09:28:41,460 - INFO - central: Mean=1.8352, SD=0.9480, n=121
+2025-11-06 09:28:41,460 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,460 - INFO - Test statistic: 2928.0000
+2025-11-06 09:28:41,460 - INFO - p-value: 0.441582 
+2025-11-06 09:28:41,460 - INFO - Effect size (Cohen's d): -0.1552
+2025-11-06 09:28:41,460 - INFO - frontal vs parietal:
+2025-11-06 09:28:41,460 - INFO - frontal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,460 - INFO - parietal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,461 - INFO - Insufficient pairs for test:
+2025-11-06 09:28:41,461 - INFO - Test statistic: NA
+2025-11-06 09:28:41,461 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,461 - INFO - Effect size (Cohen's d): NA
+2025-11-06 09:28:41,461 - INFO - frontal vs temporal:
+2025-11-06 09:28:41,461 - INFO - frontal: Mean=1.6494, SD=0.7836, n=121
+2025-11-06 09:28:41,461 - INFO - temporal: Mean=1.8352, SD=0.9480, n=121
+2025-11-06 09:28:41,461 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,461 - INFO - Test statistic: 2928.0000
+2025-11-06 09:28:41,461 - INFO - p-value: 0.441582 
+2025-11-06 09:28:41,461 - INFO - Effect size (Cohen's d): -0.1552
+2025-11-06 09:28:41,462 - INFO - frontal vs occipital:
+2025-11-06 09:28:41,462 - INFO - frontal: Mean=1.6731, SD=0.8337, n=123
+2025-11-06 09:28:41,462 - INFO - occipital: Mean=1.3588, SD=0.3602, n=123
+2025-11-06 09:28:41,462 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,462 - INFO - Test statistic: 2086.0000
+2025-11-06 09:28:41,462 - INFO - p-value: 0.001020 ***
+2025-11-06 09:28:41,462 - INFO - Effect size (Cohen's d): 0.3964
+2025-11-06 09:28:41,462 - INFO - central vs parietal:
+2025-11-06 09:28:41,462 - INFO - central: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,462 - INFO - parietal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,462 - INFO - Insufficient pairs for test:
+2025-11-06 09:28:41,463 - INFO - Test statistic: NA
+2025-11-06 09:28:41,464 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,464 - INFO - Effect size (Cohen's d): NA
+2025-11-06 09:28:41,464 - INFO - central vs temporal:
+2025-11-06 09:28:41,464 - INFO - central: Mean=1.8341, SD=0.9442, n=123
+2025-11-06 09:28:41,464 - INFO - temporal: Mean=1.8341, SD=0.9442, n=123
+2025-11-06 09:28:41,465 - INFO - All-zero differences; test not applicable:
+2025-11-06 09:28:41,465 - INFO - Test statistic: 0.0000
+2025-11-06 09:28:41,465 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,469 - INFO - Effect size (Cohen's d): 0.0000
+2025-11-06 09:28:41,470 - INFO - central vs occipital:
+2025-11-06 09:28:41,470 - INFO - central: Mean=1.8341, SD=0.9442, n=123
+2025-11-06 09:28:41,470 - INFO - occipital: Mean=1.3578, SD=0.3610, n=123
+2025-11-06 09:28:41,470 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,470 - INFO - Test statistic: 1801.0000
+2025-11-06 09:28:41,471 - INFO - p-value: 0.000010 ***
+2025-11-06 09:28:41,471 - INFO - Effect size (Cohen's d): 0.4860
+2025-11-06 09:28:41,471 - INFO - parietal vs temporal:
+2025-11-06 09:28:41,471 - INFO - parietal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,471 - INFO - temporal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,472 - INFO - Insufficient pairs for test:
+2025-11-06 09:28:41,472 - INFO - Test statistic: NA
+2025-11-06 09:28:41,472 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,472 - INFO - Effect size (Cohen's d): NA
+2025-11-06 09:28:41,472 - INFO - parietal vs occipital:
+2025-11-06 09:28:41,472 - INFO - parietal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,473 - INFO - occipital: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,473 - INFO - Insufficient pairs for test:
+2025-11-06 09:28:41,473 - INFO - Test statistic: NA
+2025-11-06 09:28:41,473 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,473 - INFO - Effect size (Cohen's d): NA
+2025-11-06 09:28:41,473 - INFO - temporal vs occipital:
+2025-11-06 09:28:41,474 - INFO - temporal: Mean=1.8341, SD=0.9442, n=123
+2025-11-06 09:28:41,474 - INFO - occipital: Mean=1.3578, SD=0.3610, n=123
+2025-11-06 09:28:41,474 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,474 - INFO - Test statistic: 1801.0000
+2025-11-06 09:28:41,474 - INFO - p-value: 0.000010 ***
+2025-11-06 09:28:41,474 - INFO - Effect size (Cohen's d): 0.4860
+2025-11-06 09:28:41,475 - INFO - === PW参数统计检验 ===
+2025-11-06 09:28:41,475 - INFO - prefrontal vs frontal:
+2025-11-06 09:28:41,475 - INFO - prefrontal: Mean=0.2135, SD=0.0776, n=124
+2025-11-06 09:28:41,475 - INFO - frontal: Mean=0.2397, SD=0.1368, n=124
+2025-11-06 09:28:41,475 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,475 - INFO - Test statistic: 3268.0000
+2025-11-06 09:28:41,475 - INFO - p-value: 0.336496 
+2025-11-06 09:28:41,475 - INFO - Effect size (Cohen's d): -0.2423
+2025-11-06 09:28:41,475 - INFO - prefrontal vs central:
+2025-11-06 09:28:41,475 - INFO - prefrontal: Mean=0.2120, SD=0.0767, n=122
+2025-11-06 09:28:41,475 - INFO - central: Mean=0.2232, SD=0.0998, n=122
+2025-11-06 09:28:41,475 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,475 - INFO - Test statistic: 3245.0000
+2025-11-06 09:28:41,475 - INFO - p-value: 0.441582 
+2025-11-06 09:28:41,475 - INFO - Effect size (Cohen's d): -0.1428
+2025-11-06 09:28:41,475 - INFO - prefrontal vs parietal:
+2025-11-06 09:28:41,475 - INFO - prefrontal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,475 - INFO - parietal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,475 - INFO - Insufficient pairs for test:
+2025-11-06 09:28:41,481 - INFO - Test statistic: NA
+2025-11-06 09:28:41,481 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,481 - INFO - Effect size (Cohen's d): NA
+2025-11-06 09:28:41,481 - INFO - prefrontal vs temporal:
+2025-11-06 09:28:41,481 - INFO - prefrontal: Mean=0.2120, SD=0.0767, n=122
+2025-11-06 09:28:41,481 - INFO - temporal: Mean=0.2232, SD=0.0998, n=122
+2025-11-06 09:28:41,481 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,481 - INFO - Test statistic: 3245.0000
+2025-11-06 09:28:41,481 - INFO - p-value: 0.441582 
+2025-11-06 09:28:41,481 - INFO - Effect size (Cohen's d): -0.1428
+2025-11-06 09:28:41,482 - INFO - prefrontal vs occipital:
+2025-11-06 09:28:41,482 - INFO - prefrontal: Mean=0.2153, SD=0.0801, n=125
+2025-11-06 09:28:41,482 - INFO - occipital: Mean=0.2104, SD=0.0753, n=125
+2025-11-06 09:28:41,482 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,482 - INFO - Test statistic: 3437.0000
+2025-11-06 09:28:41,482 - INFO - p-value: 0.556889 
+2025-11-06 09:28:41,482 - INFO - Effect size (Cohen's d): 0.1442
+2025-11-06 09:28:41,482 - INFO - frontal vs central:
+2025-11-06 09:28:41,482 - INFO - frontal: Mean=0.2388, SD=0.1370, n=122
+2025-11-06 09:28:41,482 - INFO - central: Mean=0.2232, SD=0.0998, n=122
+2025-11-06 09:28:41,482 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,483 - INFO - Test statistic: 3532.0000
+2025-11-06 09:28:41,483 - INFO - p-value: 0.958199 
+2025-11-06 09:28:41,483 - INFO - Effect size (Cohen's d): 0.1163
+2025-11-06 09:28:41,483 - INFO - frontal vs parietal:
+2025-11-06 09:28:41,483 - INFO - frontal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,483 - INFO - parietal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,483 - INFO - Insufficient pairs for test:
+2025-11-06 09:28:41,483 - INFO - Test statistic: NA
+2025-11-06 09:28:41,483 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,483 - INFO - Effect size (Cohen's d): NA
+2025-11-06 09:28:41,483 - INFO - frontal vs temporal:
+2025-11-06 09:28:41,484 - INFO - frontal: Mean=0.2388, SD=0.1370, n=122
+2025-11-06 09:28:41,484 - INFO - temporal: Mean=0.2232, SD=0.0998, n=122
+2025-11-06 09:28:41,484 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,484 - INFO - Test statistic: 3532.0000
+2025-11-06 09:28:41,484 - INFO - p-value: 0.958199 
+2025-11-06 09:28:41,484 - INFO - Effect size (Cohen's d): 0.1163
+2025-11-06 09:28:41,484 - INFO - frontal vs occipital:
+2025-11-06 09:28:41,484 - INFO - frontal: Mean=0.2397, SD=0.1368, n=124
+2025-11-06 09:28:41,484 - INFO - occipital: Mean=0.2084, SD=0.0723, n=124
+2025-11-06 09:28:41,485 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,485 - INFO - Test statistic: 3036.0000
+2025-11-06 09:28:41,485 - INFO - p-value: 0.135685 
+2025-11-06 09:28:41,485 - INFO - Effect size (Cohen's d): 0.2828
+2025-11-06 09:28:41,485 - INFO - central vs parietal:
+2025-11-06 09:28:41,485 - INFO - central: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,485 - INFO - parietal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,485 - INFO - Insufficient pairs for test:
+2025-11-06 09:28:41,486 - INFO - Test statistic: NA
+2025-11-06 09:28:41,486 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,486 - INFO - Effect size (Cohen's d): NA
+2025-11-06 09:28:41,486 - INFO - central vs temporal:
+2025-11-06 09:28:41,487 - INFO - central: Mean=0.2232, SD=0.0998, n=122
+2025-11-06 09:28:41,487 - INFO - temporal: Mean=0.2232, SD=0.0998, n=122
+2025-11-06 09:28:41,487 - INFO - All-zero differences; test not applicable:
+2025-11-06 09:28:41,487 - INFO - Test statistic: 0.0000
+2025-11-06 09:28:41,487 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,487 - INFO - Effect size (Cohen's d): 0.0000
+2025-11-06 09:28:41,487 - INFO - central vs occipital:
+2025-11-06 09:28:41,487 - INFO - central: Mean=0.2232, SD=0.0998, n=122
+2025-11-06 09:28:41,487 - INFO - occipital: Mean=0.2073, SD=0.0719, n=122
+2025-11-06 09:28:41,487 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,487 - INFO - Test statistic: 2975.0000
+2025-11-06 09:28:41,488 - INFO - p-value: 0.135685 
+2025-11-06 09:28:41,488 - INFO - Effect size (Cohen's d): 0.2133
+2025-11-06 09:28:41,488 - INFO - parietal vs temporal:
+2025-11-06 09:28:41,488 - INFO - parietal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,488 - INFO - temporal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,488 - INFO - Insufficient pairs for test:
+2025-11-06 09:28:41,488 - INFO - Test statistic: NA
+2025-11-06 09:28:41,488 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,488 - INFO - Effect size (Cohen's d): NA
+2025-11-06 09:28:41,488 - INFO - parietal vs occipital:
+2025-11-06 09:28:41,488 - INFO - parietal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,488 - INFO - occipital: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,488 - INFO - Insufficient pairs for test:
+2025-11-06 09:28:41,489 - INFO - Test statistic: NA
+2025-11-06 09:28:41,489 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,489 - INFO - Effect size (Cohen's d): NA
+2025-11-06 09:28:41,489 - INFO - temporal vs occipital:
+2025-11-06 09:28:41,489 - INFO - temporal: Mean=0.2232, SD=0.0998, n=122
+2025-11-06 09:28:41,489 - INFO - occipital: Mean=0.2073, SD=0.0719, n=122
+2025-11-06 09:28:41,489 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,489 - INFO - Test statistic: 2975.0000
+2025-11-06 09:28:41,489 - INFO - p-value: 0.135685 
+2025-11-06 09:28:41,489 - INFO - Effect size (Cohen's d): 0.2133
+2025-11-06 09:28:41,489 - INFO - === CF参数统计检验 ===
+2025-11-06 09:28:41,490 - INFO - prefrontal vs frontal:
+2025-11-06 09:28:41,490 - INFO - prefrontal: Mean=26.1156, SD=7.1426, n=125
+2025-11-06 09:28:41,490 - INFO - frontal: Mean=27.9620, SD=11.3091, n=125
+2025-11-06 09:28:41,490 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,490 - INFO - Test statistic: 3358.0000
+2025-11-06 09:28:41,490 - INFO - p-value: 0.383339 
+2025-11-06 09:28:41,491 - INFO - Effect size (Cohen's d): -0.1540
+2025-11-06 09:28:41,491 - INFO - prefrontal vs central:
+2025-11-06 09:28:41,491 - INFO - prefrontal: Mean=26.1156, SD=7.1426, n=125
+2025-11-06 09:28:41,491 - INFO - central: Mean=27.8982, SD=9.4141, n=125
+2025-11-06 09:28:41,491 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,491 - INFO - Test statistic: 3109.0000
+2025-11-06 09:28:41,491 - INFO - p-value: 0.128795 
+2025-11-06 09:28:41,491 - INFO - Effect size (Cohen's d): -0.1785
+2025-11-06 09:28:41,491 - INFO - prefrontal vs parietal:
+2025-11-06 09:28:41,491 - INFO - prefrontal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,492 - INFO - parietal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,492 - INFO - Insufficient pairs for test:
+2025-11-06 09:28:41,492 - INFO - Test statistic: NA
+2025-11-06 09:28:41,492 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,492 - INFO - Effect size (Cohen's d): NA
+2025-11-06 09:28:41,492 - INFO - prefrontal vs temporal:
+2025-11-06 09:28:41,492 - INFO - prefrontal: Mean=26.1156, SD=7.1426, n=125
+2025-11-06 09:28:41,492 - INFO - temporal: Mean=27.8982, SD=9.4141, n=125
+2025-11-06 09:28:41,493 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,493 - INFO - Test statistic: 3109.0000
+2025-11-06 09:28:41,493 - INFO - p-value: 0.128795 
+2025-11-06 09:28:41,493 - INFO - Effect size (Cohen's d): -0.1785
+2025-11-06 09:28:41,493 - INFO - prefrontal vs occipital:
+2025-11-06 09:28:41,494 - INFO - prefrontal: Mean=26.1156, SD=7.1426, n=125
+2025-11-06 09:28:41,494 - INFO - occipital: Mean=27.0681, SD=7.1577, n=125
+2025-11-06 09:28:41,494 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,494 - INFO - Test statistic: 2371.0000
+2025-11-06 09:28:41,494 - INFO - p-value: 0.001078 ***
+2025-11-06 09:28:41,494 - INFO - Effect size (Cohen's d): -0.2138
+2025-11-06 09:28:41,494 - INFO - frontal vs central:
+2025-11-06 09:28:41,494 - INFO - frontal: Mean=27.9620, SD=11.3091, n=125
+2025-11-06 09:28:41,495 - INFO - central: Mean=27.8982, SD=9.4141, n=125
+2025-11-06 09:28:41,495 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,495 - INFO - Test statistic: 3557.0000
+2025-11-06 09:28:41,495 - INFO - p-value: 0.637479 
+2025-11-06 09:28:41,495 - INFO - Effect size (Cohen's d): 0.0048
+2025-11-06 09:28:41,495 - INFO - frontal vs parietal:
+2025-11-06 09:28:41,495 - INFO - frontal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,495 - INFO - parietal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,495 - INFO - Insufficient pairs for test:
+2025-11-06 09:28:41,495 - INFO - Test statistic: NA
+2025-11-06 09:28:41,495 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,495 - INFO - Effect size (Cohen's d): NA
+2025-11-06 09:28:41,496 - INFO - frontal vs temporal:
+2025-11-06 09:28:41,496 - INFO - frontal: Mean=27.9620, SD=11.3091, n=125
+2025-11-06 09:28:41,496 - INFO - temporal: Mean=27.8982, SD=9.4141, n=125
+2025-11-06 09:28:41,496 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,496 - INFO - Test statistic: 3557.0000
+2025-11-06 09:28:41,496 - INFO - p-value: 0.637479 
+2025-11-06 09:28:41,496 - INFO - Effect size (Cohen's d): 0.0048
+2025-11-06 09:28:41,497 - INFO - frontal vs occipital:
+2025-11-06 09:28:41,497 - INFO - frontal: Mean=27.9620, SD=11.3091, n=125
+2025-11-06 09:28:41,497 - INFO - occipital: Mean=27.0681, SD=7.1577, n=125
+2025-11-06 09:28:41,497 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,497 - INFO - Test statistic: 3585.0000
+2025-11-06 09:28:41,497 - INFO - p-value: 0.687681 
+2025-11-06 09:28:41,497 - INFO - Effect size (Cohen's d): 0.0761
+2025-11-06 09:28:41,497 - INFO - central vs parietal:
+2025-11-06 09:28:41,497 - INFO - central: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,498 - INFO - parietal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,498 - INFO - Insufficient pairs for test:
+2025-11-06 09:28:41,498 - INFO - Test statistic: NA
+2025-11-06 09:28:41,498 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,498 - INFO - Effect size (Cohen's d): NA
+2025-11-06 09:28:41,498 - INFO - central vs temporal:
+2025-11-06 09:28:41,498 - INFO - central: Mean=27.8982, SD=9.4141, n=125
+2025-11-06 09:28:41,498 - INFO - temporal: Mean=27.8982, SD=9.4141, n=125
+2025-11-06 09:28:41,498 - INFO - All-zero differences; test not applicable:
+2025-11-06 09:28:41,498 - INFO - Test statistic: 0.0000
+2025-11-06 09:28:41,499 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,499 - INFO - Effect size (Cohen's d): 0.0000
+2025-11-06 09:28:41,499 - INFO - central vs occipital:
+2025-11-06 09:28:41,499 - INFO - central: Mean=27.8982, SD=9.4141, n=125
+2025-11-06 09:28:41,499 - INFO - occipital: Mean=27.0681, SD=7.1577, n=125
+2025-11-06 09:28:41,499 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,499 - INFO - Test statistic: 3445.0000
+2025-11-06 09:28:41,499 - INFO - p-value: 0.468634 
+2025-11-06 09:28:41,500 - INFO - Effect size (Cohen's d): 0.0927
+2025-11-06 09:28:41,500 - INFO - parietal vs temporal:
+2025-11-06 09:28:41,500 - INFO - parietal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,500 - INFO - temporal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,500 - INFO - Insufficient pairs for test:
+2025-11-06 09:28:41,500 - INFO - Test statistic: NA
+2025-11-06 09:28:41,500 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,501 - INFO - Effect size (Cohen's d): NA
+2025-11-06 09:28:41,501 - INFO - parietal vs occipital:
+2025-11-06 09:28:41,501 - INFO - parietal: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,501 - INFO - occipital: Mean=nan, SD=nan, n=0
+2025-11-06 09:28:41,501 - INFO - Insufficient pairs for test:
+2025-11-06 09:28:41,501 - INFO - Test statistic: NA
+2025-11-06 09:28:41,501 - INFO - p-value: 1.000000 
+2025-11-06 09:28:41,501 - INFO - Effect size (Cohen's d): NA
+2025-11-06 09:28:41,502 - INFO - temporal vs occipital:
+2025-11-06 09:28:41,502 - INFO - temporal: Mean=27.8982, SD=9.4141, n=125
+2025-11-06 09:28:41,502 - INFO - occipital: Mean=27.0681, SD=7.1577, n=125
+2025-11-06 09:28:41,502 - INFO - Wilcoxon signed-rank test results:
+2025-11-06 09:28:41,502 - INFO - Test statistic: 3445.0000
+2025-11-06 09:28:41,502 - INFO - p-value: 0.468634 
+2025-11-06 09:28:41,502 - INFO - Effect size (Cohen's d): 0.0927
+2026-10-27 12:30:54,291 - INFO - FOOOF统计分析开始
+2026-10-27 12:30:54,291 - INFO - 开始FOOOF参数统计分析...
+2026-10-27 12:30:54,291 - INFO - 正在加载数据文件: F:/eye_eeg/eeg_tongjijianyan/fooof_batch_results.csv
+2026-10-27 12:30:54,428 - INFO - 数据加载成功，共125行数据
+2026-10-27 12:30:54,429 - INFO - 数据列数: 259
+2026-10-27 12:30:54,510 - INFO - 各视频数据量: {'video2': 42, 'video3': 42, 'video1': 41}
+2026-10-27 12:30:54,514 - INFO - 被试数量: 42
+2026-10-27 12:30:54,514 - INFO - 开始数据预处理...
+2026-10-27 12:30:54,517 - INFO - 找到128个offset列，128个exponent列
+2026-10-27 12:30:55,627 - INFO - 数据预处理完成，生成26682行处理后数据
+2026-10-27 12:30:55,700 - INFO - offset - video1: 4387个数据点
+2026-10-27 12:30:55,719 - INFO - offset - video2: 4470个数据点
+2026-10-27 12:30:55,727 - INFO - offset - video3: 4484个数据点
+2026-10-27 12:30:55,737 - INFO - exponent - video1: 4387个数据点
+2026-10-27 12:30:55,755 - INFO - exponent - video2: 4470个数据点
+2026-10-27 12:30:55,764 - INFO - exponent - video3: 4484个数据点
+2026-10-27 12:30:55,769 - INFO - 开始异常值检测（只标记，不删除），使用方法: iqr
+2026-10-27 12:30:55,792 - INFO - 
+处理offset参数的异常值...
+2026-10-27 12:30:55,820 - INFO - offset参数异常值统计:
+2026-10-27 12:30:55,820 - INFO -   原始数据点数: 13341
+2026-10-27 12:30:55,820 - INFO -   检测到异常值: 436 (3.27%)
+2026-10-27 12:30:55,822 - INFO -   异常值范围: [-1.9599, 8.4839]
+2026-10-27 12:30:55,823 - INFO -   正常值范围: [-0.2572, 2.7665]
+2026-10-27 12:30:55,827 - INFO - 
+处理exponent参数的异常值...
+2026-10-27 12:30:55,838 - INFO - exponent参数异常值统计:
+2026-10-27 12:30:55,839 - INFO -   原始数据点数: 13341
+2026-10-27 12:30:55,839 - INFO -   检测到异常值: 807 (6.05%)
+2026-10-27 12:30:55,839 - INFO -   异常值范围: [-0.9876, 3.8456]
+2026-10-27 12:30:55,839 - INFO -   正常值范围: [0.4565, 1.9818]
+2026-10-27 12:30:55,867 - INFO - 
+异常值标记完成（仅标记，未从统计中删除）:
+2026-10-27 12:30:55,868 - INFO -   原始数据总数: 26682
+2026-10-27 12:30:55,868 - INFO -   标记为异常值总数: 1243 (4.66%)
+2026-10-27 12:30:55,868 - INFO -   参与统计分析的数据总数: 26682
+2026-10-27 12:30:55,869 - INFO -   offset参数标记: 436
+2026-10-27 12:30:55,870 - INFO -   exponent参数标记: 807
+2026-10-27 12:30:55,870 - INFO - 
+各视频的数据分布:
+2026-10-27 12:30:55,893 - INFO -   offset - video1: 4387个数据点
+2026-10-27 12:30:55,901 - INFO -   offset - video2: 4470个数据点
+2026-10-27 12:30:55,911 - INFO -   offset - video3: 4484个数据点
+2026-10-27 12:30:55,919 - INFO -   exponent - video1: 4387个数据点
+2026-10-27 12:30:55,941 - INFO -   exponent - video2: 4470个数据点
+2026-10-27 12:30:55,949 - INFO -   exponent - video3: 4484个数据点
+2026-10-27 12:30:55,950 - INFO - 开始绘制小提琴图与散点图组合...
+2026-10-27 12:31:09,827 - INFO - 小提琴图已保存: fooof_violin_scatter_plots_20261027_123102.png
+2026-10-27 12:36:21,091 - INFO - FOOOF统计分析开始
+2026-10-27 12:36:21,091 - INFO - 开始FOOOF参数统计分析...
+2026-10-27 12:36:21,092 - INFO - 正在加载数据文件: F:/eye_eeg/eeg_tongjijianyan/fooof_batch_results.csv
+2026-10-27 12:36:21,176 - INFO - 数据加载成功，共125行数据
+2026-10-27 12:36:21,176 - INFO - 数据列数: 259
+2026-10-27 12:36:21,181 - INFO - 各视频数据量: {'video2': 42, 'video3': 42, 'video1': 41}
+2026-10-27 12:36:21,182 - INFO - 被试数量: 42
+2026-10-27 12:36:21,183 - INFO - 开始数据预处理...
+2026-10-27 12:36:21,185 - INFO - 找到128个offset列，128个exponent列
+2026-10-27 12:36:22,017 - INFO - 数据预处理完成，生成26682行处理后数据
+2026-10-27 12:36:22,031 - INFO - offset - video1: 4387个数据点
+2026-10-27 12:36:22,055 - INFO - offset - video2: 4470个数据点
+2026-10-27 12:36:22,099 - INFO - offset - video3: 4484个数据点
+2026-10-27 12:36:22,217 - INFO - exponent - video1: 4387个数据点
+2026-10-27 12:36:22,227 - INFO - exponent - video2: 4470个数据点
+2026-10-27 12:36:22,274 - INFO - exponent - video3: 4484个数据点
+2026-10-27 12:36:22,287 - INFO - 开始异常值检测（只标记，不删除），使用方法: iqr
+2026-10-27 12:36:22,295 - INFO - 
+处理offset参数的异常值...
+2026-10-27 12:36:22,328 - INFO - offset参数异常值统计:
+2026-10-27 12:36:22,328 - INFO -   原始数据点数: 13341
+2026-10-27 12:36:22,330 - INFO -   检测到异常值: 436 (3.27%)
+2026-10-27 12:36:22,335 - INFO -   异常值范围: [-1.9599, 8.4839]
+2026-10-27 12:36:22,336 - INFO -   正常值范围: [-0.2572, 2.7665]
+2026-10-27 12:36:22,343 - INFO - 
+处理exponent参数的异常值...
+2026-10-27 12:36:22,360 - INFO - exponent参数异常值统计:
+2026-10-27 12:36:22,361 - INFO -   原始数据点数: 13341
+2026-10-27 12:36:22,363 - INFO -   检测到异常值: 807 (6.05%)
+2026-10-27 12:36:22,380 - INFO -   异常值范围: [-0.9876, 3.8456]
+2026-10-27 12:36:22,381 - INFO -   正常值范围: [0.4565, 1.9818]
+2026-10-27 12:36:22,401 - INFO - 
+异常值标记完成（仅标记，未从统计中删除）:
+2026-10-27 12:36:22,409 - INFO -   原始数据总数: 26682
+2026-10-27 12:36:22,411 - INFO -   标记为异常值总数: 1243 (4.66%)
+2026-10-27 12:36:22,419 - INFO -   参与统计分析的数据总数: 26682
+2026-10-27 12:36:22,424 - INFO -   offset参数标记: 436
+2026-10-27 12:36:22,433 - INFO -   exponent参数标记: 807
+2026-10-27 12:36:22,433 - INFO - 
+各视频的数据分布:
+2026-10-27 12:36:22,448 - INFO -   offset - video1: 4387个数据点
+2026-10-27 12:36:22,467 - INFO -   offset - video2: 4470个数据点
+2026-10-27 12:36:22,476 - INFO -   offset - video3: 4484个数据点
+2026-10-27 12:36:22,486 - INFO -   exponent - video1: 4387个数据点
+2026-10-27 12:36:22,504 - INFO -   exponent - video2: 4470个数据点
+2026-10-27 12:36:22,512 - INFO -   exponent - video3: 4484个数据点
+2026-10-27 12:36:22,512 - INFO - 开始绘制小提琴图与散点图组合...
+2026-10-27 12:36:34,380 - INFO - 小提琴图已保存: fooof_violin_scatter_plots_20261027_123626.png
+2026-10-27 12:36:34,385 - INFO - 开始配对统计检验（Friedman / Wilcoxon + BH-FDR）...
+2026-10-27 12:36:34,385 - INFO - 
+=== OFFSET参数配对检验 ===
+2026-10-27 12:36:34,558 - INFO - 被试级观测数: video1=41, video2=42, video3=42
+2026-10-27 12:36:34,600 - INFO - Friedman: chi2=3.1220, p=0.209931, Kendall's W=0.0381, n=41
+2026-10-27 12:36:34,619 - INFO - video1 vs video2: W=415.0000, p=0.847521, Cohen's dz=0.0186, n=41
+2026-10-27 12:36:34,627 - INFO - video2 vs video3: W=261.0000, p=0.0164073, Cohen's dz=0.3191, n=42
+2026-10-27 12:36:34,634 - INFO - video1 vs video3: W=348.0000, p=0.291311, Cohen's dz=0.2242, n=41
+2026-10-27 12:36:34,634 - INFO - 
+=== EXPONENT参数配对检验 ===
+2026-10-27 12:36:34,651 - INFO - 被试级观测数: video1=41, video2=42, video3=42
+2026-10-27 12:36:34,700 - INFO - Friedman: chi2=1.8049, p=0.405579, Kendall's W=0.0220, n=41
+2026-10-27 12:36:34,711 - INFO - video1 vs video2: W=349.0000, p=0.297283, Cohen's dz=-0.1420, n=41
+2026-10-27 12:36:34,718 - INFO - video2 vs video3: W=309.0000, p=0.0756506, Cohen's dz=0.3001, n=42
+2026-10-27 12:36:34,724 - INFO - video1 vs video3: W=425.0000, p=0.948901, Cohen's dz=0.0942, n=41
+2026-10-27 12:36:34,738 - INFO - 
+overall 家族 BH-FDR：m=2
+2026-10-27 12:36:34,739 - INFO -   offset overall: p_raw=0.209931 → p_fdr=0.405579 
+2026-10-27 12:36:34,744 - INFO -   exponent overall: p_raw=0.405579 → p_fdr=0.405579 
+2026-10-27 12:36:34,749 - INFO - 
+pairwise 家族 BH-FDR：m=6
+2026-10-27 12:36:34,753 - INFO -   offset video1_vs_video2: p_raw=0.847521 → p_fdr=0.948901 
+2026-10-27 12:36:34,754 - INFO -   offset video2_vs_video3: p_raw=0.0164073 → p_fdr=0.0984435 
+2026-10-27 12:36:34,757 - INFO -   offset video1_vs_video3: p_raw=0.291311 → p_fdr=0.445924 
+2026-10-27 12:36:34,758 - INFO -   exponent video1_vs_video2: p_raw=0.297283 → p_fdr=0.445924 
+2026-10-27 12:36:34,758 - INFO -   exponent video2_vs_video3: p_raw=0.0756506 → p_fdr=0.226952 
+2026-10-27 12:36:34,759 - INFO -   exponent video1_vs_video3: p_raw=0.948901 → p_fdr=0.948901 
+2026-10-27 12:36:34,781 - INFO - 
+配对检验结果已保存: fooof_paired_tests_20261027_123634.csv
+2026-10-27 12:36:34,783 - INFO - 
+=== 统计检验完成 ===
+2026-10-27 12:36:34,835 - INFO - FOOOF参数统计分析完成！

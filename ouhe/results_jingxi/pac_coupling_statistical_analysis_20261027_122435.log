@@ -1,0 +1,129 @@
+2026-10-27 12:24:35,046 - INFO - PAC耦合统计分析开始
+2026-10-27 12:24:35,046 - INFO - 开始加载PAC耦合数据...
+2026-10-27 12:24:35,047 - INFO - 正在加载数据文件: F:/eye_eeg/ouhe/results_jingxi/pac_coupling_detailed_20251217_094921.csv
+2026-10-27 12:24:35,083 - INFO - 数据加载成功，共127行数据
+2026-10-27 12:24:35,083 - INFO - 数据列数: 16
+2026-10-27 12:24:35,088 - INFO - 识别到的相关性指标列: ['offset_pearson_r', 'offset_spearman_r', 'offset_cross_corr', 'offset_mutual_info', 'exponent_pearson_r', 'exponent_spearman_r', 'exponent_cross_corr', 'exponent_mutual_info']
+2026-10-27 12:24:35,100 - INFO - 各视频数据量: {1: 127}
+2026-10-27 12:24:35,102 - INFO - 被试数量: 1
+2026-10-27 12:24:35,103 - INFO - \n各指标数据完整性:
+2026-10-27 12:24:35,104 - INFO -   offset_pearson_r: 126/127 (99.2%)
+2026-10-27 12:24:35,105 - INFO -   offset_spearman_r: 126/127 (99.2%)
+2026-10-27 12:24:35,106 - INFO -   offset_cross_corr: 126/127 (99.2%)
+2026-10-27 12:24:35,108 - INFO -   offset_mutual_info: 127/127 (100.0%)
+2026-10-27 12:24:35,109 - INFO -   exponent_pearson_r: 126/127 (99.2%)
+2026-10-27 12:24:35,109 - INFO -   exponent_spearman_r: 126/127 (99.2%)
+2026-10-27 12:24:35,110 - INFO -   exponent_cross_corr: 126/127 (99.2%)
+2026-10-27 12:24:35,111 - INFO -   exponent_mutual_info: 127/127 (100.0%)
+2026-10-27 12:24:35,112 - INFO - 开始数据预处理...
+2026-10-27 12:24:35,112 - INFO - 开始异常值检测和去除，使用方法: iqr
+2026-10-27 12:24:35,113 - INFO - \n处理 offset_pearson_r 的异常值...
+2026-10-27 12:24:35,121 - INFO - offset_pearson_r 异常值统计:
+2026-10-27 12:24:35,121 - INFO -   原始数据点数: 126
+2026-10-27 12:24:35,122 - INFO -   检测到异常值: 2 (1.59%)
+2026-10-27 12:24:35,124 - INFO -   异常值范围: [0.2462, 0.3004]
+2026-10-27 12:24:35,126 - INFO -   正常值范围: [-0.0973, 0.1847]
+2026-10-27 12:24:35,131 - INFO - \n处理 offset_spearman_r 的异常值...
+2026-10-27 12:24:35,134 - INFO - offset_spearman_r 异常值统计:
+2026-10-27 12:24:35,134 - INFO -   原始数据点数: 126
+2026-10-27 12:24:35,134 - INFO -   检测到异常值: 2 (1.59%)
+2026-10-27 12:24:35,135 - INFO -   异常值范围: [0.2312, 0.2593]
+2026-10-27 12:24:35,136 - INFO -   正常值范围: [-0.0875, 0.2180]
+2026-10-27 12:24:35,138 - INFO - \n处理 offset_cross_corr 的异常值...
+2026-10-27 12:24:35,140 - INFO - offset_cross_corr 异常值统计:
+2026-10-27 12:24:35,141 - INFO -   原始数据点数: 126
+2026-10-27 12:24:35,141 - INFO -   检测到异常值: 2 (1.59%)
+2026-10-27 12:24:35,142 - INFO -   异常值范围: [0.2462, 0.3004]
+2026-10-27 12:24:35,143 - INFO -   正常值范围: [-0.0973, 0.1847]
+2026-10-27 12:24:35,144 - INFO - \n处理 offset_mutual_info 的异常值...
+2026-10-27 12:24:35,145 - INFO - offset_mutual_info 异常值统计:
+2026-10-27 12:24:35,145 - INFO -   原始数据点数: 127
+2026-10-27 12:24:35,145 - INFO -   检测到异常值: 2 (1.57%)
+2026-10-27 12:24:35,145 - INFO -   异常值范围: [0.0000, 0.0937]
+2026-10-27 12:24:35,146 - INFO -   正常值范围: [0.1161, 0.2617]
+2026-10-27 12:24:35,147 - INFO - \n处理 exponent_pearson_r 的异常值...
+2026-10-27 12:24:35,149 - INFO - exponent_pearson_r 异常值统计:
+2026-10-27 12:24:35,149 - INFO -   原始数据点数: 126
+2026-10-27 12:24:35,149 - INFO -   检测到异常值: 2 (1.59%)
+2026-10-27 12:24:35,150 - INFO -   异常值范围: [-0.2015, 0.1889]
+2026-10-27 12:24:35,151 - INFO -   正常值范围: [-0.1475, 0.1426]
+2026-10-27 12:24:35,151 - INFO - \n处理 exponent_spearman_r 的异常值...
+2026-10-27 12:24:35,152 - INFO - exponent_spearman_r 异常值统计:
+2026-10-27 12:24:35,153 - INFO -   原始数据点数: 126
+2026-10-27 12:24:35,154 - INFO -   检测到异常值: 4 (3.17%)
+2026-10-27 12:24:35,155 - INFO -   异常值范围: [-0.1795, 0.1961]
+2026-10-27 12:24:35,156 - INFO -   正常值范围: [-0.1007, 0.1561]
+2026-10-27 12:24:35,157 - INFO - \n处理 exponent_cross_corr 的异常值...
+2026-10-27 12:24:35,158 - INFO - exponent_cross_corr 异常值统计:
+2026-10-27 12:24:35,159 - INFO -   原始数据点数: 126
+2026-10-27 12:24:35,159 - INFO -   检测到异常值: 2 (1.59%)
+2026-10-27 12:24:35,160 - INFO -   异常值范围: [-0.2015, 0.1889]
+2026-10-27 12:24:35,160 - INFO -   正常值范围: [-0.1475, 0.1426]
+2026-10-27 12:24:35,162 - INFO - \n处理 exponent_mutual_info 的异常值...
+2026-10-27 12:24:35,163 - INFO - exponent_mutual_info 异常值统计:
+2026-10-27 12:24:35,163 - INFO -   原始数据点数: 127
+2026-10-27 12:24:35,163 - INFO -   检测到异常值: 1 (0.79%)
+2026-10-27 12:24:35,164 - INFO -   异常值范围: [0.0000, 0.0000]
+2026-10-27 12:24:35,165 - INFO -   正常值范围: [0.1193, 0.2633]
+2026-10-27 12:24:35,172 - INFO - \n异常值标记汇总（仅标记，未从主分析中删除）:
+2026-10-27 12:24:35,172 - INFO -   原始数据总数: 127
+2026-10-27 12:24:35,172 - INFO -   标记为异常值总数: 7 (5.51%)
+2026-10-27 12:24:35,172 - INFO -   参与统计分析的数据总数: 127
+2026-10-27 12:24:35,173 - INFO - \n各指标标记的异常值数量:
+2026-10-27 12:24:35,173 - INFO -   offset_pearson_r: 2
+2026-10-27 12:24:35,174 - INFO -   offset_spearman_r: 2
+2026-10-27 12:24:35,174 - INFO -   offset_cross_corr: 2
+2026-10-27 12:24:35,174 - INFO -   offset_mutual_info: 2
+2026-10-27 12:24:35,175 - INFO -   exponent_pearson_r: 2
+2026-10-27 12:24:35,175 - INFO -   exponent_spearman_r: 4
+2026-10-27 12:24:35,175 - INFO -   exponent_cross_corr: 2
+2026-10-27 12:24:35,175 - INFO -   exponent_mutual_info: 1
+2026-10-27 12:24:35,176 - INFO - \n各视频的数据分布:
+2026-10-27 12:24:35,177 - INFO -   Video 1: 127 个数据点
+2026-10-27 12:24:35,178 - INFO -     offset_pearson_r: 126
+2026-10-27 12:24:35,179 - INFO -     offset_spearman_r: 126
+2026-10-27 12:24:35,179 - INFO -     offset_cross_corr: 126
+2026-10-27 12:24:35,180 - INFO -     offset_mutual_info: 127
+2026-10-27 12:24:35,181 - INFO -     exponent_pearson_r: 126
+2026-10-27 12:24:35,182 - INFO -     exponent_spearman_r: 126
+2026-10-27 12:24:35,182 - INFO -     exponent_cross_corr: 126
+2026-10-27 12:24:35,183 - INFO -     exponent_mutual_info: 127
+2026-10-27 12:24:35,184 - INFO - \n用于统计分析的数据描述统计:
+2026-10-27 12:24:35,184 - INFO -   offset_pearson_r: Mean=0.0477, SD=0.0681, n=126
+2026-10-27 12:24:35,185 - INFO -   offset_spearman_r: Mean=0.0510, SD=0.0645, n=126
+2026-10-27 12:24:35,186 - INFO -   offset_cross_corr: Mean=0.0477, SD=0.0681, n=126
+2026-10-27 12:24:35,187 - INFO -   offset_mutual_info: Mean=0.1801, SD=0.0336, n=127
+2026-10-27 12:24:35,188 - INFO -   exponent_pearson_r: Mean=-0.0118, SD=0.0662, n=126
+2026-10-27 12:24:35,189 - INFO -   exponent_spearman_r: Mean=0.0096, SD=0.0672, n=126
+2026-10-27 12:24:35,190 - INFO -   exponent_cross_corr: Mean=-0.0118, SD=0.0662, n=126
+2026-10-27 12:24:35,191 - INFO -   exponent_mutual_info: Mean=0.1804, SD=0.0351, n=127
+2026-10-27 12:24:35,192 - INFO - 开始绘制小提琴图...
+2026-10-27 12:24:35,192 - INFO - 正在绘制 offset_pearson_r 的小提琴图...
+2026-10-27 12:24:41,028 - INFO - offset_pearson_r 小提琴图已保存: f:/eye_eeg/ouhe/results_jingxi/pac_coupling_violin_offset_pearson_r_20261027_122435.png
+2026-10-27 12:24:41,031 - INFO - 正在绘制 offset_spearman_r 的小提琴图...
+2026-10-27 12:24:42,969 - INFO - offset_spearman_r 小提琴图已保存: f:/eye_eeg/ouhe/results_jingxi/pac_coupling_violin_offset_spearman_r_20261027_122435.png
+2026-10-27 12:24:42,969 - INFO - 正在绘制 offset_cross_corr 的小提琴图...
+2026-10-27 12:24:44,097 - INFO - offset_cross_corr 小提琴图已保存: f:/eye_eeg/ouhe/results_jingxi/pac_coupling_violin_offset_cross_corr_20261027_122435.png
+2026-10-27 12:24:44,098 - INFO - 正在绘制 offset_mutual_info 的小提琴图...
+2026-10-27 12:24:45,114 - INFO - offset_mutual_info 小提琴图已保存: f:/eye_eeg/ouhe/results_jingxi/pac_coupling_violin_offset_mutual_info_20261027_122435.png
+2026-10-27 12:24:45,115 - INFO - 正在绘制 exponent_pearson_r 的小提琴图...
+2026-10-27 12:24:46,193 - INFO - exponent_pearson_r 小提琴图已保存: f:/eye_eeg/ouhe/results_jingxi/pac_coupling_violin_exponent_pearson_r_20261027_122435.png
+2026-10-27 12:24:46,193 - INFO - 正在绘制 exponent_spearman_r 的小提琴图...
+2026-10-27 12:24:47,362 - INFO - exponent_spearman_r 小提琴图已保存: f:/eye_eeg/ouhe/results_jingxi/pac_coupling_violin_exponent_spearman_r_20261027_122435.png
+2026-10-27 12:24:47,376 - INFO - 正在绘制 exponent_cross_corr 的小提琴图...
+2026-10-27 12:24:48,761 - INFO - exponent_cross_corr 小提琴图已保存: f:/eye_eeg/ouhe/results_jingxi/pac_coupling_violin_exponent_cross_corr_20261027_122435.png
+2026-10-27 12:24:48,785 - INFO - 正在绘制 exponent_mutual_info 的小提琴图...
+2026-10-27 12:24:50,202 - INFO - exponent_mutual_info 小提琴图已保存: f:/eye_eeg/ouhe/results_jingxi/pac_coupling_violin_exponent_mutual_info_20261027_122435.png
+2026-10-27 12:24:50,204 - INFO - 开始配对统计检验（Friedman / Wilcoxon + BH-FDR）...
+2026-10-27 12:24:50,275 - WARNING - offset_pearson_r 可用条件不足 2 个（当前 [1]），配对检验不可评估
+2026-10-27 12:24:50,283 - WARNING - offset_spearman_r 可用条件不足 2 个（当前 [1]），配对检验不可评估
+2026-10-27 12:24:50,291 - WARNING - offset_cross_corr 可用条件不足 2 个（当前 [1]），配对检验不可评估
+2026-10-27 12:24:50,298 - WARNING - offset_mutual_info 可用条件不足 2 个（当前 [1]），配对检验不可评估
+2026-10-27 12:24:50,309 - WARNING - exponent_pearson_r 可用条件不足 2 个（当前 [1]），配对检验不可评估
+2026-10-27 12:24:50,318 - WARNING - exponent_spearman_r 可用条件不足 2 个（当前 [1]），配对检验不可评估
+2026-10-27 12:24:50,325 - WARNING - exponent_cross_corr 可用条件不足 2 个（当前 [1]），配对检验不可评估
+2026-10-27 12:24:50,333 - WARNING - exponent_mutual_info 可用条件不足 2 个（当前 [1]），配对检验不可评估
+2026-10-27 12:24:50,351 - INFO - 配对检验结果已保存: f:/eye_eeg/ouhe/results_jingxi/pac_coupling_paired_tests_20261027_122435.csv
+2026-10-27 12:24:50,351 - INFO - 
+=== 统计检验完成 ===
+2026-10-27 12:24:50,351 - INFO - PAC耦合统计分析完成！

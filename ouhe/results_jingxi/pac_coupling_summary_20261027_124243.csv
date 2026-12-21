@@ -1,0 +1,2 @@
+﻿subject_id,video_id,n_channels,offset_pearson_mean,offset_pearson_std,offset_spearman_mean,offset_spearman_std,offset_mutual_info_mean,offset_mutual_info_std,exponent_pearson_mean,exponent_pearson_std,exponent_spearman_mean,exponent_spearman_std,exponent_mutual_info_mean,exponent_mutual_info_std,avg_n_samples
+A00018886,1,126,0.08280686096104961,0.09579835563738055,0.05255727340352785,0.08790459002943517,0.01778581819791964,0.05541830483176325,0.012437113999361576,0.11143758722272813,0.009543587951253716,0.09463156005724299,0.016489008506112953,0.056760874424685276,151.0

@@ -1,0 +1,1291 @@
+===== PAGE 1 =====
+TYPE Original Research
+PUBLISHED /two.tnum/six.tnum November /two.tnum/zero.tnum/two.tnum/six.tnum
+DOI /one.tnum/zero.tnum./three.tnum/three.tnum/eight.tnum/nine.tnum/fnhum./two.tnum/zero.tnum/two.tnum/six.tnum./one.tnum/eight.tnum/six.tnum/five.tnum/zero.tnum/seven.tnum/six.tnum
+OPEN ACCESS
+EDITED BY
+Lang Chen,
+Santa Clara University, United States
+REVIEWED BY
+Vignayanandam Ravindernath Muddapu,
+Azim Premji University, India
+Sheida Ansarinasab,
+Amirkabir University of Technology, Iran
+*CORRESPONDENCE
+Min Li
+min.li./two.tnum/three.tnum/one.tnum/three.tnum/one.tnum/four.tnum@gmail.com
+Gangyong Jia
+gangyong@hdu.edu.cn
+RECEIVED /two.tnum/five.tnum April /two.tnum/zero.tnum/two.tnum/six.tnum
+REVISED /zero.tnum/three.tnum November /two.tnum/zero.tnum/two.tnum/six.tnum
+ACCEPTED /one.tnum/three.tnum November /two.tnum/zero.tnum/two.tnum/six.tnum
+PUBLISHED /two.tnum/six.tnum November /two.tnum/zero.tnum/two.tnum/six.tnum
+CITATION
+Li M, Tao G, Tian X, Liu H, Wang Y, An L,
+Ye J and Jia G (/two.tnum/zero.tnum/two.tnum/six.tnum) Aperiodic
+EEG–pupil coupling during naturalistic
+video viewing in children
+and adolescents.
+Front. Hum. Neurosci. /two.tnum/zero.tnum:/one.tnum/eight.tnum/six.tnum/five.tnum/zero.tnum/seven.tnum/six.tnum.
+doi: /one.tnum/zero.tnum./three.tnum/three.tnum/eight.tnum/nine.tnum/fnhum./two.tnum/zero.tnum/two.tnum/six.tnum./one.tnum/eight.tnum/six.tnum/five.tnum/zero.tnum/seven.tnum/six.tnum
+COPYRIGHT
+© /two.tnum/zero.tnum/two.tnum/six.tnum Li, Tao, Tian, Liu, Wang, An, Ye
+and Jia. This is an open-access article
+distributed under the terms of the
+Creative Commons Attribution License
+(CC BY). The use, distribution or
+reproduction in other forums is
+permitted, provided the original author(s)
+and the copyright owner(s) are credited
+and that the original publication in this
+journal is cited, in accordance with
+accepted academic practice. No use,
+distribution or reproduction is permitted
+which does not comply with these terms.
+Aperiodic EEG–pupil coupling
+during naturalistic video viewing
+in children and adolescents
+Min Li/one.tnum*, Guoming Tao/one.tnum, Xufeng Tian/one.tnum, Hongtao Liu/one.tnum,
+Ying Wang/two.tnum, Lin An/one.tnum, Juan Ye/three.tnum,/four.tnum,/five.tnum,/six.tnum and Gangyong Jia/one.tnum*
+/one.tnumSchool of Computer Science and Technology, Hangzhou Dianzi University, Hangzhou, China,
+/two.tnumChina-Cuba Belt and Road Joint Laboratory on Neurotechnology and Brain-Apparatus
+Communication, University of Electronic Science and Technology of China, Chengdu, China, /three.tnumEye
+Center of Second Aﬃliated Hospital, School of Medicine, Zhejiang University, Hangzhou, China,
+/four.tnumZhejiang Provincial Key Laboratory of Ophthalmology, Hangzhou, China, /five.tnumZhejiang Provincial Clinical
+Research Center for Eye Diseases, Hangzhou, China, /six.tnumZhejiang Provincial Engineering Institute on Eye
+Diseases, Hangzhou, China
+Introduction: Multimodal physiological approaches can characterize
+complementary aspects of emotional processing that are not available
+from a single signal.
+Methods: We analyzed synchronized high-density EEG and eye-tracking
+recordings from a publicly available developmental dataset of children and
+adolescents younger than /one.tnum/eight.tnum years who viewed negative, neutral, and positive
+naturalistic videos. The SPRiNT algorithm provided time-resolved aperiodic EEG
+Exponent and Oﬀset estimates, and their dependence with pupil diameter was
+quantiﬁed using mutual information (MI) and correlation-based coupling metrics
+within labeled scalp sensor groups.
+Results: In the original analysis, Friedman tests showed a consistent condition
+eﬀect for both Oﬀset-pupil and Exponent-pupil MI across all six scalp groups
+(Kendall’s W = /zero.tnum./seven.tnum/six.tnum/two.tnum − /zero.tnum./eight.tnum/three.tnum/zero.tnum, all pFDR < /one.tnum/zero.tnum−/seven.tnum). Pairwise tests showed greater MI
+during the negative video than during the neutral or positive videos (standardized
+r = /zero.tnum./eight.tnum/six.tnum/nine.tnum − /zero.tnum./eight.tnum/seven.tnum/four.tnum, all pFDR < /one.tnum/zero.tnum−/seven.tnum), whereas no neutral-positive MI diﬀerence
+was detected.
+Discussion: By integrating cortical spectral dynamics with a peripheral measure
+of arousal and attention, this approach provides a framework for studying brain-
+autonomic coordination during naturalistic emotional processing in children and
+adolescents.
+KEYWORDS
+aperiodic neural activity, cross-modal coupling, EEG, emotion recognition, eye tracking,
+mutual information, pupil diameter
+/one.tnum Introduction
+Emotion regulates cognition, social functioning, and mental health
+(Ochsner and Gross, 2005; Thayer and Lane, 2009; Etkin et al., 2011; Ray and Zald,
+2012), and its objective measurement is important for aﬀective computing, clinical
+screening, and adaptive human–computer interaction. EEG-based emotion recognition
+has been examined in both movie-viewing studies and broader methodological
+reviews (Nie et al., 2011; Al-Nafjan et al., 2017). Because single-modal physiological
+signals are vulnerable to modality-speciﬁc noise and provide only a partial view
+of emotional processing, multimodal approaches combining neural and behavioral
+Frontiers in Human Neuroscience /zero.tnum/one.tnum frontiersin.org
+===== PAGE 2 =====
+Li et al. /one.tnum/zero.tnum./three.tnum/three.tnum/eight.tnum/nine.tnum/fnhum./two.tnum/zero.tnum/two.tnum/six.tnum./one.tnum/eight.tnum/six.tnum/five.tnum/zero.tnum/seven.tnum/six.tnum
+signals have been increasingly adopted (Soleymani et al., 2012;
+Zhao et al., 2021; Zhang et al., 2022). EEG and eye tracking are
+complementary in both signal origin and timescale: EEG captures
+millisecond-scale scalp electrical activity, gaze measures overt
+visual selection (Rajkai et al., 2008), and pupil diameter provides
+a slower peripheral index of autonomic and cognitive state. Their
+synchronized acquisition therefore relates fast neural dynamics
+to concurrent attention and arousal while retaining information
+unique to each modality (Dimigen et al., 2011; Plöchl et al., 2012;
+Soleymani et al., 2012).
+Complementing behavioral and autonomic measures, EEG
+provides separable periodic and aperiodic descriptions of
+population activity (He, 2014; Preston et al., 2026). Conventional
+band-limited power can combine rhythmic peaks with the
+background 1/f component that pervades the spectrum, so explicit
+parameterization is needed when the aperiodic background
+changes across states (Donoghue et al., 2020; Gao et al., 2017).
+The aperiodic exponent has been linked to cortical excitation–
+inhibition balance (Gao et al., 2017) and tracks shifts in vigilance,
+arousal, and consciousness (Lendner et al., 2020; Østergaard et al.,
+2024). It also changes substantially across development and
+adulthood (Voytek et al., 2015; Ostlund et al., 2022); intracranial
+aperiodic activity has also been associated with symptom severity
+in treatment-resistant depression (Hacker et al., 2025). SPRiNT
+(Wilson et al., 2022) extends static spectral parameterization
+(Donoghue et al., 2020) with time resolution, enabling aperiodic
+estimates to be aligned with continuous behavior.
+Emotional valence and arousal are related but distinct
+dimensions (Keil et al., 2001). Pupil dilation is more consistently
+associated with emotional arousal than with valence alone
+(Bradley et al., 2008), and recent work similarly suggests that
+arousal is represented in aperiodic EEG dynamics (Borah et al.,
+2025). The locus coeruleus–norepinephrine (LC–NE) system
+provides one plausible physiological link: LC activity modulates
+cortical gain, pupil diameter covaries with LC-linked arousal, and
+attention-related aperiodic changes may reﬂect concurrent shifts in
+population excitability (Aston-Jones and Cohen, 2005; Joshi et al.,
+2016; Murphy et al., 2014; Pfeﬀer et al., 2018; Waschke et al., 2021).
+These associations motivate testing EEG–pupil dependence during
+emotional stimulation.
+Eye tracking metrics—ﬁxation duration, saccade amplitude,
+blink rate, and pupil diameter—characterize complementary
+aspects of attention and autonomic state during emotional
+processing (Soleymani et al., 2012; Lu et al., 2015). Non-
+luminance-driven pupil changes covary with central arousal
+and LC–NE activity (Joshi et al., 2016; Murphy et al., 2014), while
+task-evoked dilation also scales with working-memory load and
+Abbreviations: APCT, Alternate prism cover test; BW, Bandwidth; CF,
+Center frequency; E/I, Excitation/inhibition; EEG, Electroencephalography;
+EOG, Electrooculography; FFT, Fast Fourier Transform; FWHM, Full width
+at half maximum; IBI, Inter-blink interval; ICA, Independent component
+analysis; IQR, Interquartile range; LC–NE, Locus coeruleus–norepinephrine;
+MAD, Median absolute deviation; MFD, Mean ﬁxation duration; MI,
+Mutual information; MIPDB, Multimodal resource for studying information
+processing in the developing brain; MPD, Mean pupil diameter; MSA,
+Mean saccade amplitude; PCR, Pupil change rate; PW, Peak power;
+SPRiNT, Spectral parameterization resolved in time; STFT, short-time Fourier
+transform.
+limited processing resources (Kahneman and Beatty, 1966; Beatty,
+1982). More broadly, pupil dynamics track attentional engagement,
+eﬀort, and decision-related processing rather than a single latent
+mechanism (Mathôt, 2018; Waschke et al., 2019). In emotional
+tasks, this cognitive sensitivity complements the established
+association between pupil dilation and arousal (Bradley et al.,
+2008).
+The selected features summarize complementary aspects of
+viewing behavior: ﬁxation duration reﬂects the stability and
+depth of visual sampling, saccade amplitude and gaze dispersion
+characterize attentional shifts and spatial exploration, blink rate
+and inter-blink intervals index cognitive and autonomic state,
+and the level, rate of change, and spectral content of pupil
+diameter characterize slower variations in load and arousal.
+In parallel, SPRiNT separates broadband aperiodic Oﬀset and
+Exponent from periodic peaks so that state-related background
+changes are not conﬂated with oscillatory power (Donoghue et al.,
+2020; Wilson et al., 2022). These physiological and cognitive
+considerations motivate the feature set; the operational deﬁnitions
+and equations are retained in Materials and Methods.
+Most EEG–eye tracking fusion studies aim to improve emotion
+classiﬁcation through feature-level or decision-level combination
+(Su et al., 2019; Wu et al., 2022; Zheng et al., 2019; Lu et al., 2015).
+While such approaches yield performance gains, they treat the two
+modalities as parallel inputs and reveal little about the underlying
+integrative mechanisms. Methodological work has characterized
+combined EEG and eye tracking recordings and the correction
+of eye-movement artifacts (Dimigen et al., 2011; Nikolaev et al.,
+2014; Plöchl et al., 2012; Tan et al., 2022). At rest, alpha-band
+EEG couples with pupil size (Montefusco-Siegmund et al., 2022),
+and intracranial recordings show that pupil-linked arousal
+reﬂects aperiodic activity in auditory cortex (Mocchi et al., 2024).
+Aperiodic pupil ﬂuctuations at rest predict orienting of visual
+attention (Wang and Jia, 2025). Together, these ﬁndings suggest
+that pupil dynamics and the aperiodic EEG component provide
+complementary measures of arousal-related state changes, and
+that their joint analysis may oﬀer mechanistic insight unavailable
+from either modality alone (Nobukawa et al., 2024). Nonlinear
+synchrony metrics have also been applied to EEG functional
+networks in developmental populations and have shown sensitivity
+to disorder-related connectivity patterns (Ansarinasab et al.,
+2023a,b), providing a methodological context for evaluating
+nonlinear dependence in cross-modal data.
+Despite this convergence, how aperiodic EEG and pupil
+dynamics dynamically couple under diﬀerent emotional
+conditions—and whether such coupling varies across scalp
+sensor groups—remains largely uncharacterized. Existing fusion
+approaches treat coupling implicitly through black-box models,
+and the few studies explicitly examining EEG–pupil relations
+rely on linear correlation, which misses nonlinear dependencies
+common in physiological signals.
+The developmental sample is a central feature of the present
+study. Aperiodic EEG parameters change markedly from childhood
+through adulthood (Voytek et al., 2015; Ostlund et al., 2022), and
+spectral parameterization helps distinguish periodic and aperiodic
+contributions in developmental studies of cognition (Ostlund et al.,
+2022). Children and adolescents may therefore not be well
+represented by coupling patterns derived from adult samples.
+Frontiers in Human Neuroscience /zero.tnum/two.tnum frontiersin.org
+===== PAGE 3 =====
+Li et al. /one.tnum/zero.tnum./three.tnum/three.tnum/eight.tnum/nine.tnum/fnhum./two.tnum/zero.tnum/two.tnum/six.tnum./one.tnum/eight.tnum/six.tnum/five.tnum/zero.tnum/seven.tnum/six.tnum
+The present analysis examines condition-dependent EEG–pupil
+coupling in children and adolescents.
+This study uses a publicly available dataset to evaluate a
+framework for cross-modal dependence during naturalistic
+emotional stimulation. The analysis integrates time-resolved
+aperiodic EEG parameterization (SPRiNT), labeled scalp-
+group summaries, and dependence quantiﬁcation using mutual
+information in a developmental sample.
+The dataset contained 97 eligible participants under 18
+years of age, with smaller condition-speciﬁc and paired samples
+after modality-speciﬁc quality control. We applied SPRiNT
+(Wilson et al., 2022) to obtain time-resolved aperiodic parameters
+(Exponent and Oﬀset), computed cross-modal mutual information
+between each parameter and pupil diameter at each electrode, and
+then averaged channel-level metrics within labeled scalp groups.
+Mutual information captures nonlinear statistical dependencies
+without assuming linearity or monotonicity, making it well
+suited to signals governed by distinct physiological processes
+(Kraskov et al., 2004; Ibáñez-Molina et al., 2020).
+We evaluated four analysis objectives: (O1) test whether
+coupling magnitude diﬀered across the negative, neutral, and
+positive video conditions; (O2) describe these condition eﬀects
+within labeled scalp sensor groups; (O3) compare the consistency
+of MI condition eﬀects with those of correlation-based measures;
+and (O4) determine whether condition-dependent coupling was
+detectable within the sampled children and adolescents.
+/two.tnum Materials and methods
+/two.tnum./one.tnum Participants and dataset
+The data used in this study were sourced from the Child
+Mind Institute—Multimodal Resource for Studying Information
+Processing in the Developing Brain (MIPDB), available at https://
+fcon_1000.projects.nitrc.org/indi/cmi_eeg/ (Langer et al., 2017).
+The present analysis focused on participants younger than 18 years
+and the ﬁrst three naturalistic videos.
+The dataset includes high-density EEG, eye tracking, and
+cognitive and behavioral data from 126 individuals (ages: 6–44
+years). We restricted eligibility to participants younger than 18
+years, yielding 97 children and adolescents. The upper eligibility
+boundary was exclusive: participants aged 18 years or older were
+not included. Data inclusion and exclusion criteria were as follows:
+(1) Inclusion criteria: age < 18 years; completion of the naturalistic
+stimuli experiment; corresponding EEG and/or eye tracking data
+available and of acceptable quality; (2) Exclusion criteria: missing
+corresponding paradigm data; severely missing or unqualiﬁed data
+(e.g., large-scale data dropout, unalignable timestamps, etc.).
+After recording-level quality control, the numbers with usable
+data for the individual tasks were 62 for Video 1, 59 for Video 2, and
+44 for Video 3. These condition-speciﬁc availability counts were
+not treated as independent groups. Aperiodic regional summaries
+contained 40–42 observations per group and condition after EEG-
+speciﬁc quality control. Coupling descriptive means contained 38,
+30, and 32 observations for Videos 1–3 because they additionally
+required usable synchronized pupil data. Descriptive means used
+all available observations within each condition.
+For each pairwise comparison, we included only participants
+with usable data in both conditions being compared. A participant
+missing either required condition was excluded from that
+comparison but could contribute to another comparison for which
+both conditions were available. The negative–neutral, negative–
+positive, and neutral–positive comparisons therefore used 28,
+30, and 24 participants, respectively. The Friedman omnibus
+comparison required usable data from all three conditions in
+the same participant and included 23 complete cases. These
+23 participants also contributed to the corresponding pairwise
+samples. The paired samples overlap and must not be added
+together. Missing participant-condition data were not imputed.
+Table 1 distinguishes the condition-speciﬁc descriptive samples
+from the samples used for condition comparisons.
+/two.tnum./two.tnum Recording setup
+/two.tnum./two.tnum./one.tnum EEG recording
+The electrode system consisted of a 128-channel EEG Geodesic
+Hydrocel System (size-matched to head circumference). Impedance
+of each electrode was checked prior to recording and maintained
+below 40 k/Omega1 to ensure good contact. The EEG sampling rate was
+500 Hz with a bandpass ﬁlter of 0.1–100 Hz. The online recording
+reference was at Cz (vertex); data were re-referenced to the average
+reference oﬄine during preprocessing.
+Sessions included two interruptions to recheck impedance and
+reduce it when necessary. During recording, participants were
+asked to remain as still as possible, with the head stabilized by a
+chin rest. Snacks and beverages were provided during breaks to
+alleviate fatigue.
+/two.tnum./two.tnum./two.tnum Eye tracking recording
+Eye movement data were acquired using the iView-X Red-
+m system (SMI GmbH) with a spatial resolution of 0.1◦, gaze
+position accuracy of 0.5◦, and sampling rate of 120 Hz. Calibration
+employed a 5-point grid, validated when any single point showed
+measurement error <2◦ across two measurements, or when the
+mean error across all points was <1◦.
+The EEG and eye tracking paradigm order was identical
+for all participants. Task instructions were displayed on screen,
+and research assistants answered questions via intercom; for
+participants approximately ≤12 years old, an additional research
+assistant was present for supervision.
+/two.tnum./three.tnum Stimuli and experimental procedure
+The naturalistic stimuli consisted of multiple video segments.
+This study included only the ﬁrst three videos as uniﬁed contextual
+stimulus sources. The speciﬁc stimulus materials are shown in
+Table 2, and the presentation settings are detailed in Table 3.
+The video labels followed the emotional categorization used
+in the analysis: Video 1 was negative, Video 2 neutral, and
+Video 3 positive. These labels are retained throughout the condition
+comparisons.
+Frontiers in Human Neuroscience /zero.tnum/three.tnum frontiersin.org
+===== PAGE 4 =====
+Li et al. /one.tnum/zero.tnum./three.tnum/three.tnum/eight.tnum/nine.tnum/fnhum./two.tnum/zero.tnum/two.tnum/six.tnum./one.tnum/eight.tnum/six.tnum/five.tnum/zero.tnum/seven.tnum/six.tnum
+TABLE /one.tnum Availability and analysis samples.
+Analysis set Count Interpretation
+Age-eligible cohort 97 Participants younger than 18 years before analysis-speciﬁc quality control.
+Task-level availability 62 / 59 / 44 Usable task recordings; not independent comparison groups.
+Aperiodic parameter summaries 40–42 Observations per scalp group and condition after EEG quality control.
+Coupling descriptive summaries 38 / 30 / 32 Available synchronized EEG–pupil observations in each condition.
+Coupling omnibus tests 23 Same participants with all three conditions.
+Negative–neutral contrast 28 Complete pairs for this contrast.
+Negative–positive contrast 30 Complete pairs for this contrast.
+Neutral–positive contrast 24 Complete pairs for this contrast.
+Counts describe diﬀerent analysis sets; they are not successive attrition totals. The condition order is negative, neutral, and positive (Videos 1–3).
+TABLE /two.tnum Stimulus material description.
+Video Name/source Duration (s) Audio Description
+1 E-How: How to improve at simple
+arithmetic
+100 Yes A female instructor teaches tips for addition and
+multiplication; used to probe attention-related diﬃculties.
+2 MIT K-12: Fun with Fractals 280 Yes Demonstrates fractal geometry in everyday objects and their
+generation; used to probe attention-related diﬃculties.
+3 Diary of a Wimpy Kid Trailer 120 Yes Exaggerated depiction of children’s middle school
+experiences with multiple character segments; used to probe
+social anxiety.
+TABLE /three.tnum Stimulus presentation settings.
+Parameter Setting Notes
+Display device 17-inch CRT (SONY
+Trinitron Multiscan
+G220)
+Display size 330 × 240 mm;
+resolution 800 × 600; refresh
+rate 100 Hz
+Viewing
+distance
+70 cm Used for visual angle
+conversion
+Ambient
+lighting
+Soundproof and dark
+laboratory
+Maintained stable
+illumination
+Audio Enabled All videos contained audio,
+played at original volume
+Presentation
+software
+MATLAB 6.1 +
+PsychToolbox
+Paradigm order was identical
+for all participants
+The feature-based video-classiﬁcation output provides
+numerical category scores and visual-feature summaries
+(Supplementary Tables S6A–S6B). For Videos 1, 2, and 3,
+respectively, the highest-scoring categories were negative (48.64),
+neutral (48.62), and positive (59.70), matching the condition labels.
+The three category scores sum to 100 for each clip. The analysis
+also summarizes motion, brightness, contrast, face, texture, edge,
+color-temperature, saturation, optical-ﬂow, scene-complexity, and
+color-harmony summaries. The negative video has the lowest
+motion, contrast, and color-temperature values; the positive video
+has the highest motion, saturation, and color-temperature values.
+These scores and feature summaries document the stimulus
+categorization.
+Each category was represented by a single clip, and the
+presentation sequence was identical across participants. The clips
+diﬀered in duration and visual properties. We therefore interpret
+the physiological results as associations with these negative, neutral
+and positive viewing conditions.
+The task procedure is illustrated in Figure 1a. Participants
+passively watched naturalistic video stimuli without performing
+explicit behavioral responses. EEG and/or eye tracking data were
+simultaneously acquired during the experiment for subsequent
+analysis of emotion- and cognition-related metrics.
+As shown in Figure 1, at the outset of the experiment,
+participants ﬁrst completed a baseline resting-state recording,
+which alternated between eyes-open (20 s) and eyes-closed (40 s)
+cycles. Subsequently, participants sequentially viewed three videos
+of diﬀerent emotional valences (negative, neutral, and positive),
+with 2-second rest screens inserted between videos. Throughout the
+entire process, high-density EEG and high-resolution eye tracking
+data were simultaneously acquired.
+The overall preprocessing and feature extraction workﬂow
+is illustrated in Figure 1b. Details are provided in the following
+subsection.
+/two.tnum./four.tnum Preprocessing
+/two.tnum./four.tnum./one.tnum Eye tracking preprocessing
+Pupil diameter was retained in the native pixel unit provided
+by the iView-X/MIPDB export and was computed as the mean of
+available left- and right-eye measurements. Samples with a pupil
+Frontiers in Human Neuroscience /zero.tnum/four.tnum frontiersin.org
+===== PAGE 5 =====
+Li et al. /one.tnum/zero.tnum./three.tnum/three.tnum/eight.tnum/nine.tnum/fnhum./two.tnum/zero.tnum/two.tnum/six.tnum./one.tnum/eight.tnum/six.tnum/five.tnum/zero.tnum/seven.tnum/six.tnum
+FIGURE /one.tnum
+Experimental paradigm and multimodal data processing pipeline. (a) Task procedure: participants completed a baseline resting-state recording
+followed by sequential viewing of three emotional videos. (b) Preprocessing and feature extraction workﬂow for EEG and eye tracking data.
+value of zero or with an invalid pupil/gaze ﬂag supplied by the SMI
+event-detection output were marked as missing.
+Blink detection and artifact removal followed the supplied
+dispersion-based SMI event deﬁnitions. Blinks were identiﬁed
+as intervals in which pupil diameter was zero or gaze position
+was invalid. Missing segments caused by blinks were repaired
+using linear interpolation; forward and backward ﬁlling were used
+only for missing samples at the leading or trailing edge of a
+video interval.
+To remove slow drift, linear detrending was applied to the pupil
+series separately for each participant and condition. Each analysis
+epoch corresponded to the nominal full video period (Video 1:
+100 s; Video 2: 280 s; Video 3: 120 s), subsequently restricted to
+the interval shared by EEG and eye tracking when either modality
+ended early. No additional ﬁxed-length pupil subepochs were
+created for the original analysis.
+Fixation and saccade events were detected using a dispersion-
+based moving window algorithm (minimum ﬁxation duration:
+50 ms; maximum dispersion threshold: 50 pixels, corresponding
+to approximately 2◦ visual angle) (Salvucci and Goldberg, 2000).
+The continuous preprocessed pupil-diameter series at 120 Hz—
+after invalid-sample marking, blink interpolation, edge ﬁlling, and
+detrending—was retained for coupling analysis.
+/two.tnum./four.tnum./two.tnum EEG preprocessing
+One hundred and nine scalp EEG channels were retained for
+analysis, while 9 EOG channels (placed at forehead, outer and inner
+canthi: electrodes #8, 14, 17, 21, 25, 125, 126, 127, and 128 from the
+HydroCel Geodesic Sensor Net) were used exclusively for artifact
+removal. Channels located on the neck and face were discarded.
+EEG data were high-pass ﬁltered at 0.1 Hz and notch
+ﬁltered (59–61 Hz) using a Hamming-windowed sinc ﬁnite
+impulse response (FIR) zero-phase ﬁlter (EEGLAB function
+pop_eegfiltnew.m). Eye movement artifacts were removed
+by linearly regressing the 9 EOG channels from the scalp
+EEG channels.
+Sparse noise and residual artifacts were further suppressed
+using robust Principal Component Analysis (PCA) via the inexact
+Augmented Lagrange Multipliers (ALM) method (Lin et al., 2010),
+which recovers a low-rank matrix A from corrupted observations
+D = A + E, where E contains sparse large-magnitude errors. After
+automated preprocessing, all datasets were visually inspected to
+discard remaining noisy blocks or recordings.
+EEG data were then re-referenced to the average reference
+and downsampled to 120 Hz to match the eye tracking
+sampling rate.
+/two.tnum./four.tnum./three.tnum Temporal alignment of EEG and eye
+tracking data
+EEG and pupil time series were temporally aligned by
+extracting the overlapping interval [tstart, tend] common to both
+modalities for each condition. The preprocessed EEG was
+resampled to 120 Hz and linearly interpolated to the exact eye-
+tracking timestamps using numpy.interp. This step established
+a common time base for the continuous signals; the temporal
+support of the subsequently estimated aperiodic parameters was
+determined by the spectral windows.
+Time-frequency decomposition via the SPRiNT algorithm was
+then applied to the preprocessed EEG data. SPRiNT used short-
+time Fourier transforms over sliding windows (window length:
+2.0 s; overlap: 50%, corresponding to 240 samples per window
+and a step size of 120 samples) to extract time-resolved spectral
+parameters at each time bin, yielding dynamic estimates of
+aperiodic Oﬀset and Exponent for each channel and time point.
+These settings imply a 1-s step between successive spectral
+windows. The 120-Hz continuous-signal sampling rate therefore
+diﬀers from the sampling of the spectral parameter estimates.
+Frontiers in Human Neuroscience /zero.tnum/five.tnum frontiersin.org
+===== PAGE 6 =====
+Li et al. /one.tnum/zero.tnum./three.tnum/three.tnum/eight.tnum/nine.tnum/fnhum./two.tnum/zero.tnum/two.tnum/six.tnum./one.tnum/eight.tnum/six.tnum/five.tnum/zero.tnum/seven.tnum/six.tnum
+Interpolating a window-derived parameter series onto a denser grid
+does not increase the number of independent spectral estimates.
+/two.tnum./five.tnum Eye movement feature extraction
+/two.tnum./five.tnum./one.tnum Fixation features
+A ﬁxation was deﬁned as a relatively stable dwell interval
+identiﬁed by the dispersion-based detector.
+/two.tnum./five.tnum./one.tnum./one.tnum Mean ﬁxation duration
+Let N ﬁxation events be detected within the time interval [0, T],
+where the i-th ﬁxation event has onset time tstart i and oﬀset time
+tend i . The duration of the i-th ﬁxation event is:
+di = tend i − tstart i (1)
+The Mean Fixation Duration (MFD) is deﬁned as the arithmetic
+mean of all ﬁxation event durations:
+MFD = 1 N N∑ i=1 di (2)
+where MFD denotes the mean ﬁxation duration (in milliseconds),
+N is the total number of ﬁxation events, di is the duration of the
+i-th ﬁxation event, and tstart i , tend i are the onset and oﬀset times of
+the i-th ﬁxation event.
+/two.tnum./five.tnum./two.tnum Saccade features
+A saccade was deﬁned as the movement between two
+consecutively detected ﬁxation events.
+/two.tnum./five.tnum./two.tnum./one.tnum Spatial geometric computation of saccade
+amplitude
+Let the starting ﬁxation point coordinates of the j-th saccade
+event be (xstart j , ystart j ) and the ending ﬁxation point coordinates be
+(xend j , yend j ). The saccade amplitude is computed based on Euclidean
+distance:
+Aj ≈
+√[
+kx
+(
+xend j − xstart j
+)]2
++
+[
+ky
+(
+yend j − ystart j
+)]2
+(3)
+Here, kx and ky convert horizontal and vertical pixel displacements
+to degrees of visual angle under the small-angle approximation
+about the screen center:
+kx = 180 π W RxD , ky = 180 π H RyD . (4)
+W and H denote the physical width and height of the active display
+in millimeters, Rx and Ry its horizontal and vertical resolutions in
+pixels, and D the viewing distance in millimeters. For the display
+parameters in Table 3 (W = 330 mm, H = 240 mm, Rx = 800,
+Ry = 600, and D = 700 mm), kx and ky are approximately 0.033764
+and 0.032740 degrees per pixel, respectively. Aj is expressed in
+degrees.
+The Mean Saccade Amplitude (MSA) is:
+MSA = 1 M M∑ j=1 Aj (5)
+where M is the total number of saccade events.
+/two.tnum./five.tnum./three.tnum Blink features
+Blink Rate (BR) was deﬁned as the blink frequency per unit
+time:
+BR = K Ttotal × 60 (blinks/minute) (6)
+where K is the total number of blink events and Ttotal is the total
+recording time (seconds).
+The distribution of Inter-Blink Interval (IBI) typically follows a
+Gamma distribution:
+f (t; α, β) = βα
+Ŵ(α) tα−1e−βt (7)
+where α is the shape parameter, β is the rate parameter, Ŵ(α) is the
+Gamma function, and t is the inter-blink interval.
+/two.tnum./five.tnum./four.tnum Pupil features
+When both eyes were valid, binocular pupil diameter was
+computed as their arithmetic mean:
+P(t) = PL(t) + PR(t) 2 (8)
+where PL(t) and PR(t) are the left- and right-eye pupil diameters in
+pixels. If only one eye was valid at a sample, the available eye was
+retained; if neither was valid, the sample remained missing until
+interpolation.
+The Mean Pupil Diameter (MPD) is:
+MPD = 1 L L∑ t=1 P(t) (9)
+where L is the number of valid sampling points.
+The Pupil Change Rate (PCR) is computed via ﬁrst-order
+diﬀerencing:
+PCR(t) = P(t + 1) − P(t) /Delta1t (10)
+where /Delta1t is the sampling interval.
+The power spectral density analysis of pupil diameter can reveal
+its frequency-domain characteristics:
+SP(f ) = |FFT[P(t)]|2 fs (11)
+where FFT denotes the Fast Fourier Transform and fs is the
+sampling frequency.
+Frontiers in Human Neuroscience /zero.tnum/six.tnum frontiersin.org
+===== PAGE 7 =====
+Li et al. /one.tnum/zero.tnum./three.tnum/three.tnum/eight.tnum/nine.tnum/fnhum./two.tnum/zero.tnum/two.tnum/six.tnum./one.tnum/eight.tnum/six.tnum/five.tnum/zero.tnum/seven.tnum/six.tnum
+/two.tnum./five.tnum./five.tnum Gaze dispersion
+Gaze Dispersion (GD) is based on the average distance between
+all pairs of ﬁxation points:
+GD = 1(N
+2
+)
+∑
+i<j
+dij (12)
+where
+(N
+2
+)
+is the binomial coeﬃcient and dij is the Euclidean
+distance between the i-th and j-th ﬁxation points.
+The ﬁxation range can be quantiﬁed by computing the convex
+hull area of the ﬁxation point set:
+Shull = 1 2
+⏐⏐⏐⏐⏐ n∑ i=1 (xiyi+1 − xi+1yi) ⏐⏐⏐⏐⏐ (13)
+where (xi, yi) are the convex hull vertex coordinates arranged in
+counterclockwise order.
+/two.tnum./six.tnum EEG spectral parameterization
+The SPRiNT (Spectral Parameterization Resolved in Time)
+algorithm (Wilson et al., 2022) decomposes the power spectral
+density of EEG signals into periodic and aperiodic components.
+Building on the specparam framework (Donoghue et al., 2020),
+SPRiNT performs short-time Fourier transforms (STFT) over
+sliding time windows, averages consecutive windows to produce
+smoothed power spectral density estimates at each time bin, and
+then parameterizes each spectrum. The mathematical model is:
+S(f ) = L(f ) +
+K∑
+k=1
+Gk(f ) + ǫ(f ) (14)
+where L(f ) is the aperiodic component (1/f noise), Gk(f ) is the k-
+th Gaussian peak (oscillatory component), and ǫ(f ) is the residual
+term.
+In logarithmic coordinates, the aperiodic component exhibits a
+linear relationship:
+log10 L(f ) = b − χ · log10(f ) (15)
+Through iterative ﬁtting (Donoghue et al., 2020):
+b = Oﬀset, χ = Exponent (16)
+Each oscillatory peak is modeled by a Gaussian function:
+Gk(f ) = ak · exp
+(
+− (f − ck)2
+2σ 2 k
+)
+(17)
+where ak denotes the amplitude parameter of the k-th peak, ck
+denotes the center frequency (Hz), and σk denotes the standard
+deviation parameter.
+The power of a peak is computed as:
+PWk = ak · σk ·
+√
+2π (18)
+TABLE /four.tnum Physiological signiﬁcance of spectral parameters.
+Parameter Mathematical
+deﬁnition
+Physiological
+signiﬁcance
+Spectral
+Exponent (χ)
+Negative log–log slope Neuronal synchrony
+Aperiodic
+Oﬀset (b)
+log10L(1) Overall neural activity
+Center
+Frequency (CF)
+Oscillatory peak frequency Neural oscillation
+frequency
+Power (PW) Oscillatory component
+energy
+Neural oscillation
+strength
+Bandwidth (BW) Frequency distribution
+width
+Oscillatory stability
+The bandwidth is deﬁned as the full width at half maximum
+(FWHM):
+BWk = 2σk
+√
+2 ln 2 (19)
+To eﬀectively remove outlier interference, a modiﬁed Z-score
+method is employed for outlier detection:
+Zi = xi − median(X) 1.4826 · MAD(X) (20)
+where MAD(X) = median(|xi−median(X)|) is the median absolute
+deviation. When |Zi| > 3.5, the data point xi is ﬂagged as an outlier
+and excluded from subsequent analysis. This criterion was applied
+independently to each spectral parameter (Oﬀset, Exponent, center
+frequency, power, bandwidth) within each subject, channel, and
+experimental condition. The physiological signiﬁcance and clinical
+relevance of the extracted spectral parameters are summarized in
+Table 4.
+The coupling analyses used the aperiodic Oﬀset and Exponent
+estimated by SPRiNT.
+/two.tnum./seven.tnum Cross-modal coupling metrics
+Pupil diameter is a low-frequency, non-stationary signal,
+whereas Oﬀset and Exponent are slowly varying state variables
+estimated from EEG spectra. We therefore quantiﬁed statistical
+dependence between temporally aligned pupil and aperiodic
+EEG series.
+Each coupling metric was ﬁrst computed for each retained
+scalp channel. Channel-level metric values were then averaged
+within six groups labeled prefrontal, frontal, central, parietal,
+temporal, and occipital, yielding one summary per participant,
+condition, EEG parameter, and metric. The topographic meaning
+of these labels follows a conventional sensor-space interpretation
+of the international 10–10 nomenclature (Acharya et al., 2016), in
+which the electrode preﬁx denotes approximate anterior–posterior
+scalp position: prefrontal (Fp/AF), frontal (F/FC), central (C),
+parietal (CP/P), temporal (FT/T/TP), and occipital (PO/O). These
+groups summarize associations in scalp sensor space.
+Frontiers in Human Neuroscience /zero.tnum/seven.tnum frontiersin.org
+===== PAGE 8 =====
+Li et al. /one.tnum/zero.tnum./three.tnum/three.tnum/eight.tnum/nine.tnum/fnhum./two.tnum/zero.tnum/two.tnum/six.tnum./one.tnum/eight.tnum/six.tnum/five.tnum/zero.tnum/seven.tnum/six.tnum
+This study evaluates the dynamic dependence relationships
+between pupil diameter parameters and the Oﬀset and Exponent
+of EEG signals through the following multidimensional
+statistical metrics:
+/two.tnum./seven.tnum./one.tnum Mutual information (MI)
+Mutual information measures statistical dependence, including
+both linear and nonlinear relationships. Pearson correlation
+measures linear association, whereas Spearman correlation
+measures monotonic association. MI is interpreted here as a
+general measure of statistical dependence. For continuous pupil
+and aperiodic-parameter variables, MI is deﬁned as:
+I(X; Y) =
+∫ ∫
+p(x, y) log p(x, y) p(x) p(y) dx dy (21)
+where X denotes pupil diameter and Y denotes an aperiodic
+EEG parameter, p(x, y) is their joint density, and p(x)
+and p(y) are the marginal densities. Larger MI indicates
+greater statistical dependence. MI was estimated from paired
+observations; the supplementary estimator is speciﬁed in the
+Supplementary methods.
+MI was computed from paired pupil and aperiodic-parameter
+observations for each channel before aggregation within scalp
+groups. Estimator settings and additional robustness analyses are
+described in the Supplementary methods.
+/two.tnum./seven.tnum./two.tnum Pearson correlation coeﬃcient
+The Pearson correlation coeﬃcient measures the strength
+and direction of the linear relationship between two continuous
+variables (Cohen, 1988). Its range is [−1, +1], where +1 indicates
+perfect positive linear correlation, −1 indicates perfect negative
+linear correlation, and 0 indicates no linear correlation:
+r =
+∑n
+i=1(xi − ¯x)(yi − ¯y)√∑n
+i=1(xi − ¯x)2 · ∑n i=1(yi − ¯y)2 (22)
+/two.tnum./seven.tnum./three.tnum Spearman rank correlation coeﬃcient
+The Spearman rank correlation coeﬃcient is a nonparametric
+metric that assesses the strength and direction of the monotonic
+relationship between two variables. It does not require data to
+follow a normal distribution, nor does it require the relationship
+to be linear. For observations without tied ranks:
+ρs = 1 − 6 ∑n i=1 d2 i n(n2 − 1) (23)
+where ρs denotes the Spearman rank correlation coeﬃcient, and di
+is the diﬀerence between the ranks of variable X and variable Y at
+the i-th data point.
+/two.tnum./seven.tnum./four.tnum Zero-lag cross-correlation coeﬃcient
+Cross-correlation was evaluated at zero lag after temporal
+alignment (Temereanca et al., 2008). It summarizes the
+instantaneous linear similarity of the two signals.
+/two.tnum./eight.tnum Statistical analysis
+Eye-movement features are presented as condition-speciﬁc
+distributions. Regional aperiodic Oﬀset and Exponent values are
+summarized by medians and interquartile ranges. Condition-level
+inference for EEG–pupil coupling follows the participant-level
+comparisons described below.
+The selected temporal-covariation segment from the positive
+video (Video 3, 22–41 s; 200 aligned samples) was summarized
+by Pearson and Spearman coeﬃcients. The corresponding
+conventional two-sided correlation p-values are reported in
+Supplementary Table S2.
+For coupling metrics, Friedman tests assessed omnibus
+condition eﬀects among the 23 participants with all three
+videos. FDR correction was applied jointly to the 48 omnibus
+tests (six groups × two aperiodic parameters × four coupling
+metrics). Two-sided Wilcoxon signed-rank post-hoc tests used
+the available pairs for each contrast (N = 28, 30, and 24
+for negative–neutral, negative–positive, and neutral–positive
+conditions, respectively), with Benjamini–Hochberg FDR
+correction (Benjamini and Hochberg, 1995) applied jointly to
+the 144 pairwise tests. Friedman eﬀect size was reported as
+Kendall’s W; Wilcoxon eﬀect size was the standardized magnitude
+r = |Z|/
+√
+N, not a rank-biserial correlation. All adjusted tests
+used α = 0.05. Participants were the independent units in these
+comparisons; channels and time samples were not counted as
+additional participants. The omnibus and pairwise analyses used
+diﬀerent complete-data subsets. These tests compare emotional
+viewing conditions within each scalp group.
+/three.tnum Results
+Results are reported separately for the retained single-modality
+feature analyses and the inferential cross-modal coupling analyses.
+Adjusted p-values and eﬀect sizes for the coupling comparisons
+follow the repeated-measures framework deﬁned in Section 2.8.
+/three.tnum./one.tnum Single-modality feature analysis
+We ﬁrst report the eye-tracking feature outcome and the
+extracted aperiodic EEG summaries.
+/three.tnum./one.tnum./one.tnum Eye-movement feature distributions
+Figure 2 presents the distributions of ﬁxation duration, blink
+rate, pupil diameter and gaze range across the three conditions.
+The negative-condition pupil-diameter distribution was shifted
+Frontiers in Human Neuroscience /zero.tnum/eight.tnum frontiersin.org
+===== PAGE 9 =====
+Li et al. /one.tnum/zero.tnum./three.tnum/three.tnum/eight.tnum/nine.tnum/fnhum./two.tnum/zero.tnum/two.tnum/six.tnum./one.tnum/eight.tnum/six.tnum/five.tnum/zero.tnum/seven.tnum/six.tnum
+FIGURE /two.tnum
+Eye-movement feature distributions across the three video conditions. Panels show average ﬁxation duration, blink rate, average pupil diameter in
+native export units, and gaze range.
+FIGURE /three.tnum
+SPRiNT algorithm extraction pipeline. (A) Power spectrum ﬁtting showing separation of periodic peaks from aperiodic background. (B) Topographic
+distribution of aperiodic parameters (Exponent and Oﬀset).
+upward relative to the neutral and positive conditions in the
+analyzed sample.
+/three.tnum./one.tnum./two.tnum Aperiodic EEG parameter extraction and
+topography
+SPRiNT decomposed the preprocessed EEG spectra into
+periodic peaks and an aperiodic component. The present analyses
+used the aperiodic Oﬀset and Exponent estimates for each
+participant, channel, and time bin.
+Figure 3 illustrates a representative spectral ﬁt and the
+resulting scalp distributions. The maps show sensor-space
+topographies. Table 5 reports the corresponding regional medians
+and interquartile ranges.
+/three.tnum./one.tnum./three.tnum Temporal covariation of pupil and EEG
+aperiodic parameters
+Figure 4 displays normalized pupil diameter and EEG
+Oﬀset/Exponent during the selected positive-video interval
+(Video 3, 22–41 s; 200 aligned samples). Pupil diameter and
+Oﬀset showed positive coﬂuctuation (Pearson r = 0.862;
+Spearman ρ = 0.848). The corresponding coeﬃcients were
+r = 0.554 and ρ = 0.628 for pupil diameter and Exponent,
+and r = 0.849 and ρ = 0.808 for Oﬀset and Exponent. These
+Frontiers in Human Neuroscience /zero.tnum/nine.tnum frontiersin.org
+===== PAGE 10 =====
+Li et al. /one.tnum/zero.tnum./three.tnum/three.tnum/eight.tnum/nine.tnum/fnhum./two.tnum/zero.tnum/two.tnum/six.tnum./one.tnum/eight.tnum/six.tnum/five.tnum/zero.tnum/seven.tnum/six.tnum
+TABLE /five.tnum Regional aperiodic parameter values by video condition, reported as median [Q/one.tnum, Q/three.tnum].
+Scalp group Parameter Video /one.tnum Video /two.tnum Video /three.tnum
+Prefrontal Oﬀset 0.869 [0.681, 1.162] 0.958 [0.540, 1.240] 0.783 [0.616, 1.053]
+Exponent 1.251 [1.101, 1.386] 1.234 [1.118, 1.398] 1.244 [1.006, 1.354]
+Frontal Oﬀset 1.005 [0.647, 1.243] 1.023 [0.726, 1.312] 0.938 [0.702, 1.176]
+Exponent 1.246 [1.069, 1.336] 1.288 [1.162, 1.416] 1.222 [1.077, 1.360]
+Central Oﬀset 0.865 [0.645, 1.125] 1.062 [0.683, 1.195] 0.811 [0.597, 1.156]
+Exponent 1.219 [1.054, 1.386] 1.275 [1.152, 1.411] 1.219 [0.994, 1.365]
+Parietal Oﬀset 0.903 [0.577, 1.104] 1.000 [0.672, 1.124] 0.753 [0.459, 1.089]
+Exponent 1.186 [1.052, 1.296] 1.221 [1.070, 1.374] 1.175 [0.955, 1.278]
+Temporal Oﬀset 0.913 [0.619, 1.229] 1.002 [0.724, 1.203] 0.824 [0.648, 1.155]
+Exponent 1.204 [1.059, 1.361] 1.252 [1.115, 1.333] 1.192 [0.989, 1.364]
+Occipital Oﬀset 1.046 [0.754, 1.296] 1.052 [0.813, 1.358] 0.926 [0.597, 1.201]
+Exponent 1.207 [1.098, 1.337] 1.281 [1.170, 1.379] 1.232 [0.973, 1.381]
+Condition-speciﬁc regional sample sizes ranged from 40 to 42. Region labels refer to labeled scalp sensor groups.
+FIGURE /four.tnum
+Temporal covariation of pupil diameter and EEG aperiodic
+parameters during the selected positive-video interval (Video /three.tnum,
+/two.tnum/two.tnum–/four.tnum/one.tnum s; /two.tnum/zero.tnum/zero.tnum aligned samples). Values are normalized for
+visualization. The correlations summarize this descriptive example;
+their statistical interpretation is discussed in Section /four.tnum.
+coeﬃcients describe temporal covariation in the illustrated
+segment. Supplementary Table S2 reports the coeﬃcients and
+nominal p-values, with their interpretation discussed in Section 4.
+/three.tnum./one.tnum./four.tnum Emotion-related diﬀerences in aperiodic
+parameters
+Table 5 reports the regional medians and interquartile ranges
+of Oﬀset and Exponent for the negative, neutral, and positive
+videos. Oﬀset medians were highest in the neutral condition and
+lowest in the positive condition in all six scalp groups. Across
+groups, Oﬀset medians ranged from 0.865 to 1.046 in the negative
+condition, from 0.958 to 1.062 in the neutral condition, and from
+0.753 to 0.938 in the positive condition. Exponent medians were
+also highest in the neutral condition in ﬁve groups; the prefrontal
+group instead had its highest median in the negative condition
+(1.251, compared with 1.234 for neutral and 1.244 for positive). The
+condition distributions overlapped in their interquartile ranges.
+These descriptive summaries show that the condition ordering was
+more consistent for Oﬀset than for Exponent.
+/three.tnum./one.tnum./five.tnum Scalp-group distribution of aperiodic
+parameters
+Figure 5 displays comparisons of aperiodic Exponent and
+Oﬀset within labeled scalp groups. The descriptive values in Table 5
+further characterize the spatial distribution of these parameters. For
+Oﬀset, the occipital group had the highest median in the negative
+condition (1.046), the central group in the neutral condition
+(1.062), and the frontal group in the positive condition (0.938).
+The lowest Oﬀset medians occurred in the central group for the
+negative condition (0.865), the prefrontal group for the neutral
+condition (0.958), and the parietal group for the positive condition
+(0.753). For Exponent, the prefrontal group had the highest median
+in the negative and positive conditions (1.251 and 1.244), whereas
+the frontal group had the highest median in the neutral condition
+(1.288). The parietal group had the lowest Exponent median
+in all three conditions. These rankings describe the observed
+sensor-space distributions; the comparisons displayed in Figure 5
+concern conditions within a group. Oﬀset and Exponent themselves
+are distinct from the pupil–EEG coupling metrics analyzed in
+Section 3.2.
+/three.tnum./two.tnum Cross-modal coupling analysis
+We next tested condition eﬀects on the dependence between
+pupil diameter and EEG Oﬀset/Exponent.
+/three.tnum./two.tnum./one.tnum Condition eﬀects on coupling strength
+Friedman tests showed condition eﬀects for Oﬀset–pupil and
+Exponent–pupil MI in every scalp group (Friedman χ 2(2) =
+35.04–38.17, N = 23; Kendall’s W = 0.762–0.830; all pFDR <
+Frontiers in Human Neuroscience /one.tnum/zero.tnum frontiersin.org
+===== PAGE 11 =====
+Li et al. /one.tnum/zero.tnum./three.tnum/three.tnum/eight.tnum/nine.tnum/fnhum./two.tnum/zero.tnum/two.tnum/six.tnum./one.tnum/eight.tnum/six.tnum/five.tnum/zero.tnum/seven.tnum/six.tnum
+FIGURE /five.tnum
+Aperiodic Exponent Panel (A) and Oﬀset Panel (B) by video condition within labeled scalp groups. Video /one.tnum denotes the negative condition, Video /two.tnum
+neutral, and Video /three.tnum positive. The displayed comparisons concern video conditions within each labeled scalp group. Signiﬁcance markers:
+*pFDR < /zero.tnum./zero.tnum/five.tnum, **pFDR < /zero.tnum./zero.tnum/one.tnum, ***pFDR < /zero.tnum./zero.tnum/zero.tnum/one.tnum. Quantitative descriptive values are given in Table /five.tnum.
+TABLE /six.tnum Regional mutual information by video condition, reported as mean ± SD.
+Scalp group MI pair Video /one.tnum Video /two.tnum Video /three.tnum
+Prefrontal Oﬀset–pupil 0.469 ± 0.061 0.184 ± 0.034 0.182 ± 0.045
+Exponent–pupil 0.467 ± 0.063 0.180 ± 0.028 0.182 ± 0.048
+Frontal Oﬀset–pupil 0.475 ± 0.063 0.181 ± 0.036 0.182 ± 0.045
+Exponent–pupil 0.465 ± 0.064 0.180 ± 0.029 0.184 ± 0.048
+Central Oﬀset–pupil 0.466 ± 0.064 0.179 ± 0.033 0.180 ± 0.038
+Exponent–pupil 0.463 ± 0.064 0.179 ± 0.025 0.181 ± 0.040
+Parietal Oﬀset–pupil 0.470 ± 0.061 0.178 ± 0.032 0.183 ± 0.044
+Exponent–pupil 0.469 ± 0.070 0.180 ± 0.031 0.183 ± 0.045
+Temporal Oﬀset–pupil 0.468 ± 0.061 0.183 ± 0.030 0.184 ± 0.045
+Exponent–pupil 0.466 ± 0.065 0.182 ± 0.032 0.182 ± 0.043
+Occipital Oﬀset–pupil 0.467 ± 0.070 0.180 ± 0.031 0.181 ± 0.045
+Exponent–pupil 0.466 ± 0.067 0.181 ± 0.030 0.180 ± 0.041
+Condition-speciﬁc sample sizes were 38, 30, and 32 for Videos 1–3. Inferential paired sample sizes and corrected comparisons are reported in the text.
+1 × 10−7). Post-hoc Wilcoxon tests showed greater MI for Video 1
+than for Video 2 (W = 0–1, N = 28, standardized r = 0.869–0.874,
+pFDR = 7.15 × 10−8–8.94 × 10−8) and Video 3 (W = 0, N = 30,
+r = 0.873, pFDR = 2.24 × 10−8). Video 2 and Video 3 did not diﬀer
+for either MI metric in any group (N = 24, pFDR = 0.210–0.389).
+The corresponding means are reported in Table 6.
+Correlation-based metrics yielded a less consistent corrected
+pattern. Oﬀset–pupil Spearman correlation diﬀered between
+Videos 2 and 3 in the prefrontal (pFDR = 0.0145, r = 0.595),
+central (pFDR = 0.0266, r = 0.560), and parietal (pFDR =
+0.0383, r = 0.537) scalp groups. Omnibus eﬀects also survived
+for central Oﬀset–pupil Pearson correlation and zero-lag cross-
+correlation (both Kendall’s W = 0.251, pFDR = 0.0106) and
+parietal Oﬀset–pupil Spearman correlation (W = 0.189, pFDR =
+0.0414), although no central Pearson post-hoc contrast survived
+FDR. Thus, corrected correlation-based eﬀects were present but
+Frontiers in Human Neuroscience /one.tnum/one.tnum frontiersin.org
+===== PAGE 12 =====
+Li et al. /one.tnum/zero.tnum./three.tnum/three.tnum/eight.tnum/nine.tnum/fnhum./two.tnum/zero.tnum/two.tnum/six.tnum./one.tnum/eight.tnum/six.tnum/five.tnum/zero.tnum/seven.tnum/six.tnum
+FIGURE /six.tnum
+Descriptive scalp maps of Oﬀset/Exponent–pupil coupling (Pearson correlation, Spearman correlation, cross-correlation, and mutual information)
+under the three video conditions.
+sparse, whereas the MI condition eﬀect was large and consistent
+across all groups and both aperiodic parameters.
+/three.tnum./two.tnum./two.tnum Regional distribution of coupling patterns
+Figure 6 retains the scalp maps of MI and Spearman coupling.
+These maps visualize the sensor-space distribution of coupling.
+Figure 7 shows the scalp-group MI distributions and pairwise
+comparisons. Corrected condition-comparison statistics are
+reported in Section 3.2.1; Table 6 reports descriptive means and
+standard deviations.
+The original MI diﬀerences were observed across the six labeled
+scalp groups. The corrected correlation-based results are reported
+in Supplementary Table S1.
+/four.tnum Discussion
+This study examined the dependence between pupil diameter
+and aperiodic EEG activity during negative, neutral and positive
+naturalistic videos in children and adolescents. In the original
+analysis, both Oﬀset–pupil and Exponent–pupil MI were greater
+during the negative video than during the neutral or positive videos
+across the six labeled scalp groups, whereas no neutral–positive MI
+diﬀerence was detected. These ﬁndings extend the description of
+emotional viewing beyond separate EEG or eye-movement features
+by quantifying how the two signals vary together within the same
+participant. The pattern identiﬁes cross-modal dependence as a
+complementary dimension of the physiological response to these
+viewing conditions.
+MI and correlation coeﬃcients provide complementary
+descriptions of cross-modal dependence. Pearson correlation
+summarizes linear covariation, Spearman correlation summarizes
+monotonic association, and MI can capture dependencies
+that need not be linear or monotonic (Kraskov et al., 2004;
+Ibáñez-Molina et al., 2020). MI characterizes the strength of
+dependence, while signed correlations additionally describe
+the direction of covariation. Their diﬀering patterns across
+conditions thus oﬀer complementary perspectives on
+EEG–pupil associations. Supplementary estimator settings,
+equal-length analyses and surrogate-referenced results are
+presented in the Supplementary methods and Results and
+Supplementary Tables S3–S5, S7. Figure 4 illustrates temporal
+covariation within a selected segment. Given the limited time
+points available for time-shift surrogate analysis (Yuan and Shou,
+2024) in this short segment at the 1-s resolution of the spectral
+estimates, Supplementary Table S2 reports the correlation
+coeﬃcients and conventional p-values without temporal-
+autocorrelation correction. These values are interpreted
+descriptively, with condition-level inference based on the
+participant-level comparisons in Section 2.8.
+The physiological interpretation of this dependence draws
+on complementary properties of the two recordings. Spectral
+parameterization separates broadband aperiodic activity from
+oscillatory peaks: Oﬀset describes the background spectral
+level, while Exponent describes its frequency-dependent decay
+(Donoghue et al., 2020; Gil Avila et al., 2025). Pupil diameter
+reﬂects a peripheral response associated with arousal and cognitive
+Frontiers in Human Neuroscience /one.tnum/two.tnum frontiersin.org
+===== PAGE 13 =====
+Li et al. /one.tnum/zero.tnum./three.tnum/three.tnum/eight.tnum/nine.tnum/fnhum./two.tnum/zero.tnum/two.tnum/six.tnum./one.tnum/eight.tnum/six.tnum/five.tnum/zero.tnum/seven.tnum/six.tnum
+FIGURE /seven.tnum
+Mutual-information distributions for pupil–aperiodic EEG coupling (continued on the next page). Condition-comparison statistics are in
+Section /three.tnum./two.tnum./one.tnum; descriptive means and SDs are in Table /six.tnum. Each subplot corresponds to a labeled scalp sensor group (frontal, central, parietal, occipital,
+temporal, prefrontal); points show MI values by condition. Friedman tests were signiﬁcant for both Oﬀset–pupil and Exponent–pupil MI in all six
+groups (Kendall’s W = /zero.tnum./seven.tnum/six.tnum/two.tnum–/zero.tnum./eight.tnum/three.tnum/zero.tnum, all pFDR < /one.tnum/zero.tnum−/seven.tnum). Wilcoxon tests showed Video /one.tnum greater than Videos /two.tnum and /three.tnum (standardized r = /zero.tnum./eight.tnum/six.tnum/nine.tnum–/zero.tnum./eight.tnum/seven.tnum/four.tnum, all
+pFDR < /one.tnum/zero.tnum−/seven.tnum), with no Video /two.tnum–Video /three.tnum diﬀerence. Signiﬁcance markers: * pFDR < /zero.tnum./zero.tnum/five.tnum, ** pFDR < /zero.tnum./zero.tnum/one.tnum, *** pFDR < /zero.tnum./zero.tnum/zero.tnum/one.tnum. Panel (A) Exponent–pupil MI;
+Panel (B) Oﬀset–pupil MI.
+Frontiers in Human Neuroscience /one.tnum/three.tnum frontiersin.org
+===== PAGE 14 =====
+Li et al. /one.tnum/zero.tnum./three.tnum/three.tnum/eight.tnum/nine.tnum/fnhum./two.tnum/zero.tnum/two.tnum/six.tnum./one.tnum/eight.tnum/six.tnum/five.tnum/zero.tnum/seven.tnum/six.tnum
+processing, including emotional arousal and attentional orienting
+(Bradley et al., 2008; Partala and Surakka, 2003; Mathôt, 2018;
+Wang and Jia, 2025). Their joint analysis therefore relates changes
+in cortical spectral organization to concurrent peripheral state
+changes. Reports linking pupil-associated arousal to intracranial
+aperiodic activity provide a relevant physiological context
+(Mocchi et al., 2024). LC–NE and other ascending modulatory
+systems oﬀer a possible account of coordinated changes in
+these signals (Joshi et al., 2016; Pfeﬀer et al., 2018), providing a
+mechanistic hypothesis for the observed associations.
+The developmental sample is also relevant to the choice of
+EEG representation. Age-related changes in aperiodic activity
+can aﬀect the interpretation of conventional band-limited
+power, and developmental work has emphasized the value of
+separating periodic and aperiodic contributions (Voytek et al.,
+2015; Ostlund et al., 2022; Donoghue et al., 2020). Applying this
+distinction to synchronized EEG and eye tracking provides a basis
+for studying physiological coordination in children and adolescents
+during continuous viewing. The present condition comparisons
+provide a basis for future longitudinal analyses of how EEG–pupil
+dependence changes with maturation.
+The scalp-group summaries describe the spatial distribution
+of condition eﬀects. Channel-level coupling was averaged within
+each group to yield one value per participant and condition.
+The original MI pattern extended across all six labeled groups.
+These sensor-space summaries guide future spatial hypotheses;
+evaluating diﬀerences between groups requires direct between-
+group comparisons.
+Naturalistic videos combine emotional content with
+continuous sensory and attentional demands (Stein and Stanford,
+2008; Lakatos et al., 2008). The classiﬁcation scores and visual-
+feature summaries characterize the negative, neutral and positive
+stimuli. With one clip per category, a ﬁxed presentation sequence,
+and diﬀerences in duration and audiovisual properties, the ﬁndings
+describe associations with these viewing conditions. Inference
+applies to participants with usable data in the conditions required
+by each test. Matched clips, counterbalanced presentation and
+independent samples oﬀer a path to evaluating valence eﬀects
+and generalizability.
+Together, the analysis provides a framework for studying
+the coordination of central and peripheral physiological activity
+during continuous emotional viewing. Aperiodic EEG features
+describe the evolving cortical spectral background, while pupil
+measurements add information about concurrent peripheral
+responses. Quantifying their dependence complements approaches
+that use each modality separately or combine features solely for
+classiﬁcation. This framework can guide future studies relating
+cross-modal dynamics to stimulus events and individual diﬀerences
+in emotional engagement.
+/five.tnum Conclusion
+Analysis of synchronized scalp EEG and eye-tracking
+data from children and adolescents identiﬁed condition-
+dependent associations between pupil diameter and aperiodic
+EEG parameters. The original analysis showed higher MI during
+the negative emotional video than during the neutral or positive
+videos. These ﬁndings characterize EEG–pupil associations
+during the three viewing conditions. Combining aperiodic EEG
+dynamics with pupil measurements provides a complementary
+perspective on physiological coordination during naturalistic
+emotional viewing.
+Data availability statement
+The original contributions presented in the study are included
+in the article/Supplementary material, further inquiries can be
+directed to the corresponding authors.
+Ethics statement
+The data used in this study were obtained from the publicly
+available MIPDB dataset (Langer et al., 2017). The original data
+collection was approved by the Chesapeake Institutional Review
+Board. As reported in the original dataset publication, written
+informed consent was obtained from participants or their legal
+guardians, and written assent was obtained from participants older
+than 6 and younger than 18 years. The current secondary analysis
+was conducted in accordance with the ethical principles of the
+Declaration of Helsinki.
+Author contributions
+ML: Conceptualization, Data curation, Formal analysis,
+Methodology, Project administration, Supervision, Writing –
+original draft, Writing – review & editing. GT: Data curation,
+Formal analysis, Visualization, Writing – original draft. XT: Formal
+analysis, Visualization, Writing – review & editing. HL: Writing –
+review & editing. YW: Writing – review & editing, Investigation,
+Methodology. LA: Writing – review & editing. JY: Writing – review
+& editing. GJ: Project administration, Writing – review & editing,
+Supervision.
+Funding
+The author(s) declared that ﬁnancial support was received
+for this work and/or its publication. ML was supported by
+the National Natural Science Foundation of China (Grant No.
+62602167), Zhejiang Provincial Higher Education Institutions’
+Basic Operations Project (GK239909299001-025), and Hangzhou
+Dianzi University Seed Fund Project (KYS055623037). GJ was
+supported by the Zhejiang Key Research and Development
+Program under Grant No. 2026C01028 and No. 2023C03194.
+Acknowledgments
+The authors thank the Child Mind Institute for making the
+MIPDB dataset publicly available.
+Frontiers in Human Neuroscience /one.tnum/four.tnum frontiersin.org
+===== PAGE 15 =====
+Li et al. /one.tnum/zero.tnum./three.tnum/three.tnum/eight.tnum/nine.tnum/fnhum./two.tnum/zero.tnum/two.tnum/six.tnum./one.tnum/eight.tnum/six.tnum/five.tnum/zero.tnum/seven.tnum/six.tnum
+Conﬂict of interest
+The author(s) declared that this work was conducted in the
+absence of any commercial or ﬁnancial relationships that could be
+construed as a potential conﬂict of interest.
+The handling editor DL declared a shared aﬃliation with the
+author(s) YW at the time of review.
+Generative AI statement
+The author(s) declared that Generative AI was not used in the
+creation of this manuscript.
+Any alternative text (alt text) provided alongside ﬁgures in
+this article has been generated by Frontiers with the support of
+artiﬁcial intelligence and reasonable eﬀorts have been made to
+ensure accuracy, including review by the authors wherever possible.
+If you identify any issues, please contact us.
+Publisher’s note
+All claims expressed in this article are solely those
+of the authors and do not necessarily represent those of
+their aﬃliated organizations, or those of the publisher,
+the editors and the reviewers. Any product that may
+be evaluated in this article, or claim that may be made
+by its manufacturer, is not guaranteed or endorsed by
+the publisher.
+Supplementary material
+The Supplementary Material for this article can be found
+online at: https://www.frontiersin.org/articles/10.3389/fnhum.
+2026.1865076/full#supplementary-material
+References
+Acharya, J. N., Hani, A., Cheek, J., Thirumala, P., and Tsuchida, T. N.
+(2016). American clinical neurophysiology society guideline 2: guidelines for
+standard electrode position nomenclature. J. Clin. Neurophysiol. 33, 308–311.
+doi: 10.1097/WNP.0000000000000316
+Al-Nafjan, A., Hosny, M., Al-Ohali, Y., and Al-Wabil, A. (2017). Review and
+classiﬁcation of emotion recognition based on EEG brain-computer interface system
+research: a systematic review. Appl. Sci. 7:1239. doi: 10.3390/app7121239
+Ansarinasab, S., Ghassemi, F., Tabanfar, Z., and Jafari, S. (2023b). Investigation of phase
+synchronization in functional brain networks of children with ADHD using nonlinear
+recurrence measure. J. Theor. Biol. 560:111381. doi: 10.1016/j.jtbi.2022.111381
+Ansarinasab, S., Parastesh, F., Ghassemi, F., Rajagopal, K., Jafari, S., and Ghosh, D.
+(2023a). Synchronization in functional brain networks of children suﬀering from
+ADHD based on Hindmarsh-Rose neuronal model. Comput. Biol. Med. 152:106461.
+doi: 10.1016/j.compbiomed.2022.106461
+Aston-Jones, G., and Cohen, J. D. (2005). An integrative theory of locus coeruleus-
+norepinephrine function: adaptive gain and optimal performance. Annu. Rev. Neurosci.
+28, 403–450. doi: 10.1146/annurev.neuro.28.061604.135709
+Beatty, J. (1982). Task-evoked pupillary responses, processing load, and the structure of
+processing resources. Psychol. Bull. 91, 276–292. doi: 10.1037/0033-2909.91.2.276
+Benjamini, Y., and Hochberg, Y. (1995). Controlling the false discovery rate: a practical
+and powerful approach to multiple testing. J. R. Stat. Soc. Ser. B Methodol. 57, 289–300.
+doi: 10.1111/j.2517-6161.1995.tb02031.x
+Borah, R. M., Pathak, A., and Banerjee, A. (2025). Inhibition of thalamic
+relay nuclei scales the aperiodic and alpha band oscillations associated with
+arousal during naturalistic stimulus viewing. Imag. Neurosci. 3:imag_a_00451.
+doi: 10.1162/imag_a_00451
+Bradley, M. M., Miccoli, L., Escrig, M. A., and Lang, P. J. (2008). The pupil as a
+measure of emotional arousal and autonomic activation. Psychophysiology 45, 602–607.
+doi: 10.1111/j.1469-8986.2008.00654.x
+Cohen, J. (1988). Statistical Power Analysis for the Behavioral Sciences, 2nd Edn.
+Hillsdale, NJ: Lawrence Erlbaum Associates.
+Dimigen, O., Sommer, W., Hohlfeld, A., Jacobs, A. M., and Kliegl, R. (2011).
+Coregistration of eye movements and EEG in natural reading: analyses and review.
+J. Exp. Psychol. Gen. 140, 552–572. doi: 10.1037/a0023885
+Donoghue, T., Haller, M., Peterson, E. J., Varma, P., Sebastian, P., Gao, R., et al. (2020).
+Parameterizing neural power spectra into periodic and aperiodic components. Nat.
+Neurosci. 23, 1655–1665. doi: 10.1038/s41593-020-00744-x
+Etkin, A., Egner, T., and Kalisch, R. (2011). Emotional processing in
+anterior cingulate and medial prefrontal cortex. Trends Cogn. Sci. 15, 85–93.
+doi: 10.1016/j.tics.2010.11.004
+Gao, R., Peterson, E. J., and Voytek, B. (2017). Inferring synaptic
+excitation/inhibition balance from ﬁeld potentials. NeuroImage 158, 70–78.
+doi: 10.1016/j.neuroimage.2017.06.078
+Gil Avila, C., May, E. S., Bott, F. S., Tiemann, L., Hohn, V., Heitmann, H., et al. (2025).
+Assessing the balance between excitation and inhibition in chronic pain through the
+aperiodic component of EEG. eLife 13:RP101727. doi: 10.7554/eLife.101727.3
+Hacker, C., Mocchi, M. M., Xiao, J., Metzger, B., Adkinson, J., Pascuzzi, B., et al.
+(2025). Aperiodic (1/f) neural activity robustly tracks symptom severity changes in
+treatment-resistant depression. Biol. Psych. Cogn. Neurosci. Neuroimag. 10, 186–194.
+doi: 10.1016/j.bpsc.2024.10.019
+He, B. J. (2014). Scale-free brain activity: past, present, and future. Trends Cogn. Sci. 18,
+480–487.doi: 10.1016/j.tics.2014.04.003
+Ibáñez-Molina, A. J., Soriano, M. F., and Iglesias-Parro, S. (2020). Mutual
+information of multiple rhythms for EEG signals. Front. Neurosci. 14:574796.
+doi: 10.3389/fnins.2020.574796
+Joshi, S., Li, Y., Kalwani, R. M., and Gold, J. I. (2016). Relationships between pupil
+diameter and neuronal activity in the locus coeruleus, colliculi, and cingulate cortex.
+Neuron 89, 221–234. doi: 10.1016/j.neuron.2015.11.028
+Kahneman, D., and Beatty, J. (1966). Pupil diameter and load on memory. Science 154,
+1583–1585. doi: 10.1126/science.154.3756.1583
+Keil, A., Müller, M. M., Gruber, T., Wienbruch, C., Stolarova, M., and Elbert, T.
+(2001). Eﬀects of emotional arousal in the cerebral hemispheres: a study of oscillatory
+brain activity and event-related potentials. Clin. Neurophysiol. 112, 2057–2068.
+doi: 10.1016/S1388-2457(01)00654-X
+Kraskov, A., Stögbauer, H., and Grassberger, P. (2004). Estimating mutual information.
+Phys. Rev. E 69:066138. doi: 10.1103/PhysRevE.69.066138
+Lakatos, P., Karmos, G., Mehta, A. D., Ulbert, I., and Schroeder, C. E. (2008).
+Entrainment of neuronal oscillations as a mechanism of attentional selection. Science
+320, 110–113. doi: 10.1126/science.1154735
+Langer, N., Ho, E. J., Alexander, L. M., Xu, H. Y., Jozanovic, R. K., Henin, S., et al.
+(2017). A resource for assessing information processing in the developing brain using
+EEG and eye tracking. Sci. Data 4:170040. doi: 10.1038/sdata.2017.40
+Lendner, J. D., Helfrich, R. F., Mander, B. A., Romundstad, L., Lin, J. J., Walker, M. P.,
+et al. (2020). An electrophysiological marker of arousal level in humans. eLife 9:e55092.
+doi: 10.7554/eLife.55092
+Lin, Z., Chen, M., and Ma, Y. (2010). The augmented lagrange multiplier method for
+exact recovery of corrupted low-rank matrices. arXiv [Preprint]. arXiv:1009.5055.
+Lu, Y., Zheng, W.-L., Li, B., and Lu, B.-L. (2015). “Combining eye movements and EEG
+to enhance emotion recognition,” in Proceedings of 24th International Joint Conference
+Artiﬁcial Intelligence (Amsterdam: IJCAI), 1170–1175. https://ijcai.org/proceedings/
+2015/169.
+Mathôt, S. (2018). Pupillometry: Psychology, physiology, and function. J. Cogn. 1:16.
+doi: 10.5334/joc.18
+Mocchi, M., Bartoli, E., Magnotti, J., de Gee, J. W., Metzger, B., Pascuzzi, B., et al. (2024).
+Aperiodic spectral slope tracks the eﬀects of brain state on saliency responses in the
+human auditory cortex. Sci. Rep. 14:30751. doi: 10.1038/s41598-024-80911-3
+Frontiers in Human Neuroscience /one.tnum/five.tnum frontiersin.org
+===== PAGE 16 =====
+Li et al. /one.tnum/zero.tnum./three.tnum/three.tnum/eight.tnum/nine.tnum/fnhum./two.tnum/zero.tnum/two.tnum/six.tnum./one.tnum/eight.tnum/six.tnum/five.tnum/zero.tnum/seven.tnum/six.tnum
+Montefusco-Siegmund, R., Schwalm, M., Rosales Jubal, E., Devia, C., Egaña,
+J. I., and Maldonado, P. E. (2022). Alpha EEG activity and pupil diameter
+coupling during inactive wakefulness in humans. eNeuro 9:ENEURO.0060-21.2022.
+doi: 10.1523/ENEURO.0060-21.2022
+Murphy, P. R., O’Connell, R. G., O’Sullivan, M., Robertson, I. H., and Balsters, J. H.
+(2014). Pupil diameter covaries with BOLD activity in human locus coeruleus. Hum.
+Brain Mapp. 35, 4140–4154. doi: 10.1002/hbm.22466
+Nie, D., Wang, X.-W., Shi, L.-C., and Lu, B.-L. (2011). “EEG-based emotion recognition
+during watching movies,” in Proceedings 5th International IEEE/EMBS Conferences
+Neural Engineering (New York, NY: IEEE), 667–670. doi: 10.1109/NER.2011.5910636
+Nikolaev, A. R., Pannasch, S., Ito, J., and Belopolsky, A. V. (2014). Eye movement-
+related brain activity during perceptual and cognitive processing. Front. Syst. Neurosci.
+8:62. doi: 10.3389/fnsys.2014.00062
+Nobukawa, S., Shirama, A., Takahashi, T., and Toda, S. (2024). Recent trends in
+multiple metrics and multimodal analysis for neural activity and pupillometry. Front.
+Neurol. 15:1489822. doi: 10.3389/fneur.2024.1489822
+Ochsner, K. N., and Gross, J. J. (2005). The cognitive control of emotion. Trends Cogn.
+Sci. 9, 242–249. doi: 10.1016/j.tics.2005.03.010
+Østergaard, F. G., Penninx, B. W. J. H., Das, N., et al. (2024). The aperiodic exponent
+of neural activity varies with vigilance state in mice and men. PLoS ONE 19:e0301406.
+doi: 10.1371/journal.pone.0301406
+Ostlund, B., Donoghue, T., Anaya, B., et al. (2022). Spectral parameterization
+for studying neurodevelopment: how and why. Dev. Cogn. Neurosci. 54:101073.
+doi: 10.1016/j.dcn.2022.101073
+Partala, T., and Surakka, V. (2003). Pupil size variation as an indication
+of aﬀective processing. Int. J. Hum.-Comput. Stud. 59, 185–198.
+doi: 10.1016/S1071-5819(03)00017-X
+Pfeﬀer, T., Avramiea, A.-E., Nolte, G., Engel, A. K., Linkenkaer-Hansen,
+K., and Donner, T. H. (2018). Catecholamines alter the intrinsic variability
+of cortical population activity and perception. PLoS Biol. 16:e2003453.
+doi: 10.1371/journal.pbio.2003453
+Plöchl, M., Ossandón, J. P., and König, P. (2012). Combining EEG and eye
+tracking: identiﬁcation, characterization, and correction of eye movement
+artifacts in electroencephalographic data. Front. Hum. Neurosci. 6:278.
+doi: 10.3389/fnhum.2012.00278
+Preston, M., Smith, S., and Voytek, B. (2026). Potential mechanisms and
+functional signiﬁcance of aperiodic neural activity. Nat. Hum. Behav. 10, 1431–1440.
+doi: 10.1038/s41562-026-02503-7
+Rajkai, C., Lakatos, P., Chen, C.-M., Pincze, Z., Karmos, G., and Schroeder, C. E. (2008).
+Transient cortical excitation at the onset of visual ﬁxation. Cereb. Cortex 18, 200–209.
+doi: 10.1093/cercor/bhm046
+Ray, R. D., and Zald, D. H. (2012). Anatomical insights into the interaction of
+emotion and cognition in the prefrontal cortex. Neurosci. Biobehav. Rev. 36, 479–501.
+doi: 10.1016/j.neubiorev.2011.08.005
+Salvucci, D. D., and Goldberg, J. H. (2000). “Identifying ﬁxations and saccades in
+eye-tracking protocols,” in Proceedings of 2000 Symposium Eye Tracking Research and
+Applications (New York, NY: ACM), 71–78. doi: 10.1145/355017.355028
+Soleymani, M., Pantic, M., and Pun, T. (2012). Multimodal emotion
+recognition in response to videos. IEEE Trans. Aﬀect. Comput. 3, 211–223.
+doi: 10.1109/T-AFFC.2011.37
+Stein, B. E., and Stanford, T. R. (2008). Multisensory integration: current issues
+from the perspective of the single neuron. Nat. Rev. Neurosci. 9, 255–266.
+doi: 10.1038/nrn2331
+Su, Y., Li, W., Bi, N., and Lv, Z. (2019). Adolescents environmental emotion
+perception by integrating EEG and eye movements. Front. Neurorobot. 13:46.
+doi: 10.3389/fnbot.2019.00046
+Tan, G., Xu, K., Liu, J., and Liu, H. (2022). A trend on autism spectrum disorder
+research: eye tracking-EEG correlative analytics. IEEE Trans. Cogn. Dev. Syst. 14,
+1232–1244. doi: 10.1109/TCDS.2021.3102646
+Temereanca, S., Brown, E. N., and Simons, D. J. (2008). Rapid changes in thalamic
+ﬁring synchrony during repetitive whisker stimulation. J. Neurosci. 28, 11153–11164.
+doi: 10.1523/JNEUROSCI.1586-08.2008
+Thayer, J. F., and Lane, R. D. (2009). Claude Bernard and the heart-brain connection:
+Further elaboration of a model of neurovisceral integration. Neurosci. Biobehav. Rev.
+33, 81–88. doi: 10.1016/j.neubiorev.2008.08.004
+Voytek, B., Kramer, M. A., Case, J., Lepage, K. Q., Tempesta, Z. R., Knight, R. T., et
+al. (2015). Age-related changes in 1/f neural electrophysiological noise. J. Neurosci. 35,
+13257–13265. doi: 10.1523/JNEUROSCI.2332-14.2015
+Wang, R., and Jia, J. (2025). Aperiodic pupil ﬂuctuations at rest predict orienting of
+visual attention. Psychophysiology 62:e14755. doi: 10.1111/psyp.14755
+Waschke, L., Donoghue, T., Fiedler, L., Smith, S., Garrett, D. D., Voytek, B., et al.
+(2021). Modality-speciﬁc tracking of attention and sensory statistics in the human
+electrophysiological spectral exponent. eLife 10:e70068. doi: 10.7554/eLife.70068
+Waschke, L., Tune, S., and Obleser, J. (2019). Local cortical desynchronization and
+pupil-linked arousal diﬀerentially shape brain states for optimal sensory performance.
+eLife 8:e51501. doi: 10.7554/eLife.51501
+Wilson, L. E., da Silva Castanheira, J., and Baillet, S. (2022). Time-resolved
+parameterization of aperiodic and periodic brain activity. eLife 11:e77348.
+doi: 10.7554/eLife.77348
+Wu, X., Zheng, W.-L., Li, Z., and Lu, B.-L. (2022). Investigating EEG-based functional
+connectivity patterns for multimodal emotion recognition. J. Neural Eng. 19:016012.
+doi: 10.1088/1741-2552/ac49a7
+Yuan, A. E., and Shou, W. (2024). A rigorous and versatile statistical test
+for correlations between stationary time series. PLoS Biol. 22:e3002758.
+doi: 10.1371/journal.pbio.3002758
+Zhang, J., Park, S., Cho, A., and Whang, M. (2022). Recognition of emotion by brain
+connectivity and eye movement. Sensors 22:6736. doi: 10.3390/s22186736
+Zhao, S., Jia, G., Yang, J., Ding, G., and Keutzer, K. (2021). Emotion
+recognition from multiple modalities: fundamentals and methodologies.
+IEEE Signal Process. Mag. 38, 59–73. doi: 10.1109/MSP.2021.31
+06895
+Zheng, W.-L., Liu, W., Lu, Y., Lu, B.-L., and Cichocki, A. (2019). EmotionMeter:
+a multimodal framework for recognizing human emotions. IEEE Trans. Cybern. 49,
+1110–1122. doi: 10.1109/TCYB.2018.2797176
+Frontiers in Human Neuroscience /one.tnum/six.tnum frontiersin.org

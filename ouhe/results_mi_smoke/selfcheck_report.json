@@ -1,0 +1,78 @@
+{
+  "out_dir": "f:\\eye_eeg\\ouhe\\results_mi_smoke",
+  "checks": [
+    {
+      "check": "subject with three native_equal arrays",
+      "pass": true,
+      "detail": "A00053375"
+    },
+    {
+      "check": "three conditions share one n_points",
+      "pass": true,
+      "detail": [
+        58,
+        58,
+        58
+      ]
+    },
+    {
+      "check": "center times are 1 s apart and start at index+1",
+      "pass": true,
+      "detail": {
+        "negative": 41.0,
+        "neutral": 0.0,
+        "positive": 77.0
+      }
+    },
+    {
+      "check": "x/y/t complete (finite, same length)",
+      "pass": true,
+      "detail": "119 channels"
+    },
+    {
+      "check": "one common channel set for the subject",
+      "pass": true,
+      "detail": "119 channels"
+    },
+    {
+      "check": "region mean recomputed from channel values",
+      "pass": true,
+      "detail": {
+        "n_channels": 23,
+        "recomputed": -0.02406207452043479,
+        "stored": -0.0240620745225766
+      }
+    },
+    {
+      "check": "surrogate mean recomputed from all unique shifts",
+      "pass": true,
+      "detail": {
+        "n_unique_shifts": 53,
+        "n_values": 53,
+        "recomputed": 0.0012707681917622647,
+        "stored": 0.0012707681915011
+      }
+    },
+    {
+      "check": "mi_excess = observed - mean(surrogate)",
+      "pass": true,
+      "detail": {
+        "recomputed": -0.025332842714338864,
+        "stored": -0.0253328427140777
+      }
+    },
+    {
+      "check": "TTS count/denominator recomputed",
+      "pass": true,
+      "detail": {
+        "r": 19,
+        "B": 10,
+        "denominator": 20,
+        "n_theta": 39,
+        "n_points_used": 20
+      }
+    }
+  ],
+  "status": "all_pass",
+  "elapsed_s": 0.4
+}

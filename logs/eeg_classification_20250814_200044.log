@@ -1,0 +1,153 @@
+2025-08-14 20:00:44,700 - INFO - 开始脑电状态分类分析
+2025-08-14 20:00:44,700 - INFO - 收集数据...
+2025-08-14 20:00:48,829 - INFO - 找到 67 个被试
+2025-08-14 20:00:48,829 - INFO - 处理被试: A00053375
+2025-08-14 20:00:57,334 - INFO - 处理被试: A00053480
+2025-08-14 20:01:00,823 - INFO - 处理被试: A00053597
+2025-08-14 20:01:10,435 - INFO - 处理被试: A00054215
+2025-08-14 20:01:17,031 - INFO - 处理被试: A00054400
+2025-08-14 20:01:23,944 - INFO - 处理被试: A00054432
+2025-08-14 20:01:30,746 - INFO - 处理被试: A00054488
+2025-08-14 20:01:35,999 - INFO - 处理被试: A00054597
+2025-08-14 20:01:44,727 - INFO - 处理被试: A00054659
+2025-08-14 20:01:46,753 - INFO - 处理被试: A00054666
+2025-08-14 20:01:53,420 - INFO - 处理被试: A00054673
+2025-08-14 20:01:55,329 - INFO - 处理被试: A00054753
+2025-08-14 20:01:59,461 - INFO - 处理被试: A00054766
+2025-08-14 20:02:01,412 - INFO - 处理被试: A00054836
+2025-08-14 20:02:03,573 - INFO - 处理被试: A00054917
+2025-08-14 20:02:09,722 - INFO - 处理被试: A00055296
+2025-08-14 20:02:18,604 - INFO - 处理被试: A00055424
+2025-08-14 20:02:26,004 - INFO - 处理被试: A00055436
+2025-08-14 20:02:31,967 - INFO - 处理被试: A00055628
+2025-08-14 20:02:35,526 - INFO - 处理被试: A00055947
+2025-08-14 20:02:37,669 - INFO - 处理被试: A00056002
+2025-08-14 20:02:45,181 - INFO - 处理被试: A00056257
+2025-08-14 20:02:55,662 - INFO - 处理被试: A00056693
+2025-08-14 20:03:00,328 - INFO - 处理被试: A00059904
+2025-08-14 20:03:03,045 - INFO - 处理被试: A00051826
+2025-08-14 20:03:05,737 - INFO - 处理被试: A00052593
+2025-08-14 20:03:05,828 - INFO - 处理被试: A00053460
+2025-08-14 20:03:13,492 - INFO - 处理被试: A00054287
+2025-08-14 20:03:18,933 - INFO - 处理被试: A00054517
+2025-08-14 20:03:27,273 - INFO - 处理被试: A00054535
+2025-08-14 20:03:33,969 - INFO - 处理被试: A00054694
+2025-08-14 20:03:42,751 - INFO - 处理被试: A00054743
+2025-08-14 20:03:51,562 - INFO - 处理被试: A00054866
+2025-08-14 20:03:56,796 - INFO - 处理被试: A00054923
+2025-08-14 20:04:05,126 - INFO - 处理被试: A00055038
+2025-08-14 20:04:10,885 - INFO - 处理被试: A00055392
+2025-08-14 20:04:19,344 - INFO - 处理被试: A00055429
+2025-08-14 20:04:28,035 - INFO - 处理被试: A00055613
+2025-08-14 20:04:36,101 - INFO - 处理被试: A00055623
+2025-08-14 20:04:40,609 - INFO - 处理被试: A00055649
+2025-08-14 20:04:48,493 - INFO - 处理被试: A00055910
+2025-08-14 20:04:56,946 - INFO - 处理被试: A00055956
+2025-08-14 20:05:02,663 - INFO - 处理被试: A00056428
+2025-08-14 20:05:04,883 - INFO - 处理被试: A00056716
+2025-08-14 20:05:06,742 - INFO - 处理被试: A00058596
+2025-08-14 20:05:12,191 - INFO - 处理被试: A00051886
+2025-08-14 20:05:15,023 - INFO - 处理被试: A00051955
+2025-08-14 20:05:17,435 - INFO - 处理被试: A00053398
+2025-08-14 20:05:22,827 - INFO - 处理被试: A00053440
+2025-08-14 20:05:32,023 - INFO - 处理被试: A00053909
+2025-08-14 20:05:41,259 - INFO - 处理被试: A00054239
+2025-08-14 20:05:49,241 - INFO - 处理被试: A00054359
+2025-08-14 20:05:51,705 - INFO - 处理被试: A00054417
+2025-08-14 20:05:58,722 - INFO - 处理被试: A00054469
+2025-08-14 20:06:01,833 - INFO - 处理被试: A00054721
+2025-08-14 20:06:04,330 - INFO - 处理被试: A00054852
+2025-08-14 20:06:10,670 - INFO - 处理被试: A00054907
+2025-08-14 20:06:18,553 - INFO - 处理被试: A00055540
+2025-08-14 20:06:23,467 - INFO - 处理被试: A00055662
+2025-08-14 20:06:30,906 - INFO - 处理被试: A00055682
+2025-08-14 20:06:36,185 - INFO - 处理被试: A00055731
+2025-08-14 20:06:44,833 - INFO - 处理被试: A00055745
+2025-08-14 20:06:53,556 - INFO - 处理被试: A00055754
+2025-08-14 20:06:57,926 - INFO - 处理被试: A00055801
+2025-08-14 20:06:57,933 - INFO - 处理被试: A00057135
+2025-08-14 20:06:57,934 - INFO - 处理被试: A00057599
+2025-08-14 20:07:04,439 - INFO - 处理被试: A00059063
+2025-08-14 20:07:10,463 - INFO - 收集到 20202 个样本，特征维度: 30
+2025-08-14 20:07:10,463 - INFO - 选择显著差异的特征...
+2025-08-14 20:07:10,508 - INFO - 特征选择: 从30维选择30维
+2025-08-14 20:07:10,511 - INFO - 前10个最重要特征的F值:
+2025-08-14 20:07:10,511 - INFO - 特征 26: 619.3030
+2025-08-14 20:07:10,511 - INFO - 特征 24: 219.6389
+2025-08-14 20:07:10,512 - INFO - 特征 12: 164.8412
+2025-08-14 20:07:10,512 - INFO - 特征 27: 146.3801
+2025-08-14 20:07:10,512 - INFO - 特征 13: 126.2709
+2025-08-14 20:07:10,512 - INFO - 特征 10: 115.2325
+2025-08-14 20:07:10,513 - INFO - 特征 6: 112.7917
+2025-08-14 20:07:10,513 - INFO - 特征 11: 111.9873
+2025-08-14 20:07:10,513 - INFO - 特征 7: 110.3909
+2025-08-14 20:07:10,513 - INFO - 特征 29: 109.7790
+2025-08-14 20:07:10,514 - INFO - 应用PCA降维...
+2025-08-14 20:07:10,539 - INFO - PCA降维: 从30维降至4维
+2025-08-14 20:07:10,539 - INFO - PCA解释方差比例: 0.9603
+2025-08-14 20:07:10,539 - INFO - 保存预处理模型...
+2025-08-14 20:07:10,542 - INFO - 可视化特征...
+2025-08-14 20:09:02,954 - INFO - 计算相似性矩阵(采样后)...
+2025-08-14 20:09:03,775 - INFO - 准备LSTM序列数据...
+2025-08-14 20:09:03,800 - INFO - 划分数据集...
+2025-08-14 20:09:03,817 - INFO - 训练集: 12118 样本
+2025-08-14 20:09:03,817 - INFO - 验证集: 4040 样本
+2025-08-14 20:09:03,818 - INFO - 测试集: 4040 样本
+2025-08-14 20:09:04,148 - INFO - 开始训练LSTM模型...
+2025-08-14 20:09:11,979 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:09:15,021 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:09:18,143 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:09:21,193 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:09:24,103 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:09:27,253 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:09:30,159 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:09:36,251 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:09:39,339 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:09:42,471 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:09:45,456 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:09:48,631 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:09:51,632 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:09:54,652 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:09:57,757 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:10:00,879 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:10:04,026 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:10:13,608 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:10:17,656 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:10:21,406 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:10:32,200 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:10:35,356 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:10:41,583 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:10:50,590 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:10:53,723 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:10:58,731 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:11:01,878 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:11:04,974 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:11:11,294 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:11:23,407 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:11:26,550 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:11:29,604 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:11:32,862 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:11:45,147 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:11:51,241 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:11:54,303 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-08-14 20:11:55,212 - INFO - 测试集上的性能: 损失 = 0.6371, 准确率 = 0.7587
+2025-08-14 20:11:56,464 - INFO - 混淆矩阵:
+2025-08-14 20:11:56,465 - INFO - 
+[[1239   38   41   13]
+ [  72  718  191  107]
+ [  66  146  676   67]
+ [  36   95  103  432]]
+2025-08-14 20:11:56,465 - INFO - 分类报告:
+2025-08-14 20:11:56,466 - INFO - 
+              precision    recall  f1-score   support
+
+           0       0.88      0.93      0.90      1331
+           1       0.72      0.66      0.69      1088
+           2       0.67      0.71      0.69       955
+           3       0.70      0.65      0.67       666
+
+    accuracy                           0.76      4040
+   macro avg       0.74      0.74      0.74      4040
+weighted avg       0.76      0.76      0.76      4040
+
+2025-08-14 20:11:56,787 - INFO - 分析完成！

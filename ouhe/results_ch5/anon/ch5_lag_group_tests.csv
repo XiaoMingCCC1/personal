@@ -1,0 +1,85 @@
+﻿family,test,region,parameter,contrast,statistic,p_raw,note,p_adjusted
+lag_peak_vs0,wilcoxon,prefrontal,offset,negative,158.0,0.1975449161670823,,0.7017821100918775
+lag_peak_vs0,wilcoxon,prefrontal,offset,neutral,253.0,0.44619748141713,,0.7301413332280309
+lag_peak_vs0,wilcoxon,prefrontal,offset,positive,287.0,0.8572634692555173,,0.930689374511488
+lag_peak_friedman,friedman,prefrontal,offset,negative/neutral/positive,0.0592592592592222,0.9708050243884792,"Kendall W=0.0008, n=35",0.9923954740492974
+lag_peak_paired,wilcoxon,prefrontal,offset,negative-neutral,249.0,0.7788800842406672,n=35,0.9366009070837854
+lag_peak_paired,wilcoxon,prefrontal,offset,negative-positive,250.0,0.4161378933648222,n=35,0.9152570847967196
+lag_peak_paired,wilcoxon,prefrontal,offset,neutral-positive,262.0,0.5434650703330514,n=35,0.9152570847967196
+lag_peak_vs0,wilcoxon,frontal,offset,negative,234.0,0.7832556629641579,,0.909587221506764
+lag_peak_vs0,wilcoxon,frontal,offset,neutral,182.5,0.3026003536618769,,0.7017821100918775
+lag_peak_vs0,wilcoxon,frontal,offset,positive,208.0,0.2942314617028643,,0.7017821100918775
+lag_peak_friedman,friedman,frontal,offset,negative/neutral/positive,0.306569343065705,0.8578854714753077,"Kendall W=0.0044, n=35",0.9923954740492974
+lag_peak_paired,wilcoxon,frontal,offset,negative-neutral,291.5,0.7000168812935715,n=35,0.9366009070837854
+lag_peak_paired,wilcoxon,frontal,offset,negative-positive,237.5,0.6198720882364921,n=35,0.9152570847967196
+lag_peak_paired,wilcoxon,frontal,offset,neutral-positive,306.0,0.8826795984878889,n=35,0.9366009070837854
+lag_peak_vs0,wilcoxon,central,offset,negative,212.0,0.3300745074616865,,0.7017821100918775
+lag_peak_vs0,wilcoxon,central,offset,neutral,281.0,0.7774962507290866,,0.909587221506764
+lag_peak_vs0,wilcoxon,central,offset,positive,241.5,0.3372572642588206,,0.7017821100918775
+lag_peak_friedman,friedman,central,offset,negative/neutral/positive,0.906474820143862,0.6355672256528275,"Kendall W=0.0129, n=35",0.9324104529112436
+lag_peak_paired,wilcoxon,central,offset,negative-neutral,305.5,0.8761881934573958,n=35,0.9366009070837854
+lag_peak_paired,wilcoxon,central,offset,negative-positive,242.0,0.231524899882028,n=35,0.8828261375870283
+lag_peak_paired,wilcoxon,central,offset,neutral-positive,240.0,0.3252115249606645,n=35,0.9005857614295325
+lag_peak_vs0,wilcoxon,parietal,offset,negative,158.0,0.3045086753671547,,0.7017821100918775
+lag_peak_vs0,wilcoxon,parietal,offset,neutral,272.0,0.8789844092608499,,0.930689374511488
+lag_peak_vs0,wilcoxon,parietal,offset,positive,216.5,0.3734498755128453,,0.7017821100918775
+lag_peak_friedman,friedman,parietal,offset,negative/neutral/positive,1.8955223880596743,0.3876078315121904,"Kendall W=0.0271, n=35",0.930258795629257
+lag_peak_paired,wilcoxon,parietal,offset,negative-neutral,238.5,0.6331686880429575,n=35,0.9152570847967196
+lag_peak_paired,wilcoxon,parietal,offset,negative-positive,199.5,0.1473130140472492,n=35,0.8828261375870283
+lag_peak_paired,wilcoxon,parietal,offset,neutral-positive,237.0,0.3004560959523554,n=35,0.9005857614295325
+lag_peak_vs0,wilcoxon,temporal,offset,negative,175.5,0.0600889263101172,,0.7017821100918775
+lag_peak_vs0,wilcoxon,temporal,offset,neutral,229.0,0.1582172512609948,,0.7017821100918775
+lag_peak_vs0,wilcoxon,temporal,offset,positive,245.0,0.7218959649919342,,0.909587221506764
+lag_peak_friedman,friedman,temporal,offset,negative/neutral/positive,5.729323308270655,0.0570024144008318,"Kendall W=0.0818, n=35",0.342014486404991
+lag_peak_paired,wilcoxon,temporal,offset,negative-neutral,142.0,0.0130981675318973,n=35,0.2765100703174274
+lag_peak_paired,wilcoxon,temporal,offset,negative-positive,218.5,0.2673053534160259,n=35,0.8828261375870283
+lag_peak_paired,wilcoxon,temporal,offset,neutral-positive,203.5,0.2575496503692576,n=35,0.8828261375870283
+lag_peak_vs0,wilcoxon,occipital,offset,negative,247.5,0.7571728983805746,,0.909587221506764
+lag_peak_vs0,wilcoxon,occipital,offset,neutral,232.5,0.3904387914821358,,0.7017821100918775
+lag_peak_vs0,wilcoxon,occipital,offset,positive,241.0,0.6662207523719987,,0.909587221506764
+lag_peak_friedman,friedman,occipital,offset,negative/neutral/positive,1.0735294117647076,0.5846366675089627,"Kendall W=0.0153, n=35",0.9324104529112436
+lag_peak_paired,wilcoxon,occipital,offset,negative-neutral,243.0,0.3509319945308683,n=35,0.90239655736509
+lag_peak_paired,wilcoxon,occipital,offset,negative-positive,273.0,0.893230369480038,n=35,0.9366009070837854
+lag_peak_paired,wilcoxon,occipital,offset,neutral-positive,261.5,0.5378027899205349,n=35,0.9152570847967196
+lag_peak_vs0,wilcoxon,prefrontal,exponent,negative,201.0,0.3562909329438161,,0.7017821100918775
+lag_peak_vs0,wilcoxon,prefrontal,exponent,neutral,287.5,0.8640296026977314,,0.930689374511488
+lag_peak_vs0,wilcoxon,prefrontal,exponent,positive,206.0,0.4093728975535952,,0.7017821100918775
+lag_peak_friedman,friedman,prefrontal,exponent,negative/neutral/positive,2.030534351145014,0.3623056176893177,"Kendall W=0.0290, n=35",0.930258795629257
+lag_peak_paired,wilcoxon,prefrontal,exponent,negative-neutral,268.5,0.6197995899456432,n=35,0.9152570847967196
+lag_peak_paired,wilcoxon,prefrontal,exponent,negative-positive,187.0,0.2311720970802713,n=35,0.8828261375870283
+lag_peak_paired,wilcoxon,prefrontal,exponent,neutral-positive,233.0,0.561796947145167,n=35,0.9152570847967196
+lag_peak_vs0,wilcoxon,frontal,exponent,negative,233.5,0.2721362368440827,,0.7017821100918775
+lag_peak_vs0,wilcoxon,frontal,exponent,neutral,183.5,0.2050272663727993,,0.7017821100918775
+lag_peak_vs0,wilcoxon,frontal,exponent,positive,227.5,0.342579732379826,,0.7017821100918775
+lag_peak_friedman,friedman,frontal,exponent,negative/neutral/positive,0.0152671755724791,0.9923954740492974,"Kendall W=0.0002, n=35",0.9923954740492974
+lag_peak_paired,wilcoxon,frontal,exponent,negative-neutral,238.5,0.8521592471709175,n=35,0.9366009070837854
+lag_peak_paired,wilcoxon,frontal,exponent,negative-positive,258.0,0.9105842152203468,n=35,0.9366009070837854
+lag_peak_paired,wilcoxon,frontal,exponent,neutral-positive,295.5,0.972703278381132,n=35,0.972703278381132
+lag_peak_vs0,wilcoxon,central,exponent,negative,259.0,0.925396683853588,,0.9518365891065476
+lag_peak_vs0,wilcoxon,central,exponent,neutral,244.0,0.513555879869183,,0.8038265945778518
+lag_peak_vs0,wilcoxon,central,exponent,positive,264.0,0.76764964095327,,0.909587221506764
+lag_peak_friedman,friedman,central,exponent,negative/neutral/positive,0.715328467153273,0.6993078396834327,"Kendall W=0.0102, n=35",0.9324104529112436
+lag_peak_paired,wilcoxon,central,exponent,negative-neutral,254.0,0.6355951977754997,n=35,0.9152570847967196
+lag_peak_paired,wilcoxon,central,exponent,negative-positive,304.5,0.8632434180090872,n=35,0.9366009070837854
+lag_peak_paired,wilcoxon,central,exponent,neutral-positive,267.0,0.6013459321298418,n=35,0.9152570847967196
+lag_peak_vs0,wilcoxon,parietal,exponent,negative,199.5,0.3411382236199818,,0.7017821100918775
+lag_peak_vs0,wilcoxon,parietal,exponent,neutral,173.0,0.054284587423822,,0.7017821100918775
+lag_peak_vs0,wilcoxon,parietal,exponent,positive,295.5,0.9726712736187376,,0.9726712736187376
+lag_peak_friedman,friedman,parietal,exponent,negative/neutral/positive,2.9999999999999947,0.2231301601484304,"Kendall W=0.0429, n=35",0.8925206405937217
+lag_peak_paired,wilcoxon,parietal,exponent,negative-neutral,166.5,0.0679554856155856,n=35,0.6115993705402711
+lag_peak_paired,wilcoxon,parietal,exponent,negative-positive,281.0,0.577269842906158,n=35,0.9152570847967196
+lag_peak_paired,wilcoxon,parietal,exponent,neutral-positive,201.0,0.2383108995461005,n=35,0.8828261375870283
+lag_peak_vs0,wilcoxon,temporal,exponent,negative,190.5,0.1071093350043785,,0.7017821100918775
+lag_peak_vs0,wilcoxon,temporal,exponent,neutral,160.5,0.0189106335277995,,0.6807828070007851
+lag_peak_vs0,wilcoxon,temporal,exponent,positive,171.0,0.0813192917383951,,0.7017821100918775
+lag_peak_friedman,friedman,temporal,exponent,negative/neutral/positive,7.835820895522388,0.0198825970938766,"Kendall W=0.1119, n=35",0.2385911651265201
+lag_peak_paired,wilcoxon,temporal,exponent,negative-neutral,134.5,0.0153616705731904,n=35,0.2765100703174274
+lag_peak_paired,wilcoxon,temporal,exponent,negative-positive,190.5,0.0411332315913892,n=35,0.4935987790966711
+lag_peak_paired,wilcoxon,temporal,exponent,neutral-positive,255.0,0.8660819957090539,n=35,0.9366009070837854
+lag_peak_vs0,wilcoxon,occipital,exponent,negative,216.5,0.5362099562210167,,0.8043149343315251
+lag_peak_vs0,wilcoxon,occipital,exponent,neutral,230.0,0.3655701957577315,,0.7017821100918775
+lag_peak_vs0,wilcoxon,occipital,exponent,positive,279.0,0.7512931862384696,,0.909587221506764
+lag_peak_friedman,friedman,occipital,exponent,negative/neutral/positive,0.8382352941176203,0.6576268228550843,"Kendall W=0.0120, n=35",0.9324104529112436
+lag_peak_paired,wilcoxon,occipital,exponent,negative-neutral,233.0,0.2697524309293697,n=35,0.8828261375870283
+lag_peak_paired,wilcoxon,occipital,exponent,negative-positive,302.0,0.8311983556406407,n=35,0.9366009070837854
+lag_peak_paired,wilcoxon,occipital,exponent,neutral-positive,222.5,0.4372039839789124,n=35,0.9152570847967196

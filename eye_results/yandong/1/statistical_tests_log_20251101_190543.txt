@@ -1,0 +1,181 @@
+================================================================================
+STATISTICAL TESTS FOR EYETRACKING FEATURES BETWEEN VIDEOS
+================================================================================
+Analysis Date: 2025-11-01 19:05:43
+Total subjects analyzed: 48
+
+
+============================================================
+FEATURE: Gaze Range (px)
+============================================================
+VIDEO1: n=31, mean=1080.8086, std=15.8862
+VIDEO2: n=38, mean=1086.2097, std=12.7304
+VIDEO3: n=34, mean=1082.6422, std=16.7970
+
+
+VIDEO1 vs VIDEO2:
+------------------------------
+Normality test (Shapiro-Wilk):
+  video1: p = 0.002092 (Non-normal)
+  video2: p = 0.000333 (Non-normal)
+
+Mann-Whitney U test:
+  Statistic = 453.000000
+  p-value = 0.102135 ns
+  r (effect size) = 0.384550
+
+VIDEO1 vs VIDEO3:
+------------------------------
+Normality test (Shapiro-Wilk):
+  video1: p = 0.002092 (Non-normal)
+  video3: p = 0.000141 (Non-normal)
+
+Mann-Whitney U test:
+  Statistic = 489.000000
+  p-value = 0.622347 ns
+  r (effect size) = 0.463947
+
+VIDEO2 vs VIDEO3:
+------------------------------
+Normality test (Shapiro-Wilk):
+  video2: p = 0.000333 (Non-normal)
+  video3: p = 0.000141 (Non-normal)
+
+Mann-Whitney U test:
+  Statistic = 705.000000
+  p-value = 0.509342 ns
+  r (effect size) = 0.545666
+
+============================================================
+FEATURE: Average Pupil Size (px)
+============================================================
+VIDEO1: n=31, mean=17.8585, std=2.1449
+VIDEO2: n=38, mean=15.5679, std=2.3404
+VIDEO3: n=34, mean=16.7843, std=2.4121
+
+
+VIDEO1 vs VIDEO2:
+------------------------------
+Normality test (Shapiro-Wilk):
+  video1: p = 0.499221 (Normal)
+  video2: p = 0.916302 (Normal)
+
+Independent t-test:
+  Statistic = 4.197059
+  p-value = 0.000081 ***
+  Cohen's d = 1.015774
+
+VIDEO1 vs VIDEO3:
+------------------------------
+Normality test (Shapiro-Wilk):
+  video1: p = 0.499221 (Normal)
+  video3: p = 0.403441 (Normal)
+
+Independent t-test:
+  Statistic = 1.889792
+  p-value = 0.063389 ns
+  Cohen's d = 0.469300
+
+VIDEO2 vs VIDEO3:
+------------------------------
+Normality test (Shapiro-Wilk):
+  video2: p = 0.916302 (Normal)
+  video3: p = 0.403441 (Normal)
+
+Independent t-test:
+  Statistic = -2.170113
+  p-value = 0.033394 *
+  Cohen's d = -0.512292
+
+============================================================
+FEATURE: Blink Rate (per minute)
+============================================================
+VIDEO1: n=31, mean=78.9527, std=59.6788
+VIDEO2: n=38, mean=79.4415, std=59.8661
+VIDEO3: n=34, mean=82.5993, std=54.4502
+
+
+VIDEO1 vs VIDEO2:
+------------------------------
+Normality test (Shapiro-Wilk):
+  video1: p = 0.007700 (Non-normal)
+  video2: p = 0.000603 (Non-normal)
+
+Mann-Whitney U test:
+  Statistic = 571.000000
+  p-value = 0.832802 ns
+  r (effect size) = 0.484720
+
+VIDEO1 vs VIDEO3:
+------------------------------
+Normality test (Shapiro-Wilk):
+  video1: p = 0.007700 (Non-normal)
+  video3: p = 0.077827 (Normal)
+
+Mann-Whitney U test:
+  Statistic = 499.000000
+  p-value = 0.717960 ns
+  r (effect size) = 0.473435
+
+VIDEO2 vs VIDEO3:
+------------------------------
+Normality test (Shapiro-Wilk):
+  video2: p = 0.000603 (Non-normal)
+  video3: p = 0.077827 (Normal)
+
+Mann-Whitney U test:
+  Statistic = 616.000000
+  p-value = 0.739322 ns
+  r (effect size) = 0.476780
+
+============================================================
+FEATURE: Saccade Duration (ms)
+============================================================
+VIDEO1: n=31, mean=17.0744, std=7.5766
+VIDEO2: n=38, mean=19.5419, std=9.0272
+VIDEO3: n=34, mean=19.4518, std=9.1666
+
+
+VIDEO1 vs VIDEO2:
+------------------------------
+Normality test (Shapiro-Wilk):
+  video1: p = 0.000080 (Non-normal)
+  video2: p = 0.000040 (Non-normal)
+
+Mann-Whitney U test:
+  Statistic = 464.000000
+  p-value = 0.133125 ns
+  r (effect size) = 0.393888
+
+VIDEO1 vs VIDEO3:
+------------------------------
+Normality test (Shapiro-Wilk):
+  video1: p = 0.000080 (Non-normal)
+  video3: p = 0.000016 (Non-normal)
+
+Mann-Whitney U test:
+  Statistic = 423.000000
+  p-value = 0.174028 ns
+  r (effect size) = 0.401328
+
+VIDEO2 vs VIDEO3:
+------------------------------
+Normality test (Shapiro-Wilk):
+  video2: p = 0.000040 (Non-normal)
+  video3: p = 0.000016 (Non-normal)
+
+Mann-Whitney U test:
+  Statistic = 653.000000
+  p-value = 0.941553 ns
+  r (effect size) = 0.505418
+
+
+================================================================================
+SUMMARY OF SIGNIFICANT RESULTS (p < 0.05)
+================================================================================
+average_pupil_size (video1_vs_video2): p = 0.000081 ***
+average_pupil_size (video2_vs_video3): p = 0.033394 *
+
+
+Note: * p < 0.05, ** p < 0.01, *** p < 0.001, ns = not significant
+================================================================================

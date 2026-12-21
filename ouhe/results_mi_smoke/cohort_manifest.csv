@@ -1,0 +1,17 @@
+﻿analysis_id,subject_id,cohort_id,available,n_points,n_channels,channel_set_id,age,sex,age_group,reason
+native_equal,A00053375,native_equal_cohort,True,58,119,A00053375_119ch,6.0,1.0,under_18,
+native_equal,A00053398,native_equal_cohort,True,99,107,A00053398_107ch,12.0,1.0,under_18,
+native_equal_k5,A00053375,native_equal_k5_cohort,True,58,119,A00053375_119ch,6.0,1.0,under_18,
+native_equal_k5,A00053398,native_equal_k5_cohort,True,99,107,A00053398_107ch,12.0,1.0,under_18,
+native_equal_k10,A00053375,native_equal_k10_cohort,True,58,119,A00053375_119ch,6.0,1.0,under_18,
+native_equal_k10,A00053398,native_equal_k10_cohort,True,99,107,A00053398_107ch,12.0,1.0,under_18,
+position_early,A00053375,position_early_cohort,False,80,119,A00053375_119ch,6.0,1.0,under_18,negative: no contiguous 80-point valid window
+position_early,A00053398,position_early_cohort,True,80,107,A00053398_107ch,12.0,1.0,under_18,
+position_middle,A00053375,position_middle_cohort,False,80,119,A00053375_119ch,6.0,1.0,under_18,negative: no contiguous 80-point valid window
+position_middle,A00053398,position_middle_cohort,True,80,107,A00053398_107ch,12.0,1.0,under_18,
+position_late,A00053375,position_late_cohort,False,80,119,A00053375_119ch,6.0,1.0,under_18,negative: no contiguous 80-point valid window
+position_late,A00053398,position_late_cohort,True,80,107,A00053398_107ch,12.0,1.0,under_18,
+native_global_equal,A00053375,native_global_equal_cohort,True,58,119,A00053375_119ch,6.0,1.0,under_18,
+native_global_equal,A00053398,native_global_equal_cohort,True,58,107,A00053398_107ch,12.0,1.0,under_18,
+legacy_same_cohort,A00053375,legacy_same_cohort_cohort,True,58,119,A00053375_119ch,6.0,1.0,under_18,
+legacy_same_cohort,A00053398,legacy_same_cohort_cohort,True,99,107,A00053398_107ch,12.0,1.0,under_18,
